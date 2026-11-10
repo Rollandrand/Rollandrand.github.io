@@ -3,8 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rolland RANDRIAMANAMPY | Mon Parcours en Management</title>
-<meta name="description" content="Parcours académique et professionnel de Rolland RANDRIAMANAMPY en Management et Développement d'Entreprise (ISCAM).">
+<title>Rolland Randriamanampy, consultant junior en gestion et digitalisation des PME, Madagascar</title>
+<meta name="description" content="Consultant junior en entreprise. Digitalisation des processus, analyse et suivi des stocks, gestion opérationnelle. Ouvert à toute collaboration.">
+<meta property="og:title" content="Rolland Randriamanampy, consultant junior en entreprise, Madagascar">
+<meta property="og:description" content="Consultant junior en entreprise. Digitalisation des processus, analyse et suivi des stocks, gestion opérationnelle. Ouvert à toute collaboration.">
+<meta property="og:image" content="Rolland.jpeg">
+<meta property="og:url" content="https://rollandrand.github.io/parcours.html">
 
 <!-- Google Font -->
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -152,7 +156,7 @@ img {
 @keyframes filterCardPop {
   0% {
     opacity: 0;
-    transform: scale(0.96) translateY(12px);
+    transform: scale(0.86) translateY(12px);
   }
   100% {
     opacity: 1;
@@ -1235,7 +1239,66 @@ body.dark-mode .achievement-box {
   font-size: 17px;
   font-weight: 800;
   color: var(--text-primary);
-  margin-bottom: 10px;
+  margin-bottom: 12px;
+}
+
+.projet-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 16px;
+  text-align: left;
+}
+
+.projet-field {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.projet-field strong {
+  color: var(--text-primary);
+  font-weight: 700;
+  display: inline-block;
+  margin-right: 4px;
+}
+
+.photo-placeholder-box {
+  background: rgba(241, 245, 249, 0.8);
+  border: 2px dashed rgba(5, 150, 105, 0.4);
+  border-radius: 16px;
+  padding: 18px 16px;
+  margin: 12px 0 16px;
+  text-align: center;
+  color: var(--teal-primary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: all 0.3s ease;
+}
+
+body.dark-mode .photo-placeholder-box {
+  background: rgba(15, 23, 42, 0.6);
+  border-color: rgba(52, 211, 153, 0.35);
+  color: #34d399;
+}
+
+.photo-placeholder-box i {
+  font-size: 26px;
+  margin-bottom: 2px;
+}
+
+.photo-placeholder-box span {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.photo-placeholder-box small {
+  font-size: 11px;
+  color: var(--text-tertiary);
+  font-style: italic;
 }
 
 .projet-card p {
@@ -1261,7 +1324,7 @@ body.dark-mode .projet-footer {
 }
 
 /* ========================================= */
-/* 🧠 3D COMPÉTENCES & OUTILS                */
+/* 🧠 COMPÉTENCES & OUTILS D'ANALYSE DÉCISIONNELLE */
 /* ========================================= */
 .comp-filter-tabs {
   display: flex;
@@ -1304,7 +1367,7 @@ body.dark-mode .comp-filter-btn {
 
 .competences-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
   gap: 24px;
   max-width: 1100px;
   margin: 0 auto;
@@ -1333,7 +1396,7 @@ body.dark-mode .comp-filter-btn {
   display: flex;
   align-items: center;
   gap: 12px;
-  margin-bottom: 22px;
+  margin-bottom: 20px;
 }
 
 .competence-card h3 .icon {
@@ -1344,56 +1407,183 @@ body.dark-mode .comp-filter-btn {
   align-items: center;
   justify-content: center;
   font-size: 17px;
+  flex-shrink: 0;
 }
 
-.competence-item {
+/* Clean Competence Lists (No percentages) */
+.skills-block-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.skill-block-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: rgba(241, 245, 249, 0.65);
+  border-radius: 14px;
+  border: 1px solid rgba(226, 232, 240, 0.85);
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text-primary);
+  transition: all 0.2s ease;
+}
+
+body.dark-mode .skill-block-item {
+  background: rgba(15, 23, 42, 0.55);
+  border-color: rgba(255, 255, 255, 0.08);
+  color: #f1f5f9;
+}
+
+.skill-block-item:hover {
+  transform: translateX(3px);
+  border-color: var(--teal-primary);
+}
+
+.skill-block-item i {
+  color: var(--teal-primary);
+  font-size: 14px;
+  width: 18px;
+  text-align: center;
+}
+
+/* Categorized Tools Subgroups & Pills */
+.tools-subgroup {
   margin-bottom: 16px;
 }
 
-.competence-item label {
+.tools-subgroup:last-child {
+  margin-bottom: 0;
+}
+
+.tools-subgroup-title {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  color: var(--teal-primary);
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+body.dark-mode .tools-subgroup-title {
+  color: #34d399;
+}
+
+.tools-badge-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tool-pill {
+  padding: 6px 13px;
+  border-radius: 12px;
+  background: rgba(241, 245, 249, 0.75);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  color: var(--text-primary);
+  font-size: 12.5px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: all 0.2s ease;
+}
+
+body.dark-mode .tool-pill {
+  background: rgba(15, 23, 42, 0.6);
+  border-color: rgba(255, 255, 255, 0.08);
+  color: #f1f5f9;
+}
+
+.tool-pill:hover {
+  transform: translateY(-2px);
+  border-color: var(--teal-primary);
+}
+
+.tool-pill i {
+  color: var(--teal-primary);
+  font-size: 13px;
+}
+
+body.dark-mode .tool-pill i {
+  color: #34d399;
+}
+
+/* Soft Skills badges grid */
+.soft-skills-badges-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 10px;
+}
+
+.soft-skill-badge {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(241, 245, 249, 0.7);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  transition: all 0.25s ease;
+}
+
+.soft-skill-badge:hover {
+  transform: translateY(-2px);
+  border-color: #ef4444;
+}
+
+.soft-skill-badge i {
+  color: #dc2626;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+body.dark-mode .soft-skill-badge {
+  background: rgba(15, 23, 42, 0.55);
+  border-color: rgba(255, 255, 255, 0.08);
+  color: #f8fafc;
+}
+
+body.dark-mode .soft-skill-badge i {
+  color: #f87171;
+}
+
+/* Languages pills */
+.lang-tag-pill {
   display: flex;
   justify-content: space-between;
-  font-size: 13px;
-  font-weight: 700;
+  align-items: center;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: rgba(241, 245, 249, 0.7);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  font-size: 13.5px;
+  font-weight: 600;
   color: var(--text-primary);
-  margin-bottom: 6px;
 }
 
-.competence-item label span {
-  color: var(--teal-primary);
+body.dark-mode .lang-tag-pill {
+  background: rgba(15, 23, 42, 0.55);
+  border-color: rgba(255, 255, 255, 0.08);
+  color: #f8fafc;
+}
+
+.lang-level-badge {
+  font-size: 12px;
   font-weight: 800;
-}
-
-.progress-bar {
-  height: 9px;
-  background: rgba(226, 232, 240, 0.85);
-  border-radius: 10px;
-  overflow: hidden;
-  position: relative;
-  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.08);
-}
-
-body.dark-mode .progress-bar {
-  background: rgba(15, 23, 42, 0.85);
-  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.3);
-}
-
-.progress-fill {
-  height: 100%;
-  width: 0%;
-  border-radius: 10px;
-  background: linear-gradient(90deg, #059669 0%, #10b981 100%);
-  box-shadow: 0 0 10px rgba(16, 185, 129, 0.45);
-  transition: width 1.2s cubic-bezier(0.34, 1.56, 0.64, 1);
-  will-change: width;
-}
-
-.tool-info-tag {
-  display: block;
-  font-size: 11px;
-  color: var(--text-tertiary);
-  margin-bottom: 5px;
-  font-style: italic;
+  padding: 4px 10px;
+  border-radius: 12px;
+  background: rgba(5, 150, 105, 0.12);
+  color: var(--teal-primary);
+  border: 1px solid rgba(5, 150, 105, 0.25);
 }
 
 /* ========================================= */
@@ -1560,14 +1750,14 @@ body.dark-mode .progress-bar {
 }
 
 /* ========================================= */
-/* ⚡ MINIMAL PROFESSIONAL FOOTER             */
+/* ⚡ MINIMAL COMPACT PROFESSIONAL FOOTER     */
 /* ========================================= */
 footer {
   position: relative;
   background: var(--card-bg);
   backdrop-filter: blur(24px);
   border-top: 1px solid rgba(226, 232, 240, 0.8);
-  padding: 40px 20px 30px;
+  padding: 16px 20px;
   color: var(--text-secondary);
   z-index: 1;
 }
@@ -1576,52 +1766,27 @@ body.dark-mode footer {
   border-top-color: rgba(255, 255, 255, 0.1);
 }
 
-.pro-footer-container {
+.pro-footer-compact {
   max-width: 1000px;
   margin: 0 auto;
-}
-
-.pro-footer-brand {
-  text-align: center;
-  margin: 0 auto;
-  max-width: 680px;
-}
-
-.brand-name {
-  font-size: 19px;
-  font-weight: 800;
-  color: var(--text-primary);
-  margin-bottom: 4px;
-  letter-spacing: -0.3px;
-}
-
-.brand-sub {
-  font-size: 13.5px;
-  color: var(--text-secondary);
-  margin-bottom: 8px;
-}
-
-.brand-meta {
-  font-size: 12.5px;
-  color: var(--text-tertiary);
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   justify-content: center;
-  gap: 14px;
-  margin-top: 8px;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  text-align: center;
 }
 
-.pro-footer-bottom {
-  display: flex;
-  justify-content: center;
-  border-top: 1px solid rgba(226, 232, 240, 0.8);
-  margin-top: 22px;
-  padding-top: 18px;
-  font-size: 12.5px;
+.footer-brand-title {
+  font-weight: 700;
+  color: var(--text-primary);
 }
 
-body.dark-mode .pro-footer-bottom {
-  border-top-color: rgba(255, 255, 255, 0.08);
+.footer-sep {
+  color: var(--text-tertiary);
+  opacity: 0.6;
 }
 
 /* Scroll to top button */
@@ -1788,13 +1953,13 @@ body.dark-mode .pro-footer-bottom {
       <span class="nav-brand-name">Rolland RANDRIAMANAMPY</span>
     </a>
 
-    <!-- 2 à 7. Accueil & Parcours & Projets & Compétences & Centres d'intérêts & Contact -->
+    <!-- 2 à 7. Accueil & Parcours & Projets & Compétences & Centres d'intérêt & Contact -->
     <ul class="nav-links">
       <li><a href="index.html">Accueil</a></li>
       <li><a href="#parcours">Parcours</a></li>
       <li><a href="#projets">Projets</a></li>
       <li><a href="#competences">Compétences</a></li>
-      <li><a href="#interets">Centres d'intérêts</a></li>
+      <li><a href="#interets">Centres d'intérêt</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
 
@@ -1813,7 +1978,7 @@ body.dark-mode .pro-footer-bottom {
 
     <div class="hero-slate">
       <div class="hero-badge">
-        <i class="fas fa-check-circle"></i> Disponible pour opportunités & projets en Management
+        <i class="fas fa-handshake"></i> Ouvert à toute collaboration
       </div>
 
       <div class="avatar-wrapper">
@@ -1823,17 +1988,17 @@ body.dark-mode .pro-footer-bottom {
       </div>
 
       <h1>Rolland RANDRIAMANAMPY</h1>
-      <h2>Étudiant en 3ème année de Licence en Management et Développement d'Entreprise</h2>
+      <h2>Consultant junior en entreprise</h2>
 
       <div class="sub-info">
         🎓 3ème année de Licence • ISCAM BUSINESS SCHOOL MADAGASCAR
       </div>
 
       <p>
-        Passionné par le management stratégique, le développement commercial et le leadership opérationnel, je combine formation académique rigoureuse et expériences concrètes sur le terrain. Mon objectif est d'accompagner les organisations vers l'efficacité, la productivité et la performance durable.
+        Etudiant en 3ème année de Licence en Management et Développement d'Entreprise à l'ISCAM Business Shool. J'interviens dans la digitalisation, l'analyse et diagnostic, gestion et coordination de projet, projet culturelle. Je suis ouvert à toute collaboration.
       </p>
 
-      <!-- 🎨 4 Key Metrics styled as tactile 3D elements from Glass.jfif -->
+      <!-- 🎨 3 Key Metrics styled as tactile 3D elements -->
       <div class="hero-metrics-grid">
         <div class="metric-card metric-teal">
           <div class="metric-icon"><i class="fas fa-graduation-cap"></i></div>
@@ -1847,15 +2012,7 @@ body.dark-mode .pro-footer-bottom {
           <div class="metric-icon"><i class="fas fa-briefcase"></i></div>
           <div class="metric-content">
             <h4>Expérience terrain</h4>
-            <p>Coordination, Vente & MBO</p>
-          </div>
-        </div>
-
-        <div class="metric-card metric-violet">
-          <div class="metric-icon"><i class="fas fa-chess-knight"></i></div>
-          <div class="metric-content">
-            <h4>Outils phares</h4>
-            <p>SWOT, PESTEL, Porter, MBO</p>
+            <p>Digitalisation, Gestion & Vente</p>
           </div>
         </div>
 
@@ -1863,7 +2020,7 @@ body.dark-mode .pro-footer-bottom {
           <div class="metric-icon"><i class="fas fa-map-marker-alt"></i></div>
           <div class="metric-content">
             <h4>Localisation</h4>
-            <p>Tana</p>
+            <p>Antananarivo / Antsirabe</p>
           </div>
         </div>
       </div>
@@ -1894,7 +2051,7 @@ body.dark-mode .pro-footer-bottom {
 <!-- ================= PARCOURS SECTION ================= -->
 <section class="parcours-section" id="parcours">
   <h2 class="section-title">Mon Parcours</h2>
-  <p class="section-subtitle">Formation académique d'excellence et expériences professionnelles probantes</p>
+  <p class="section-subtitle">Formation en management et expériences concrètes en entreprise</p>
 
   <div class="tabs">
     <button class="tab-btn active" onclick="showTab('all', this)">
@@ -1927,25 +2084,12 @@ body.dark-mode .pro-footer-bottom {
 
           <ul>
             <li><strong>Parcours :</strong> 3ème année de Licence en Management et Développement d'Entreprise (MDE).</li>
-            <li><strong>Excellence académique :</strong> Formation approfondie en stratégie, finance d'entreprise, marketing 4P, management des ressources humaines et contrôle de gestion.</li>
             <li><strong>Pédagogie active :</strong> Études de cas réels, simulations d'entreprises, projets de groupe et immersions terrain.</li>
-            <li><strong>Objectif :</strong> Développer un leadership éthique, responsable et orienté vers l'innovation et les résultats durables.</li>
+            <li><strong>Objectif :</strong> Développer des compétences opérationnelles et managériales adaptées au développement des organisations.</li>
           </ul>
 
           <div class="achievement-box">
-            <strong>Acquis majeurs :</strong> Maîtrise des diagnostics stratégiques d'entreprise, élaboration de business plans et gestion collaborative par objectifs.
-          </div>
-
-          <div class="skills-tags-container">
-            <div class="skills-tags-group">
-              <span class="skills-group-label">Matières & Acquis :</span>
-              <span class="chip chip-hard">Management Stratégique</span>
-              <span class="chip chip-hard">Gestion Financière</span>
-              <span class="chip chip-hard">Marketing Opérationnel</span>
-              <span class="chip chip-hard">Droit des Affaires</span>
-              <span class="chip chip-soft">Travail d'équipe</span>
-              <span class="chip chip-soft">Rigueur analytique</span>
-            </div>
+            <strong>Acquis majeurs :</strong> Pratique de la gestion d'entreprise, coordination de projets et gestion opérationnelle par objectifs.
           </div>
         </div>
       </div>
@@ -1960,28 +2104,54 @@ body.dark-mode .pro-footer-bottom {
           <h3>Baccalauréat Scientifique (Série D)</h3>
           <div class="school">Lycée RAKOTOARISOA AMBOSITRA</div>
           <span class="year">Bachelier 2020</span>
-
-          <ul>
-            <li><strong>Formation scientifique :</strong> Solide bagage en mathématiques, sciences expérimentales et raisonnement logique déductif.</li>
-            <li><strong>Partenariat international :</strong> Implication dans le programme PASCH (Schulen: Partner der Zukunft) favorisant l'ouverture interculturelle.</li>
-          </ul>
-
-          <div class="skills-tags-container">
-            <div class="skills-tags-group">
-              <span class="skills-group-label">Socle :</span>
-              <span class="chip chip-hard">Sciences & Mathématiques</span>
-              <span class="chip chip-hard">Raisonnement Structuré</span>
-              <span class="chip chip-soft">Persévérance</span>
-              <span class="chip chip-soft">Ouverture culturelle</span>
-            </div>
-          </div>
         </div>
       </div>
     </div>
 
     <!-- Expériences -->
     <div class="timeline-vertical" id="experience-wrapper">
-      <!-- Expérience 1 -->
+      <!-- Expérience 1 : SARIHAZO SARL -->
+      <div class="timeline-item timeline-experience">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-icon" style="background: linear-gradient(135deg, rgba(5, 150, 105, 0.15), rgba(16, 185, 129, 0.15)); color: var(--teal-primary);">
+            <i class="fas fa-laptop-code"></i>
+          </div>
+          <h3>Stagiaire en gestion de projet et digitalisation</h3>
+          <div class="school">SARIHAZO SARL</div>
+          <span class="year">23/03/26 - 29/08/26</span>
+
+          <ul>
+            <li><strong>Digitalisation & Progiciel :</strong> Participation à la mise en place du logiciel de gestion Appihazo.</li>
+            <li><strong>Analyse organisationnelle :</strong> Analyse des méthodes de travail existantes et de la gestion des stocks.</li>
+            <li><strong>Tests & Recette :</strong> Test fonctionnel des outils de gestion avant déploiement.</li>
+            <li><strong>Documentation :</strong> Rédaction d'un guide d'utilisation et de fiches de procédures opérationnelles.</li>
+            <li><strong>Pilotage :</strong> Suivi des budgets et des indicateurs de performance du projet.</li>
+          </ul>
+
+          <div class="achievement-box">
+            <strong>Résultat :</strong> Mise en service du logiciel Appihazo, fiches de procédures rédigées et utilisateurs accompagnés <!-- À COMPLÉTER : chiffre -->.
+          </div>
+
+          <div class="skills-tags-container">
+            <div class="skills-tags-group">
+              <span class="skills-group-label">Hard Skills :</span>
+              <span class="chip chip-hard">Digitalisation (Appihazo)</span>
+              <span class="chip chip-hard">Gestion des stocks</span>
+              <span class="chip chip-hard">Fiches de procédures</span>
+              <span class="chip chip-hard">Suivi budgétaire</span>
+            </div>
+            <div class="skills-tags-group">
+              <span class="skills-group-label">Soft Skills :</span>
+              <span class="chip chip-soft">Rigueur méthodologique</span>
+              <span class="chip chip-soft">Capacité d'analyse</span>
+              <span class="chip chip-soft">Pédagogie</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Expérience 2 : ID'OM ART CONCEPT SARL -->
       <div class="timeline-item timeline-experience">
         <div class="timeline-dot"></div>
         <div class="timeline-content">
@@ -1993,40 +2163,39 @@ body.dark-mode .pro-footer-bottom {
           </div>
           <h3>Stage Professionnel — Marketing Culturel & Gestion de Projet</h3>
           <div class="school">ISCAM BUSINESS SCHOOL & ID'OM ART CONCEPT SARL</div>
-          <span class="year">Avril 2025 - Août 2025</span>
+          <span class="year"><!-- À COMPLÉTER : DATES EXACTES --> [DATES EXACTES]</span>
 
           <ul>
-            <li><strong>Assistance à la Direction :</strong> Coordination quotidienne des activités opérationnelles internes et fluidification des flux d'information.</li>
-            <li><strong>Prospection Commerciale B2B/B2C :</strong> Ciblage, qualification et démarchage commercial de partenaires culturels et touristiques.</li>
-            <li><strong>Accueil & Relations Internationales :</strong> Guidage et médiation auprès de délégations et visiteurs étrangers en français et anglais.</li>
-            <li><strong>Conception Muséale :</strong> Participation active à la scénographie et à l'aménagement spatial d'une nouvelle salle d'exposition d'œuvres d'art.</li>
-            <li><strong>Méthodologie MBO :</strong> Application de la méthode de Management By Objectives (gestion par objectifs) pour le suivi de performance.</li>
+            <li><strong>Assistance opérationnelle :</strong> Coordination des activités opérationnelles internes et transmission des informations.</li>
+            <li><strong>Prospection Commerciale B2B/B2C :</strong> Ciblage et démarchage commercial de partenaires culturels et touristiques.</li>
+            <li><strong>Accueil & Relations Visiteurs :</strong> Accueil et médiation auprès des délégations et visiteurs en français et anglais.</li>
+            <li><strong>Conception Muséale :</strong> Participation à l'aménagement spatial d'une nouvelle salle d'exposition d'œuvres d'art.</li>
+            <li><strong>Méthodologie MBO :</strong> Application de la gestion par objectifs (Management by Objectives) pour le suivi des contacts.</li>
           </ul>
 
           <div class="achievement-box">
-            <strong>Impact & Résultat :</strong> Livraison d'un espace muséal fonctionnel et attractif, accroissement de la visibilité auprès des publics internationaux et respect des échéances projet.
+            <strong>Résultat :</strong> Salle d'exposition aménagée et contacts partenaires qualifiés <!-- À COMPLÉTER : chiffre -->.
           </div>
 
           <div class="skills-tags-container">
             <div class="skills-tags-group">
               <span class="skills-group-label">Hard Skills :</span>
               <span class="chip chip-hard">Gestion de projet</span>
-              <span class="chip chip-hard">Management par Objectifs (MBO)</span>
-              <span class="chip chip-hard">Prospection Commerciale</span>
-              <span class="chip chip-hard">Scénographie Muséale</span>
+              <span class="chip chip-hard">Méthode MBO</span>
+              <span class="chip chip-hard">Prospection commerciale</span>
+              <span class="chip chip-hard">Scénographie muséale</span>
             </div>
             <div class="skills-tags-group">
               <span class="skills-group-label">Soft Skills :</span>
               <span class="chip chip-soft">Autonomie</span>
-              <span class="chip chip-soft">Adaptabilité</span>
-              <span class="chip chip-soft">Communication interculturelle</span>
               <span class="chip chip-soft">Sens des responsabilités</span>
+              <span class="chip chip-soft">Communication interculturelle</span>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Expérience 2 -->
+      <!-- Expérience 3 : Petit Musée de la Marqueterie -->
       <div class="timeline-item timeline-experience">
         <div class="timeline-dot"></div>
         <div class="timeline-content">
@@ -2038,33 +2207,75 @@ body.dark-mode .pro-footer-bottom {
           </div>
           <h3>Responsable de Point de Vente & Médiation Culturelle</h3>
           <div class="school">ID'OM ART CONCEPT SARL — Petit Musée de la Marqueterie</div>
-          <span class="year">Février 2024 - Août 2024</span>
+          <span class="year"><!-- À COMPLÉTER : DATES EXACTES --> [DATES EXACTES]</span>
 
           <ul>
-            <li><strong>Accueil & Relation Clientèle :</strong> Prise en charge personnalisée des touristes locaux et internationaux, valorisation du patrimoine artistique malgache.</li>
-            <li><strong>Merchandising Visuel :</strong> Conception d'agencements attractifs pour maximiser l'intérêt et la conversion d'achat sur les pièces de marqueterie fine.</li>
-            <li><strong>Négociation & Clôture des Ventes :</strong> Conseil adapté et vente directe des œuvres d'art.</li>
-            <li><strong>Gestion Financière & Tenue de Caisse :</strong> Tenue rigoureuse du journal de caisse, inventaires réguliers et zéro écart sur les transactions.</li>
+            <li><strong>Accueil & Relation Clientèle :</strong> Prise en charge des visiteurs locaux et internationaux, présentation des pièces de marqueterie.</li>
+            <li><strong>Merchandising Visuel :</strong> Agencement des présentoirs pour valoriser les créations artisanales.</li>
+            <li><strong>Vente & Conseil :</strong> Information client et vente directe des œuvres d'art.</li>
+            <li><strong>Gestion Financière & Tenue de Caisse :</strong> Tenue quotidienne du journal de caisse et inventaires des pièces.</li>
           </ul>
 
           <div class="achievement-box">
-            <strong>Impact & Résultat :</strong> Amélioration mesurable de l'expérience visiteur, fidélisation de clients amateurs d'art et gestion financière sans anomalie sur 7 mois d'activité continue.
+            <strong>Résultat :</strong> Tenue régulière du journal de caisse et inventaires de stocks effectués <!-- À COMPLÉTER : chiffre -->.
           </div>
 
           <div class="skills-tags-container">
             <div class="skills-tags-group">
               <span class="skills-group-label">Hard Skills :</span>
               <span class="chip chip-hard">Merchandising & Agencement</span>
-              <span class="chip chip-hard">Gestion de Caisse</span>
-              <span class="chip chip-hard">Négociation Commerciale</span>
+              <span class="chip chip-hard">Tenue de Caisse</span>
+              <span class="chip chip-hard">Accueil & Vente</span>
               <span class="chip chip-hard">Suivi des Stocks</span>
             </div>
             <div class="skills-tags-group">
               <span class="skills-group-label">Soft Skills :</span>
               <span class="chip chip-soft">Sens du service</span>
               <span class="chip chip-soft">Rigueur financière</span>
-              <span class="chip chip-soft">Communication persuasive</span>
-              <span class="chip chip-soft">Orientation client</span>
+              <span class="chip chip-soft">Écoute client</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Expérience 4 : Alliance Française d'Ambositra -->
+      <div class="timeline-item timeline-experience">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-school-frame">
+            <img src="Alliancelogo.png" alt="Alliance Française d'Ambositra" class="timeline-school-image">
+          </div>
+          <div class="timeline-icon" style="background: linear-gradient(135deg, rgba(239, 68, 68, 0.15), rgba(248, 113, 113, 0.15)); color: #dc2626;">
+            <i class="fas fa-landmark"></i>
+          </div>
+          <h3>Agent d'accueil</h3>
+          <div class="school">Alliance Française d'Ambositra</div>
+          <span class="year">01/07/23 - 31/12/23</span>
+
+          <ul>
+            <li><strong>Accueil physique :</strong> Accueil et orientation des visiteurs, étudiants et usagers du centre.</li>
+            <li><strong>Gestion administrative :</strong> Suivi et enregistrement des inscriptions aux cours et activités culturelles.</li>
+            <li><strong>Caisse :</strong> Tenue quotidienne du journal de caisse et encaissement des droits d'inscription.</li>
+            <li><strong>Appui documentaire :</strong> Aide au bibliothécaire pour le classement et le prêt des ouvrages.</li>
+          </ul>
+
+          <div class="achievement-box">
+            <strong>Résultat :</strong> Accueil assuré pour le public du centre et tenue régulière du journal de caisse <!-- À COMPLÉTER : chiffre -->.
+          </div>
+
+          <div class="skills-tags-container">
+            <div class="skills-tags-group">
+              <span class="skills-group-label">Hard Skills :</span>
+              <span class="chip chip-hard">Accueil des usagers</span>
+              <span class="chip chip-hard">Tenue de caisse</span>
+              <span class="chip chip-hard">Gestion des inscriptions</span>
+              <span class="chip chip-hard">Classement documentaire</span>
+            </div>
+            <div class="skills-tags-group">
+              <span class="skills-group-label">Soft Skills :</span>
+              <span class="chip chip-soft">Sens du service</span>
+              <span class="chip chip-soft">Rigueur</span>
+              <span class="chip chip-soft">Sens de l'organisation</span>
             </div>
           </div>
         </div>
@@ -2076,20 +2287,36 @@ body.dark-mode .pro-footer-bottom {
 <!-- ================= PROJETS & RÉALISATIONS ================= -->
 <section class="projets-section" id="projets">
   <h2 class="section-title">Projets & Réalisations Clés</h2>
-  <p class="section-subtitle">Cas concrets où j'ai mobilisé méthodologie managériale, rigueur et créativité</p>
+  <p class="section-subtitle">Cas concrets où j'ai mobilisé méthodologie managériale, rigueur et compétences opérationnelles</p>
 
   <div class="projets-grid">
-    <!-- Projet 1 -->
+    <!-- Projet 1 : Salle Muséale avec emplacement photo -->
     <div class="projet-card">
       <div>
         <div class="projet-header">
           <div class="projet-icon"><i class="fas fa-landmark"></i></div>
-          <span class="projet-tag">Culture & Gestion</span>
+          <span class="projet-tag">Culture & Scénographie</span>
         </div>
         <h3>Aménagement d'une Salle Muséale d'Art</h3>
-        <p>
-          Coordination et mise en place d'un espace d'exposition muséale dédié à la marqueterie d'art. Définition du parcours visiteur, éclairage valorisant, fiches explicatives bilingues et mise en avant de l'artisanat d'exception malgache.
-        </p>
+        
+        <div class="photo-placeholder-box">
+          <i class="fas fa-camera"></i>
+          <span>Emplacement photo : Salle d'exposition de marqueterie d'art</span>
+          <small><!-- À COMPLÉTER : Insérer ici la photo de la salle d'exposition [NOM DU FICHIER PHOTO] --></small>
+        </div>
+
+        <div class="projet-fields">
+          <div class="projet-field">
+            <strong>Situation de départ :</strong> Besoin de concevoir un espace d'exposition valorisant les œuvres de marqueterie fine malgache pour les visiteurs et délégations.
+          </div>
+          <div class="projet-field">
+            <strong>Ce que j'ai fait :</strong> Définition du circuit de visite, aménagement spatial des présentoirs, harmonisation de l'éclairage et rédaction des cartels explicatifs bilingues.
+          </div>
+          <div class="projet-field">
+            <strong>Résultat :</strong> Salle muséale mise en service et ouverte au public ; <!-- À COMPLÉTER : chiffre (ex. nombre d'œuvres exposées, surface en m²) -->.
+          </div>
+        </div>
+
         <div class="skills-tags-group" style="margin-bottom: 16px;">
           <span class="chip chip-hard">Scénographie</span>
           <span class="chip chip-hard">Gestion de Projet</span>
@@ -2097,76 +2324,139 @@ body.dark-mode .pro-footer-bottom {
         </div>
       </div>
       <div class="projet-footer">
-        <span><i class="fas fa-check" style="color:var(--teal-primary);"></i> Projet mené avec succès</span>
-        <span>ID'OM ART CONCEPT</span>
+        <span><i class="fas fa-check" style="color:var(--teal-primary);"></i> Réalisation opérationnelle</span>
+        <span>ID'OM ART CONCEPT SARL</span>
       </div>
     </div>
 
-    <!-- Projet 2 -->
+    <!-- Projet 2 : Digitalisation & Appihazo -->
+    <div class="projet-card">
+      <div>
+        <div class="projet-header">
+          <div class="projet-icon"><i class="fas fa-laptop-code"></i></div>
+          <span class="projet-tag">Digitalisation & Processus</span>
+        </div>
+        <h3>Déploiement du Progiciel de gestion</h3>
+        
+        <div class="projet-fields">
+          <div class="projet-field">
+            <strong>Situation de départ :</strong> Processus internes et gestion des stocks gérés de manière non centralisée, nécessitant un outil informatique dédié.
+          </div>
+          <div class="projet-field">
+            <strong>Ce que j'ai fait :</strong> Participation à l'intégration d'Appihazo, analyse des méthodes de travail et test des modules de gestion.
+          </div>
+          <div class="projet-field">
+            <strong>Résultat :</strong> Logiciel configuré et déployé pour les équipes opérationnelles ; <!-- À COMPLÉTER : chiffre (ex. utilisateurs accompagnés, modules testés) -->.
+          </div>
+        </div>
+
+        <div class="skills-tags-group" style="margin-bottom: 16px;">
+          <span class="chip chip-hard">Appihazo</span>
+          <span class="chip chip-hard">Gestion des stocks</span>
+          <span class="chip chip-soft">Rigueur analytique</span>
+        </div>
+      </div>
+      <div class="projet-footer">
+        <span><i class="fas fa-server" style="color:var(--teal-primary);"></i> Transition numérique</span>
+        <span>SARIHAZO SARL</span>
+      </div>
+    </div>
+
+    <!-- Projet 3 : Méthode MBO -->
     <div class="projet-card">
       <div>
         <div class="projet-header">
           <div class="projet-icon"><i class="fas fa-bullseye"></i></div>
-          <span class="projet-tag">Management Stratégique</span>
+          <span class="projet-tag">Méthode Managériale</span>
         </div>
-        <h3>Implémentation de la Méthode MBO</h3>
-        <p>
-          Déploiement de la gestion par objectifs (Management by Objectives) dans le cadre de missions de prospection. Décomposition d'objectifs globaux en sous-objectifs mesurables (SMART), suivi hebdomadaire et réajustements opérationnels.
-        </p>
+        <h3>Application de la Gestion par Objectifs (MBO)</h3>
+        
+        <div class="projet-fields">
+          <div class="projet-field">
+            <strong>Situation de départ :</strong> Démarche de prospection commerciale B2B/B2C nécessitant un suivi d'avancement structuré.
+          </div>
+          <div class="projet-field">
+            <strong>Ce que j'ai fait :</strong> Décomposition des objectifs globaux en cibles hebdomadaires définies, ciblage des interlocuteurs culturels et réajustements périodiques.
+          </div>
+          <div class="projet-field">
+            <strong>Résultat :</strong> Suivi des contacts partenaires et tenue d'un tableau d'indicateurs ; <!-- À COMPLÉTER : chiffre (ex. nombre de contacts qualifiés) -->.
+          </div>
+        </div>
+
         <div class="skills-tags-group" style="margin-bottom: 16px;">
-          <span class="chip chip-hard">MBO</span>
-          <span class="chip chip-hard">Objectifs SMART</span>
-          <span class="chip chip-soft">Suivi de performance</span>
+          <span class="chip chip-hard">Méthode MBO</span>
+          <span class="chip chip-hard">Prospection</span>
+          <span class="chip chip-soft">Organisation</span>
         </div>
       </div>
       <div class="projet-footer">
-        <span><i class="fas fa-chart-line" style="color:var(--teal-primary);"></i> Efficacité renforcée</span>
-        <span>Méthode Managériale</span>
+        <span><i class="fas fa-tasks" style="color:var(--teal-primary);"></i> Suivi méthodique</span>
+        <span>ID'OM ART CONCEPT SARL</span>
       </div>
     </div>
 
-    <!-- Projet 3 -->
+    <!-- Projet 4 : Espace de Vente -->
     <div class="projet-card">
       <div>
         <div class="projet-header">
-          <div class="projet-icon"><i class="fas fa-shopping-bag"></i></div>
-          <span class="projet-tag">Commerce & Merchandising</span>
+          <div class="projet-icon"><i class="fas fa-store"></i></div>
+          <span class="projet-tag">Commerce & Point de Vente</span>
         </div>
-        <h3>Optimisation d'un Espace de Vente</h3>
-        <p>
-          Refonte de l'agencement du Petit Musée de la Marqueterie pour stimuler le panier moyen des visiteurs. Réorganisation des îlots d'exposition, mise en valeur des pièces phares et clarification de la grille tarifaire.
-        </p>
+        <h3>Agencement Boutique d'Art</h3>
+        
+        <div class="projet-fields">
+          <div class="projet-field">
+            <strong>Situation de départ :</strong> Espace de vente du Petit Musée nécessitant une disposition plus lisible des œuvres de marqueterie et une tenue rigoureuse des encaissements.
+          </div>
+          <div class="projet-field">
+            <strong>Ce que j'ai fait :</strong> Réorganisation des présentoirs thématiques, clarification des tarifs, accueil des visiteurs et enregistrement des ventes sur le journal de caisse.
+          </div>
+          <div class="projet-field">
+            <strong>Résultat :</strong> Enregistrement systématique des encaissements et inventaire des articles ; <!-- À COMPLÉTER : chiffre (ex. volume de transactions suivies) -->.
+          </div>
+        </div>
+
         <div class="skills-tags-group" style="margin-bottom: 16px;">
-          <span class="chip chip-hard">Visual Merchandising</span>
-          <span class="chip chip-hard">Gestion de caisse</span>
-          <span class="chip chip-soft">Expérience client</span>
+          <span class="chip chip-hard">Merchandising</span>
+          <span class="chip chip-hard">Tenue de caisse</span>
+          <span class="chip chip-hard">Accueil & Vente</span>
         </div>
       </div>
       <div class="projet-footer">
-        <span><i class="fas fa-arrow-trend-up" style="color:var(--teal-primary);"></i> Satisfaction client accrue</span>
-        <span>Point de Vente</span>
+        <span><i class="fas fa-cash-register" style="color:var(--teal-primary);"></i> Suivi financier</span>
+        <span>Petit Musée de la Marqueterie</span>
       </div>
     </div>
 
-    <!-- Projet 4 -->
+    <!-- Projet 5 : Gestion & Organisation de PME -->
     <div class="projet-card">
       <div>
         <div class="projet-header">
-          <div class="projet-icon"><i class="fas fa-diagram-project"></i></div>
-          <span class="projet-tag">Diagnostics d'Entreprise</span>
+          <div class="projet-icon"><i class="fas fa-building"></i></div>
+          <span class="projet-tag">Management de PME</span>
         </div>
-        <h3>Analyses Organisationnelles Multidimensionnelles</h3>
-        <p>
-          Réalisation de diagnostics d'entreprises complets associant PESTEL (macro-environnement), les 5 Forces de Porter (intensité concurrentielle) et la matrice SWOT pour formuler des plans d'actions managériaux pragmatiques.
-        </p>
+        <h3>Études de Gestion et Structuration d'Entreprise</h3>
+        
+        <div class="projet-fields">
+          <div class="projet-field">
+            <strong>Situation de départ :</strong> Études de cas en gestion d'entreprise portant sur l'optimisation des méthodes de travail et le développement de PME locales.
+          </div>
+          <div class="projet-field">
+            <strong>Ce que j'ai fait :</strong> Analyse des processus opérationnels, étude des flux internes, structuration des activités et formulation de recommandations managériales concrètes.
+          </div>
+          <div class="projet-field">
+            <strong>Résultat :</strong> Dossiers de gestion finalisés avec recommandations opérationnelles ; <!-- À COMPLÉTER : chiffre (ex. nombre d'entreprises étudiées) -->.
+          </div>
+        </div>
+
         <div class="skills-tags-group" style="margin-bottom: 16px;">
-          <span class="chip chip-hard">SWOT & PESTEL</span>
-          <span class="chip chip-hard">5 Forces de Porter</span>
-          <span class="chip chip-soft">Esprit de synthèse</span>
+          <span class="chip chip-hard">Gestion d'Entreprise</span>
+          <span class="chip chip-hard">Organisation</span>
+          <span class="chip chip-soft">Rigueur</span>
         </div>
       </div>
       <div class="projet-footer">
-        <span><i class="fas fa-brain" style="color:var(--teal-primary);"></i> Recommandations stratégiques</span>
+        <span><i class="fas fa-check" style="color:var(--teal-primary);"></i> Recommandations</span>
         <span>ISCAM Business School</span>
       </div>
     </div>
@@ -2175,172 +2465,144 @@ body.dark-mode .pro-footer-bottom {
 
 <!-- ================= COMPETENCES SECTION ================= -->
 <section class="competences-section" id="competences">
-  <h2 class="section-title">Mes Compétences & Outils</h2>
-  <p class="section-subtitle">Savoir-faire méthodologiques, compétences managériales et maîtrise des outils d'analyse</p>
-
-  <!-- Category filter tabs -->
-  <div class="comp-filter-tabs">
-    <button class="comp-filter-btn active" onclick="filterCompetences('all', this)">Toutes</button>
-    <button class="comp-filter-btn" onclick="filterCompetences('managerial', this)">👥 Managériales</button>
-    <button class="comp-filter-btn" onclick="filterCompetences('business', this)">📈 Stratégie & Business</button>
-    <button class="comp-filter-btn" onclick="filterCompetences('tools', this)">🧠 Outils d'Analyse</button>
-    <button class="comp-filter-btn" onclick="filterCompetences('tech', this)">⚙️ Outils & Soft Skills</button>
-  </div>
+  <h2 class="section-title">Mes Compétences</h2>
+  <p class="section-subtitle">Hard skills opérationnelles, maîtrise des outils numériques, soft skills et langues</p>
 
   <div class="competences-grid">
-    <!-- Card 1: Compétences Managériales -->
-    <div class="competence-card" data-category="managerial">
+    <!-- 1. Hard Skills -->
+    <div class="competence-card">
       <h3>
-        <div class="icon" style="background: #dbeafe; color: #2563eb;">
-          <i class="fas fa-users"></i>
+        <div class="icon" style="background: rgba(5, 150, 105, 0.15); color: var(--teal-primary);">
+          <i class="fas fa-briefcase"></i>
         </div>
-        Compétences Managériales
+        Hard Skills
       </h3>
-      <div class="competence-item">
-        <label>Travail d'Équipe & Coopération <span>75%</span></label>
-        <div class="progress-bar"><div class="progress-fill" data-width="75%"></div></div>
-      </div>
-      <div class="competence-item">
-        <label>Gestion de Projet & Coordination <span>65%</span></label>
-        <div class="progress-bar"><div class="progress-fill" data-width="65%"></div></div>
-      </div>
-      <div class="competence-item">
-        <label>Résolution de Problèmes <span>65%</span></label>
-        <div class="progress-bar"><div class="progress-fill" data-width="65%"></div></div>
-      </div>
-      <div class="competence-item">
-        <label>Leadership Collaboratif <span>55%</span></label>
-        <div class="progress-bar"><div class="progress-fill" data-width="55%"></div></div>
-      </div>
-      <div class="competence-item">
-        <label>Prise de Décision Opérationnelle <span>55%</span></label>
-        <div class="progress-bar"><div class="progress-fill" data-width="55%"></div></div>
+      <div class="skills-block-list">
+        <div class="skill-block-item">
+          <i class="fas fa-user-check"></i>
+          <span>Accueil</span>
+        </div>
+        <div class="skill-block-item">
+          <i class="fas fa-shopping-cart"></i>
+          <span>Vente</span>
+        </div>
+        <div class="skill-block-item">
+          <i class="fas fa-cash-register"></i>
+          <span>Tenue de caisse & Comptabilité</span>
+        </div>
+        <div class="skill-block-item">
+          <i class="fas fa-tasks"></i>
+          <span>Gestion de projet & Coordination</span>
+        </div>
+        <div class="skill-block-item">
+          <i class="fas fa-boxes-stacked"></i>
+          <span>Stock</span>
+        </div>
       </div>
     </div>
 
-    <!-- Card 2: Compétences Business -->
-    <div class="competence-card" data-category="business">
+    <!-- 2. Outils numériques : Microsoft Windows & IA -->
+    <div class="competence-card">
       <h3>
-        <div class="icon" style="background: #ddd6fe; color: #7c3aed;">
-          <i class="fas fa-chart-pie"></i>
-        </div>
-        Stratégie & Business
-      </h3>
-      <div class="competence-item">
-        <label>Analyse Stratégique d'Entreprise <span>65%</span></label>
-        <div class="progress-bar"><div class="progress-fill" data-width="65%"></div></div>
-      </div>
-      <div class="competence-item">
-        <label>Marketing Mix (4P) & Positionnement <span>65%</span></label>
-        <div class="progress-bar"><div class="progress-fill" data-width="65%"></div></div>
-      </div>
-      <div class="competence-item">
-        <label>Gestion Financière & Budgétaire <span>55%</span></label>
-        <div class="progress-bar"><div class="progress-fill" data-width="55%"></div></div>
-      </div>
-      <div class="competence-item">
-        <label>Étude de Marché & Concurrence <span>60%</span></label>
-        <div class="progress-bar"><div class="progress-fill" data-width="60%"></div></div>
-      </div>
-      <div class="competence-item">
-        <label>Prospection & Business Development <span>55%</span></label>
-        <div class="progress-bar"><div class="progress-fill" data-width="55%"></div></div>
-      </div>
-    </div>
-
-    <!-- Card 3: Outils d'Analyses Décisionnelles -->
-    <div class="competence-card" data-category="tools">
-      <h3>
-        <div class="icon" style="background: #fef3c7; color: #d97706;">
-          <i class="fas fa-brain"></i>
-        </div>
-        Outils d'Analyses Décisionnelles
-      </h3>
-      <div class="competence-item">
-        <label>Matrice Eisenhower (Priorisation) <span>75%</span></label>
-        <span class="tool-info-tag">Distinction urgent vs important pour une gestion optimale du temps</span>
-        <div class="progress-bar"><div class="progress-fill" data-width="75%"></div></div>
-      </div>
-      <div class="competence-item">
-        <label>Analyse SWOT (Forces, Faiblesses, Opportunités, Menaces) <span>70%</span></label>
-        <span class="tool-info-tag">Diagnostic interne et externe pour orienter la décision stratégique</span>
-        <div class="progress-bar"><div class="progress-fill" data-width="70%"></div></div>
-      </div>
-      <div class="competence-item">
-        <label>Analyse PESTEL (Macro-environnement) <span>65%</span></label>
-        <span class="tool-info-tag">Veille politique, économique, sociale, technologique, écologique, légale</span>
-        <div class="progress-bar"><div class="progress-fill" data-width="65%"></div></div>
-      </div>
-      <div class="competence-item">
-        <label>5 Forces de Porter (Intensité concurrentielle) <span>60%</span></label>
-        <span class="tool-info-tag">Évaluation des menaces et du pouvoir de négociation des parties prenantes</span>
-        <div class="progress-bar"><div class="progress-fill" data-width="60%"></div></div>
-      </div>
-      <div class="competence-item">
-        <label>Loi de Pareto (Règle des 80/20) <span>65%</span></label>
-        <span class="tool-info-tag">Identification des 20% d'actions produisant 80% des résultats</span>
-        <div class="progress-bar"><div class="progress-fill" data-width="65%"></div></div>
-      </div>
-      <div class="competence-item">
-        <label>Modèle McKinsey 7S <span>50%</span></label>
-        <span class="tool-info-tag">Cohérence entre stratégie, structure, systèmes et compétences</span>
-        <div class="progress-bar"><div class="progress-fill" data-width="50%"></div></div>
-      </div>
-    </div>
-
-    <!-- Card 4: Outils Numériques & Bureautique -->
-    <div class="competence-card" data-category="tech">
-      <h3>
-        <div class="icon" style="background: #fce7f3; color: #ec4899;">
+        <div class="icon" style="background: rgba(37, 99, 235, 0.15); color: var(--blue-primary);">
           <i class="fas fa-laptop-code"></i>
         </div>
-        Outils Numériques & Bureautique
+        Outils Numériques : Windows & IA
       </h3>
-      <div class="competence-item">
-        <label>Pack Office (Excel, PowerPoint, Word) <span>70%</span></label>
-        <div class="progress-bar"><div class="progress-fill" data-width="70%"></div></div>
+      
+      <div class="tools-subgroup">
+        <div class="tools-subgroup-title">
+          <i class="fab fa-windows"></i> Microsoft Windows
+        </div>
+        <div class="tools-badge-list">
+          <span class="tool-pill"><i class="fas fa-file-word"></i> Word</span>
+          <span class="tool-pill"><i class="fas fa-file-excel"></i> Excel</span>
+          <span class="tool-pill"><i class="fas fa-file-powerpoint"></i> PowerPoint</span>
+        </div>
       </div>
-      <div class="competence-item">
-        <label>Google Workspace (Agenda, Docs, Drive) <span>75%</span></label>
-        <div class="progress-bar"><div class="progress-fill" data-width="75%"></div></div>
-      </div>
-      <div class="competence-item">
-        <label>Canva (Design & Supports de présentation) <span>70%</span></label>
-        <div class="progress-bar"><div class="progress-fill" data-width="70%"></div></div>
-      </div>
-      <div class="competence-item">
-        <label>Gestion et Suivi de caisse <span>75%</span></label>
-        <div class="progress-bar"><div class="progress-fill" data-width="75%"></div></div>
+
+      <div class="tools-subgroup" style="margin-top: 14px;">
+        <div class="tools-subgroup-title">
+          <i class="fas fa-brain"></i> Intelligence Artificielle (IA)
+        </div>
+        <div class="tools-badge-list">
+          <span class="tool-pill"><i class="fas fa-wand-magic-sparkles"></i> Google Studio</span>
+          <span class="tool-pill"><i class="fab fa-figma"></i> Figma</span>
+          <span class="tool-pill"><i class="fas fa-robot"></i> ChatGPT</span>
+          <span class="tool-pill"><i class="fas fa-comment-dots"></i> Claude</span>
+          <span class="tool-pill"><i class="fas fa-gem"></i> Gemini</span>
+        </div>
       </div>
     </div>
 
-    <!-- Card 5: Soft Skills & Langues -->
-    <div class="competence-card" data-category="tech">
+    <!-- 3. Outils numériques : Design & Montage -->
+    <div class="competence-card">
       <h3>
-        <div class="icon" style="background: #dcfce7; color: #10b981;">
-          <i class="fas fa-comments"></i>
+        <div class="icon" style="background: rgba(124, 58, 237, 0.15); color: var(--violet-primary);">
+          <i class="fas fa-palette"></i>
         </div>
-        Soft Skills & Communication
+        Outils Numériques : Design & Montage
       </h3>
-      <div class="competence-item">
-        <label>Adaptabilité & Flexibilité <span>90%</span></label>
-        <div class="progress-bar"><div class="progress-fill" data-width="90%"></div></div>
+      
+      <div class="tools-subgroup">
+        <div class="tools-subgroup-title">
+          <i class="fas fa-film"></i> Design & montage
+        </div>
+        <div class="tools-badge-list">
+          <span class="tool-pill"><i class="fas fa-video"></i> CapCut</span>
+          <span class="tool-pill"><i class="fas fa-pen-nib"></i> Canva</span>
+          <span class="tool-pill"><i class="fab fa-google"></i> Google Studio</span>
+          <span class="tool-pill"><i class="fas fa-cloud"></i> Google Workspace</span>
+        </div>
       </div>
-      <div class="competence-item">
-        <label>Esprit d'Initiative & Proactivité <span>85%</span></label>
-        <div class="progress-bar"><div class="progress-fill" data-width="85%"></div></div>
+
+      <p style="font-size: 12.5px; color: var(--text-tertiary); margin-top: 16px; line-height: 1.5;">
+        Conception de supports visuels, montage de présentations interactives et travail collaboratif en ligne.
+      </p>
+    </div>
+
+    <!-- 4. Soft Skills -->
+    <div class="competence-card">
+      <h3>
+        <div class="icon" style="background: rgba(239, 68, 68, 0.15); color: #dc2626;">
+          <i class="fas fa-heart"></i>
+        </div>
+        Soft Skills
+      </h3>
+      <div class="soft-skills-badges-grid">
+        <div class="soft-skill-badge"><i class="fas fa-calendar-check"></i> Organisation</div>
+        <div class="soft-skill-badge"><i class="fas fa-users"></i> Esprit d’équipe</div>
+        <div class="soft-skill-badge"><i class="fas fa-sync-alt"></i> Adaptabilité</div>
+        <div class="soft-skill-badge"><i class="fas fa-compass"></i> Autonome</div>
+        <div class="soft-skill-badge"><i class="fas fa-headphones"></i> Écoute active</div>
+        <div class="soft-skill-badge"><i class="fas fa-lightbulb"></i> Curieux</div>
+        <div class="soft-skill-badge"><i class="fas fa-comments"></i> Communication</div>
+        <div class="soft-skill-badge"><i class="fas fa-bolt"></i> Esprit d’initiative</div>
+        <div class="soft-skill-badge"><i class="fas fa-book-open"></i> Apprentissage continu</div>
       </div>
-      <div class="competence-item">
-        <label>Français Professionnel <span>85%</span></label>
-        <div class="progress-bar"><div class="progress-fill" data-width="85%"></div></div>
-      </div>
-      <div class="competence-item">
-        <label>Communication Orale & Médiation <span>75%</span></label>
-        <div class="progress-bar"><div class="progress-fill" data-width="75%"></div></div>
-      </div>
-      <div class="competence-item">
-        <label>Anglais Professionnel <span>55%</span></label>
-        <div class="progress-bar"><div class="progress-fill" data-width="55%"></div></div>
+    </div>
+
+    <!-- 5. Langues -->
+    <div class="competence-card">
+      <h3>
+        <div class="icon" style="background: rgba(16, 185, 129, 0.15); color: var(--teal-primary);">
+          <i class="fas fa-globe"></i>
+        </div>
+        Langues
+      </h3>
+      <div style="display: flex; flex-direction: column; gap: 12px;">
+        <div class="lang-tag-pill">
+          <span>Français</span>
+          <span class="lang-level-badge">Professionnel</span>
+        </div>
+        <div class="lang-tag-pill">
+          <span>Anglais</span>
+          <span class="lang-level-badge">Niveau intermédiaire</span>
+        </div>
+        <div class="lang-tag-pill">
+          <span>Malagasy</span>
+          <span class="lang-level-badge">Langue maternelle</span>
+        </div>
       </div>
     </div>
   </div>
@@ -2348,39 +2610,38 @@ body.dark-mode .pro-footer-bottom {
 
 <!-- ================= CENTRES D'INTERET ================= -->
 <section class="interets-section" id="interets">
-  <h2 class="section-title">Centres d'Intérêt</h2>
-  <p class="section-subtitle">Passions personnelles qui forgent endurance, équilibre et ouverture d'esprit</p>
+  <h2 class="section-title">Centres d'intérêt</h2>
+  <p class="section-subtitle">Activités personnelles forgeant régularité, endurance et équilibre</p>
 
   <div class="interets-grid">
     <div class="interet-card">
       <div class="interet-icon"><i class="fas fa-chart-line"></i></div>
       <h3>Entrepreneuriat</h3>
-      <p>Veille active sur les modèles économiques émergents, l'innovation locale et les startups malgaches.</p>
+      <p>Veille active sur les modèles économiques locaux, les PME malgaches et les démarches de structuration d'activités.</p>
     </div>
 
     <div class="interet-card">
       <div class="interet-icon"><i class="fas fa-handshake"></i></div>
       <h3>Networking</h3>
-      <p>Participation à des rencontres professionnelles, salons et ateliers de partage d'expériences managériales.</p>
+      <p>Participation à des échanges professionnels, salons et ateliers de partage d'expériences en gestion d'entreprise.</p>
     </div>
 
     <div class="interet-card">
       <div class="interet-icon"><i class="fas fa-person-running"></i></div>
       <h3>Sport & Trail</h3>
-      <p>Course à pied et randonnées en nature : développement de la ténacité, de l'endurance et du dépassement de soi.</p>
+      <p>Course à pied et randonnées en nature : maintien de la discipline personnelle, de l'endurance et de la régularité.</p>
     </div>
 
     <div class="interet-card">
       <div class="interet-icon"><i class="fas fa-plane"></i></div>
       <h3>Voyage & Découverte</h3>
-      <p>Exploration culturelle, compréhension des réalités socio-économiques et curiosité pour les traditions locales.</p>
+      <p>Découverte des réalités régionales à Madagascar, curiosité pour le patrimoine artisanal et les échanges interculturels.</p>
     </div>
 
     <div class="interet-card">
       <div class="interet-icon"><i class="fas fa-spa"></i></div>
-      <h3>Massages & Bien-être</h3>
-      <p>Pratique du massage californien : écoute attentive, sens du toucher, gestion du stress et recherche d'harmonie.</p>
-      <span class="year" style="display:inline-block; margin-top:8px;">Objectif : Pratique de 100 massages (en cours)</span>
+      <h3>Bien-être et gestion du stress</h3>
+      <p>Pratique d'exercices de respiration et de relaxation favorisant la concentration, le calme et la gestion du stress au quotidien.</p>
     </div>
   </div>
 </section>
@@ -2388,7 +2649,7 @@ body.dark-mode .pro-footer-bottom {
 <!-- ================= CONTACT SECTION ================= -->
 <section class="contact-section" id="contact">
   <h2 class="section-title">Prenons Contact</h2>
-  <p class="section-subtitle">Une opportunité, un projet ou une question ? Échangeons dès maintenant.</p>
+  <p class="section-subtitle">Disponible pour échanger sur toute opportunité de collaboration en gestion et digitalisation</p>
 
   <!-- Cartes de contact rapide -->
   <div class="contact-fast-grid">
@@ -2410,14 +2671,17 @@ body.dark-mode .pro-footer-bottom {
 
     <div class="contact-info-card">
       <div class="card-title"><i class="fas fa-map-marker-alt" style="color:#f87171;"></i> Localisation</div>
-      <div class="card-value">Tana</div>
+      <div class="card-value">Antananarivo / Antsirabe</div>
       <div style="font-size: 13px; color: var(--text-secondary); margin-top: 4px;">Disponible pour missions sur place ou à distance</div>
     </div>
   </div>
 
   <div class="contact-card">
-    <p>Vous souhaitez collaborer ou discuter d'un projet managérial ?</p>
+    <p>Vous souhaitez échanger sur une mission ou une opportunité professionnelle ?</p>
     <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:15px; margin-top:15px;">
+      <a href="tel:+261349289556" class="contact-btn" style="text-decoration:none;">
+        <i class="fas fa-phone-alt"></i> Appeler (+261 34 92 895 56)
+      </a>
       <button class="contact-btn" onclick="scriptEmail()" style="cursor: pointer;">
         <i class="fas fa-paper-plane"></i> Envoyer un email direct
       </button>
@@ -2425,28 +2689,16 @@ body.dark-mode .pro-footer-bottom {
         <i class="fab fa-linkedin"></i> Profil LinkedIn
       </a>
       <a href="index.html" class="contact-btn" style="background:rgba(255,255,255,0.7); color:var(--text-primary); border:1px solid rgba(226,232,240,0.9); box-shadow:none;">
-        <i class="fas fa-home"></i> Retour aux liens officiels
+        <i class="fas fa-home"></i> Accueil
       </a>
     </div>
   </div>
 </section>
 
-<!-- ================= PROFESSIONAL MINIMAL FOOTER ================= -->
+<!-- ================= COMPACT MINIMAL FOOTER ================= -->
 <footer>
-  <div class="pro-footer-container">
-    <div class="pro-footer-brand">
-      <div class="brand-name">Rolland RANDRIAMANAMPY</div>
-      <div class="brand-sub">Étudiant en 3ème année de Licence en Management et Développement d'Entreprise • ISCAM Business School</div>
-      <div class="brand-meta">
-        <span><i class="fas fa-map-marker-alt"></i> Tana</span>
-        <span><i class="fas fa-envelope"></i> rollandrandria102@gmail.com</span>
-        <span><i class="fas fa-phone"></i> +261 34 92 895 56</span>
-      </div>
-    </div>
-
-    <div class="pro-footer-bottom">
-      <p class="copyright">© 2026 Rolland RANDRIAMANAMPY. Tous droits réservés.</p>
-    </div>
+  <div class="pro-footer-compact">
+    <span>Rolland RANDRIAMANAMPY • © 2026 Tous droits réservés.</span>
   </div>
 </footer>
 
@@ -2463,35 +2715,58 @@ body.dark-mode .pro-footer-bottom {
       <h2 style="font-size: 22px; margin-bottom: 5px; color: var(--text-primary);">Rolland RANDRIAMANAMPY</h2>
       <p style="color: var(--text-secondary); font-size: 14px;">Étudiant en 3ème année de Licence en Management et Développement d'Entreprise (MDE) • ISCAM Business School</p>
       <p style="font-size: 13px; color: var(--text-tertiary); margin-top: 4px;">
-        <i class="fas fa-map-marker-alt"></i> Tana • <i class="fas fa-envelope"></i> rollandrandria102@gmail.com • <i class="fas fa-phone"></i> +261 34 92 895 56
+        <i class="fas fa-map-marker-alt"></i> Antananarivo / Antsirabe • <i class="fas fa-envelope"></i> rollandrandria102@gmail.com • <i class="fas fa-phone"></i> +261 34 92 895 56
       </p>
     </div>
 
     <div style="margin-bottom: 20px;">
       <h3 style="font-size: 15px; color: var(--teal-primary); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px;">Profil & Synthèse</h3>
       <p style="font-size: 13.5px; line-height: 1.6; color: var(--text-secondary);">
-        Étudiant dynamique et rigoureux en 3ème année de Licence en Management et Développement d'Entreprise. Doté d'expériences réussies en coordination de projet, prospection commerciale (MBO), tenue de caisse et médiation culturelle. Fort intérêt pour le développement des organisations et la prise de décision analytique.
+        Consultant junior en entreprise. Etudiant en 3ème année de Licence en Management et Développement d'Entreprise à l'ISCAM Business Shool. J'interviens dans la digitalisation, l'analyse et diagnostic, gestion et coordination de projet, projet culturelle. Je suis ouvert à toute collaboration.
       </p>
     </div>
 
     <div style="margin-bottom: 20px;">
       <h3 style="font-size: 15px; color: var(--teal-primary); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px;">Expériences Professionnelles</h3>
-      <div style="margin-bottom: 12px;">
+      
+      <!-- Expérience 1 : SARIHAZO -->
+      <div style="margin-bottom: 14px;">
         <div style="display:flex; justify-content:space-between; font-weight:700; font-size:14px;">
-          <span>Stage Marketing Culturel & Gestion de Projet</span>
-          <span style="font-size:12px; color:var(--text-tertiary);">Avr. 2025 - Août 2025</span>
+          <span>Stagiaire en gestion de projet et digitalisation</span>
+          <span style="font-size:12px; color:var(--text-tertiary);">23/03/26 - 29/08/26</span>
         </div>
-        <div style="font-size:13px; color:var(--text-secondary); margin-bottom: 4px;">ID'OM ART CONCEPT SARL & ISCAM Business School</div>
-        <p style="font-size:12.5px; color:var(--text-secondary); line-height:1.4;">Coordination interne, prospection de partenaires, accueil de délégations internationales, conception d'un espace muséal et application de la méthode MBO.</p>
+        <div style="font-size:13px; color:var(--text-secondary); margin-bottom: 4px;">SARIHAZO SARL</div>
+        <p style="font-size:12.5px; color:var(--text-secondary); line-height:1.4;">Participation à la mise en place du logiciel de gestion Appihazo, analyse des méthodes de travail et de la gestion des stocks, test des outils de gestion, suivi des budgets et indicateurs.</p>
       </div>
 
+      <!-- Expérience 2 : ID'OM ART CONCEPT -->
+      <div style="margin-bottom: 14px;">
+        <div style="display:flex; justify-content:space-between; font-weight:700; font-size:14px;">
+          <span>Stage Marketing Culturel & Gestion de Projet</span>
+          <span style="font-size:12px; color:var(--text-tertiary);"><!-- À COMPLÉTER : DATES EXACTES --> [DATES EXACTES]</span>
+        </div>
+        <div style="font-size:13px; color:var(--text-secondary); margin-bottom: 4px;">ISCAM BUSINESS SCHOOL & ID'OM ART CONCEPT SARL</div>
+        <p style="font-size:12.5px; color:var(--text-secondary); line-height:1.4;">Coordination opérationnelle, prospection de partenaires, accueil de délégations, participation à l'aménagement spatial de la salle d'exposition et application de la méthode MBO.</p>
+      </div>
+
+      <!-- Expérience 3 : Petit Musée -->
+      <div style="margin-bottom: 14px;">
+        <div style="display:flex; justify-content:space-between; font-weight:700; font-size:14px;">
+          <span>Responsable de Point de Vente & Médiation Culturelle</span>
+          <span style="font-size:12px; color:var(--text-tertiary);"><!-- À COMPLÉTER : DATES EXACTES --> [DATES EXACTES]</span>
+        </div>
+        <div style="font-size:13px; color:var(--text-secondary); margin-bottom: 4px;">ID'OM ART CONCEPT SARL — Petit Musée de la Marqueterie</div>
+        <p style="font-size:12.5px; color:var(--text-secondary); line-height:1.4;">Accueil des visiteurs, merchandising visuel, conseil et vente d'œuvres d'art, tenue quotidienne du journal de caisse et inventaire des stocks.</p>
+      </div>
+
+      <!-- Expérience 4 : Alliance Française -->
       <div>
         <div style="display:flex; justify-content:space-between; font-weight:700; font-size:14px;">
-          <span>Responsable de Point de Vente</span>
-          <span style="font-size:12px; color:var(--text-tertiary);">Fév. 2024 - Août 2024</span>
+          <span>Agent d'accueil</span>
+          <span style="font-size:12px; color:var(--text-tertiary);">01/07/23 - 31/12/23</span>
         </div>
-        <div style="font-size:13px; color:var(--text-secondary); margin-bottom: 4px;">Petit Musée de la Marqueterie (ID'OM ART CONCEPT)</div>
-        <p style="font-size:12.5px; color:var(--text-secondary); line-height:1.4;">Accueil, merchandising visuel, négociation et vente d'œuvres d'art, tenue sans faille du journal de caisse.</p>
+        <div style="font-size:13px; color:var(--text-secondary); margin-bottom: 4px;">Alliance Française d'Ambositra</div>
+        <p style="font-size:12.5px; color:var(--text-secondary); line-height:1.4;">Accueil et orientation des visiteurs, suivi des inscriptions, tenue du journal de caisse, aide au bibliothécaire.</p>
       </div>
     </div>
 
@@ -2513,18 +2788,30 @@ body.dark-mode .pro-footer-bottom {
       </div>
     </div>
 
+    <div style="margin-bottom: 20px;">
+      <h3 style="font-size: 15px; color: var(--teal-primary); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px;">Compétences</h3>
+      <div style="font-size: 13px; line-height: 1.6; color: var(--text-secondary);">
+        <div style="margin-bottom: 6px;">
+          <strong style="color:var(--text-primary);">Hard skills :</strong> Accueil, Vente, Tenue de caisse & Comptabilité, Gestion de projet & Coordination, Stock.
+        </div>
+        <div style="margin-bottom: 6px;">
+          <strong style="color:var(--text-primary);">Outils numériques :</strong>
+          <ul style="margin: 3px 0 0 18px; padding: 0;">
+            <li><em>Microsoft Windows :</em> Word, Excel, PowerPoint</li>
+            <li><em>IA :</em> Google Studio, Figma, ChatGPT, Claude, Gemini</li>
+            <li><em>Design & montage :</em> CapCut, Canva, Google Studio & Workspace</li>
+          </ul>
+        </div>
+        <div>
+          <strong style="color:var(--text-primary);">Soft skills :</strong> Organisation, Esprit d’équipe, Adaptabilité, Autonome, Écoute active, Curieux, Communication, Esprit d’initiative, Apprentissage continu.
+        </div>
+      </div>
+    </div>
+
     <div style="margin-bottom: 25px;">
-      <h3 style="font-size: 15px; color: var(--teal-primary); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px;">Outils d'Analyse & Compétences Clés</h3>
-      <div style="display:flex; flex-wrap:wrap; gap:6px;">
-        <span class="chip chip-hard">Matrice Eisenhower</span>
-        <span class="chip chip-hard">SWOT</span>
-        <span class="chip chip-hard">PESTEL</span>
-        <span class="chip chip-hard">5 Forces de Porter</span>
-        <span class="chip chip-hard">Loi de Pareto</span>
-        <span class="chip chip-hard">Management MBO</span>
-        <span class="chip chip-hard">Pack Office / Excel</span>
-        <span class="chip chip-soft">Communication</span>
-        <span class="chip chip-soft">Rigueur & Analyse</span>
+      <h3 style="font-size: 15px; color: var(--teal-primary); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px;">Langues</h3>
+      <div style="font-size: 13px; color: var(--text-secondary);">
+        Français : Professionnel • Anglais : Niveau intermédiaire • Malagasy : Langue maternelle
       </div>
     </div>
 
