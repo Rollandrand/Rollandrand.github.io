@@ -1,0 +1,81 @@
+/* ==========================================================================
+   SYSTÈME GLOBAL CENTRALISÉ DE TRANSITIONS DE PAGES
+   - Fade In + Slide Up à l'entrée (380 ms, ease-in-out)
+   - Fade Out + léger mouvement vertical à la sortie (300 ms, ease-in-out)
+   - Respecte prefers-reduced-motion et ne bloque jamais les éléments fixes
+   ========================================================================== */
+
+:root {
+  --pt-enter-duration: 380ms;
+  --pt-exit-duration: 300ms;
+  --pt-ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --pt-enter-offset: 16px;
+  --pt-exit-offset: -12px;
+}
+
+/* Empêche tout flash brutal avant le déclenchement de l'animation d'entrée */
+html.pt-enter-init body > :not(script):not(style):not(noscript):not(.pt-no-transition):not(.navbar-wrapper):not(.section-view-topbar):not(#reading-progress):not(.lightbox-overlay):not(.modal):not(.scroll-top-btn) {
+  opacity: 0;
+  transform: translate3d(0, var(--pt-enter-offset), 0);
+}
+
+/* Entrée fluide : Fade In + Slide Up */
+body.pt-entering > :not(script):not(style):not(noscript):not(.pt-no-transition):not(.navbar-wrapper):not(.section-view-topbar):not(#reading-progress):not(.lightbox-overlay):not(.modal):not(.scroll-top-btn) {
+  animation: ptFadeSlideIn var(--pt-enter-duration) var(--pt-ease) both;
+  will-change: opacity, transform;
+}
+
+/* Sortie fluide : Fade Out + léger glissement vertical vers le haut */
+body.pt-exiting > :not(script):not(style):not(noscript):not(.pt-no-transition):not(.navbar-wrapper):not(.section-view-topbar):not(#reading-progress):not(.lightbox-overlay):not(.modal):not(.scroll-top-btn) {
+  animation: ptFadeSlideOut var(--pt-exit-duration) var(--pt-ease) both !important;
+  pointer-events: none !important;
+  will-change: opacity, transform;
+}
+
+/* Transition douce réutilisable pour les changements de vue internes (panneaux) */
+.pt-section-exiting {
+  animation: ptFadeSlideOut 260ms var(--pt-ease) both !important;
+  pointer-events: none !important;
+  will-change: opacity, transform;
+}
+
+.pt-section-entering {
+  animation: ptFadeSlideIn var(--pt-enter-duration) var(--pt-ease) both !important;
+  will-change: opacity, transform;
+}
+
+@keyframes ptFadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, var(--pt-enter-offset), 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes ptFadeSlideOut {
+  from {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(0, var(--pt-exit-offset), 0);
+  }
+}
+
+/* Accessibilité : désactivation propre des mouvements si demandé par le système */
+@media (prefers-reduced-motion: reduce) {
+  html.pt-enter-init body > :not(script):not(style):not(noscript):not(.pt-no-transition):not(.navbar-wrapper):not(.section-view-topbar):not(#reading-progress):not(.lightbox-overlay):not(.modal):not(.scroll-top-btn),
+  body.pt-entering > :not(script):not(style):not(noscript):not(.pt-no-transition):not(.navbar-wrapper):not(.section-view-topbar):not(#reading-progress):not(.lightbox-overlay):not(.modal):not(.scroll-top-btn),
+  body.pt-exiting > :not(script):not(style):not(noscript):not(.pt-no-transition):not(.navbar-wrapper):not(.section-view-topbar):not(#reading-progress):not(.lightbox-overlay):not(.modal):not(.scroll-top-btn),
+  .pt-section-exiting,
+  .pt-section-entering {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

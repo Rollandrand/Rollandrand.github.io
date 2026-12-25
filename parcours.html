@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rolland Randriamanampy, consultant junior en gestion et digitalisation des PME, Madagascar</title>
-<meta name="description" content="Consultant junior en entreprise. Digitalisation des processus, analyse et suivi des stocks, gestion opérationnelle. Ouvert à toute collaboration.">
-<meta property="og:title" content="Rolland Randriamanampy, consultant junior en entreprise, Madagascar">
-<meta property="og:description" content="Consultant junior en entreprise. Digitalisation des processus, analyse et suivi des stocks, gestion opérationnelle. Ouvert à toute collaboration.">
+<title>Rolland Randriamanampy, étudiant en Management et Développement d'Entreprise, Madagascar</title>
+<meta name="description" content="Étudiant en 3ème année de Management et Développement d'Entreprise à l'ISCAM. Digitalisation des processus, analyse et suivi des stocks, gestion opérationnelle. Ouvert à toute collaboration.">
+<meta property="og:title" content="Rolland Randriamanampy, étudiant en Management et Développement d'Entreprise, Madagascar">
+<meta property="og:description" content="Étudiant en 3ème année de Management et Développement d'Entreprise à l'ISCAM. Digitalisation des processus, analyse et suivi des stocks, gestion opérationnelle. Ouvert à toute collaboration.">
 <meta property="og:image" content="src/assets/images/rolland_portrait_hd_1798216228174.jpg">
 <meta property="og:url" content="https://rollandrand.github.io/parcours.html">
 
@@ -849,19 +849,25 @@ body.dark-mode .section-subtitle {
 /* ========================================= */
 .tabs {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
-  gap: 10px;
-  margin-bottom: 40px;
+  align-items: center;
+  gap: 8px 10px;
+  max-width: 100%;
+  margin-bottom: 36px;
 }
 
 .tab-btn {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 10px 22px;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 20px;
   border-radius: 25px;
   font-weight: 700;
   font-size: 13.5px;
+  white-space: nowrap;
+  max-width: 100%;
   cursor: pointer;
   border: 1px solid rgba(226, 232, 240, 0.9);
   background: linear-gradient(135deg, #ffffff, #f1f5f9);
@@ -870,6 +876,18 @@ body.dark-mode .section-subtitle {
     0 6px 15px rgba(100, 116, 139, 0.1),
     inset 0 1px 2px #ffffff;
   transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@media (max-width: 640px) {
+  .tabs {
+    gap: 8px;
+    margin-bottom: 28px;
+  }
+  .tab-btn {
+    padding: 8px 13px;
+    font-size: 12px;
+    gap: 5px;
+  }
 }
 
 body.dark-mode .tab-btn {
@@ -2742,6 +2760,7 @@ body.dark-mode.poster-mode .hero-poster {
   align-items: center;
   justify-content: center;
   cursor: pointer;
+  flex-shrink: 0;
   font-size: 14px;
   transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
 }
@@ -3096,11 +3115,8 @@ body.dark-mode .apropos-card h2 {
     height: 52px;
   }
   .section-view-topbar {
-    padding: 0 12px;
-    gap: 8px;
-  }
-  .back-to-poster-btn span {
-    display: none;
+    padding: 0 16px;
+    gap: 10px;
   }
   .apropos-card {
     padding: 28px 20px;
@@ -4148,19 +4164,10 @@ body.dark-mode .social-icons a {
 
 <!-- ================= BARRE SUPÉRIEURE (VUE SECTION OUVERTE) ================= -->
 <div class="section-view-topbar" id="sectionViewTopbar">
-  <button type="button" class="back-to-poster-btn" onclick="closePortfolioSection()" aria-label="Retour au poster">
+  <button type="button" class="back-to-poster-btn" onclick="closePortfolioSection()" aria-label="Retour au menu Mon parcours">
     <i class="fas fa-arrow-left"></i>
-    <span>Retour</span>
+    <span>Menu</span>
   </button>
-
-  <nav class="section-quick-nav" aria-label="Navigation des sections">
-    <button type="button" class="section-quick-link" data-section="apropos" onclick="openPortfolioSection('apropos')">Profil</button>
-    <button type="button" class="section-quick-link" data-section="parcours" onclick="openPortfolioSection('parcours')">Parcours</button>
-    <button type="button" class="section-quick-link" data-section="projets" onclick="openPortfolioSection('projets')">Projets</button>
-    <button type="button" class="section-quick-link" data-section="competences" onclick="openPortfolioSection('competences')">Compétences</button>
-    <button type="button" class="section-quick-link" data-section="interets" onclick="openPortfolioSection('interets')">Intérêts</button>
-    <button type="button" class="section-quick-link" data-section="contact" onclick="openPortfolioSection('contact')">Contact</button>
-  </nav>
 
   <button type="button" class="poster-theme-btn" onclick="toggleTheme()" title="Basculer le mode nuit et jour" aria-label="Mode nuit et jour">
     <i class="fas fa-moon"></i>
@@ -4215,7 +4222,7 @@ body.dark-mode .social-icons a {
 
       <div class="poster-attribution">
         <span>Rolland RANDRIAMANAMPY</span>
-        <span>Consultant junior PME</span>
+        <span>Étudiant en Management</span>
       </div>
     </div>
 
@@ -4312,7 +4319,7 @@ body.dark-mode .social-icons a {
       <img src="src/assets/images/rolland_portrait_hd_1798216228174.jpg" alt="Rolland RANDRIAMANAMPY">
     </div>
     <h1>Rolland RANDRIAMANAMPY</h1>
-    <h2>Consultant junior en structuration, analyse et diagnostic & digitalisation des PME</h2>
+    <h2>Étudiant en Management et Développement d'Entreprise • Structuration, analyse, diagnostic &amp; digitalisation des PME</h2>
 
     <p>
       Etudiant en 3ème année de Licence en Management et Développement d'Entreprise à l'ISCAM Business Shool. J'interviens dans la digitalisation, l'analyse et diagnostic, gestion et coordination de projet, projet culturelle. Je suis ouvert à toute collaboration.
@@ -4381,13 +4388,7 @@ body.dark-mode .social-icons a {
 
           <ul>
             <li><strong>Parcours :</strong> 3ème année de Licence en Management et Développement d'Entreprise (MDE).</li>
-            <li><strong>Pédagogie active :</strong> Études de cas réels, simulations d'entreprises, projets de groupe et immersions terrain.</li>
-            <li><strong>Objectif :</strong> Développer des compétences opérationnelles et managériales adaptées au développement des organisations.</li>
           </ul>
-
-          <div class="achievement-box">
-            <strong>Acquis majeurs :</strong> Pratique de la gestion d'entreprise, coordination de projets et gestion opérationnelle par objectifs.
-          </div>
         </div>
       </div>
 
@@ -4398,9 +4399,9 @@ body.dark-mode .social-icons a {
           <div class="timeline-icon" style="background: linear-gradient(135deg, rgba(124, 58, 237, 0.15), rgba(168, 85, 247, 0.15)); color: var(--violet-primary);">
             <i class="fas fa-award"></i>
           </div>
-          <h3>Baccalauréat Scientifique (Série D)</h3>
-          <div class="school">Lycée RAKOTOARISOA AMBOSITRA</div>
-          <span class="year">Bachelier 2020</span>
+          <h3>Baccalauréat série D</h3>
+          <div class="school">Lycée RAKOTOARISOA Ambositra</div>
+          <span class="year">2020</span>
         </div>
       </div>
     </div>
@@ -4422,36 +4423,16 @@ body.dark-mode .social-icons a {
           <span class="year">23/03/26 - 29/08/26</span>
 
           <ul>
-            <li><strong>Digitalisation & Progiciel :</strong> Participer à la mise en place du logiciel de gestion Appihazo.</li>
-            <li><strong>Analyse organisationnelle :</strong> Analyser les méthodes de travail et la gestion des stocks.</li>
-            <li><strong>Tests & Recette :</strong> Tester les outils de gestion des stocks, de production et de restauration.</li>
-            <li><strong>Documentation :</strong> Rédiger un guide d'utilisation et des fiches de procédures.</li>
-            <li><strong>Pilotage :</strong> Participer au suivi des budgets et des indicateurs de performance.</li>
+            <li>Participer à la mise en place du logiciel de gestion Appihazo.</li>
+            <li>Analyser les méthodes de travail et la gestion des stocks.</li>
+            <li>Tester les outils de gestion des stocks, de production et de restauration.</li>
+            <li>Rédiger un guide d'utilisation et des fiches de procédures.</li>
+            <li>Participer au suivi des budgets et des indicateurs de performance.</li>
           </ul>
-
-          <div class="achievement-box">
-            <strong>Résultat :</strong> Mise en service du logiciel Appihazo, fiches de procédures rédigées et utilisateurs accompagnés <!-- À COMPLÉTER : chiffre -->.
-          </div>
-
-          <div class="skills-tags-container">
-            <div class="skills-tags-group">
-              <span class="skills-group-label">Hard Skills :</span>
-              <span class="chip chip-hard">Digitalisation (Appihazo)</span>
-              <span class="chip chip-hard">Gestion des stocks</span>
-              <span class="chip chip-hard">Fiches de procédures</span>
-              <span class="chip chip-hard">Suivi budgétaire</span>
-            </div>
-            <div class="skills-tags-group">
-              <span class="skills-group-label">Soft Skills :</span>
-              <span class="chip chip-soft">Rigueur méthodologique</span>
-              <span class="chip chip-soft">Capacité d'analyse</span>
-              <span class="chip chip-soft">Pédagogie</span>
-            </div>
-          </div>
         </div>
       </div>
 
-      <!-- Expérience 2 : ID'OM ART CONCEPT SARL -->
+      <!-- Expérience 2 : ID'OM ART CONCEPT -->
       <div class="timeline-item timeline-experience">
         <div class="timeline-dot"></div>
         <div class="timeline-content">
@@ -4461,80 +4442,40 @@ body.dark-mode .social-icons a {
           <div class="timeline-icon" style="background: linear-gradient(135deg, rgba(255, 107, 0, 0.15), rgba(249, 115, 22, 0.15)); color: var(--orange-primary);">
             <i class="fas fa-briefcase"></i>
           </div>
-          <h3>Stage Professionnel — Marketing Culturel & Gestion de Projet</h3>
-          <div class="school">ISCAM BUSINESS SCHOOL & ID'OM ART CONCEPT SARL</div>
+          <h3>Stagiaire en marketing culturel et gestion du projet</h3>
+          <div class="school">ID'OM ART CONCEPT</div>
           <span class="year">04/10/25 - 30/10/25</span>
 
           <ul>
-            <li><strong>Assistance opérationnelle :</strong> Coordination des activités opérationnelles internes et transmission des informations.</li>
-            <li><strong>Prospection Commerciale B2B/B2C :</strong> Ciblage et démarchage commercial de partenaires culturels et touristiques.</li>
-            <li><strong>Accueil & Relations Visiteurs :</strong> Accueil et médiation auprès des délégations et visiteurs en français et anglais.</li>
-            <li><strong>Conception Muséale :</strong> Participation à l'aménagement spatial d'une nouvelle salle d'exposition d'œuvres d'art.</li>
-            <li><strong>Méthodologie MBO :</strong> Application de la gestion par objectifs (Management by Objectives) pour le suivi des contacts.</li>
+            <li>Assister la Direction dans la coordination des activités internes</li>
+            <li>Réaliser une mission de prospection commerciale</li>
+            <li>Suivre une formation à la méthode de gestion par objectifs (MBO)</li>
+            <li>Accueillir et accompagner des visiteurs étrangers</li>
+            <li>Concevoir et mettre en place une salle d'exposition muséale</li>
           </ul>
-
-          <div class="achievement-box">
-            <strong>Résultat :</strong> Salle d'exposition aménagée et contacts partenaires qualifiés <!-- À COMPLÉTER : chiffre -->.
-          </div>
-
-          <div class="skills-tags-container">
-            <div class="skills-tags-group">
-              <span class="skills-group-label">Hard Skills :</span>
-              <span class="chip chip-hard">Gestion de projet</span>
-              <span class="chip chip-hard">Méthode MBO</span>
-              <span class="chip chip-hard">Prospection commerciale</span>
-              <span class="chip chip-hard">Scénographie muséale</span>
-            </div>
-            <div class="skills-tags-group">
-              <span class="skills-group-label">Soft Skills :</span>
-              <span class="chip chip-soft">Autonomie</span>
-              <span class="chip chip-soft">Sens des responsabilités</span>
-              <span class="chip chip-soft">Communication interculturelle</span>
-            </div>
-          </div>
         </div>
       </div>
 
-      <!-- Expérience 3 : Petit Musée de la Marqueterie -->
+      <!-- Expérience 3 : Petit Musée de la Marqueterie d'Ambositra -->
       <div class="timeline-item timeline-experience">
         <div class="timeline-dot"></div>
         <div class="timeline-content">
           <div class="timeline-school-frame">
-            <img src="LOGO IDOMART.jpg" alt="ID'OM ART CONCEPT SARL" class="timeline-school-image">
+            <img src="LOGO IDOMART.jpg" alt="Petit Musée de la Marqueterie d'Ambositra" class="timeline-school-image">
           </div>
           <div class="timeline-icon" style="background: linear-gradient(135deg, rgba(37, 99, 235, 0.15), rgba(56, 189, 248, 0.15)); color: var(--blue-primary);">
             <i class="fas fa-store"></i>
           </div>
-          <h3>Responsable de Point de Vente & Médiation Culturelle</h3>
-          <div class="school">ID'OM ART CONCEPT SARL — Petit Musée de la Marqueterie</div>
-          <span class="year">01/01/24 - 31/08/24 (Janv. 2024 - Août 2024)</span>
+          <h3>Responsable d'un point de vente</h3>
+          <div class="school">PETIT MUSEE DE LA MARQUETERIE D'AMBOSITRA</div>
+          <span class="year">01/01/24 - 31/08/24</span>
 
           <ul>
-            <li><strong>Accueil & Relation Clientèle :</strong> Prise en charge des visiteurs locaux et internationaux, présentation des pièces de marqueterie.</li>
-            <li><strong>Merchandising Visuel :</strong> Agencement des présentoirs pour valoriser les créations artisanales.</li>
-            <li><strong>Vente & Conseil :</strong> Information client et vente directe des œuvres d'art.</li>
-            <li><strong>Gestion Financière & Tenue de Caisse :</strong> Tenue quotidienne du journal de caisse et inventaires des pièces.</li>
+            <li>Accueillir les visiteurs du Petit Musée de la Marqueterie</li>
+            <li>Agencer les produits destinés à la vente</li>
+            <li>Assurer la vente des marqueteries d'art</li>
+            <li>Tenir et mettre à jour le journal de caisse</li>
           </ul>
-
-          <div class="achievement-box">
-            <strong>Résultat :</strong> Tenue régulière du journal de caisse et inventaires de stocks effectués <!-- À COMPLÉTER : chiffre -->.
-          </div>
-
-          <div class="skills-tags-container">
-            <div class="skills-tags-group">
-              <span class="skills-group-label">Hard Skills :</span>
-              <span class="chip chip-hard">Merchandising & Agencement</span>
-              <span class="chip chip-hard">Tenue de Caisse</span>
-              <span class="chip chip-hard">Accueil & Vente</span>
-              <span class="chip chip-hard">Suivi des Stocks</span>
-            </div>
-            <div class="skills-tags-group">
-              <span class="skills-group-label">Soft Skills :</span>
-              <span class="chip chip-soft">Sens du service</span>
-              <span class="chip chip-soft">Rigueur financière</span>
-              <span class="chip chip-soft">Écoute client</span>
-            </div>
-          </div>
         </div>
       </div>
 
@@ -4549,35 +4490,15 @@ body.dark-mode .social-icons a {
             <i class="fas fa-landmark"></i>
           </div>
           <h3>Agent d'accueil</h3>
-          <div class="school">Alliance Française d'Ambositra</div>
+          <div class="school">ALLIANCE FRANCAISE D'AMBOSITRA</div>
           <span class="year">01/07/23 - 31/12/23</span>
 
           <ul>
-            <li><strong>Accueil physique :</strong> Accueil et orientation des visiteurs, étudiants et usagers du centre.</li>
-            <li><strong>Gestion administrative :</strong> Suivi et enregistrement des inscriptions aux cours et activités culturelles.</li>
-            <li><strong>Caisse :</strong> Tenue quotidienne du journal de caisse et encaissement des droits d'inscription.</li>
-            <li><strong>Appui documentaire :</strong> Aide au bibliothécaire pour le classement et le prêt des ouvrages.</li>
+            <li>Accueillir et orienter les visiteurs, répondre aux demandes des clients et visiteurs</li>
+            <li>Suivre les inscriptions aux cours de français</li>
+            <li>Tenir et mettre à jour le grand journal de caisse</li>
+            <li>Aider le bibliothécaire dans l'organisation des activités</li>
           </ul>
-
-          <div class="achievement-box">
-            <strong>Résultat :</strong> Accueil assuré pour le public du centre et tenue régulière du journal de caisse <!-- À COMPLÉTER : chiffre -->.
-          </div>
-
-          <div class="skills-tags-container">
-            <div class="skills-tags-group">
-              <span class="skills-group-label">Hard Skills :</span>
-              <span class="chip chip-hard">Accueil des usagers</span>
-              <span class="chip chip-hard">Tenue de caisse</span>
-              <span class="chip chip-hard">Gestion des inscriptions</span>
-              <span class="chip chip-hard">Classement documentaire</span>
-            </div>
-            <div class="skills-tags-group">
-              <span class="skills-group-label">Soft Skills :</span>
-              <span class="chip chip-soft">Sens du service</span>
-              <span class="chip chip-soft">Rigueur</span>
-              <span class="chip chip-soft">Sens de l'organisation</span>
-            </div>
-          </div>
         </div>
       </div>
     </div>
@@ -4676,14 +4597,14 @@ body.dark-mode .social-icons a {
       </div>
     </div>
 
-    <!-- Projet 3 : Méthode MBO -->
+    <!-- Projet 3 : Assistant direction -->
     <div class="projet-card">
       <div>
         <div class="projet-header">
           <div class="projet-icon"><i class="fas fa-bullseye"></i></div>
           <span class="projet-tag">Méthode Managériale</span>
         </div>
-        <h3>Application de la Gestion par Objectifs (MBO)</h3>
+        <h3>Assistant direction</h3>
         
         <div class="projet-fields">
           <div class="projet-field">
@@ -4739,39 +4660,6 @@ body.dark-mode .social-icons a {
       <div class="projet-footer">
         <span><i class="fas fa-cash-register" style="color:var(--teal-primary);"></i> Suivi financier</span>
         <span>Petit Musée de la Marqueterie</span>
-      </div>
-    </div>
-
-    <!-- Projet 5 : Gestion & Organisation de PME -->
-    <div class="projet-card">
-      <div>
-        <div class="projet-header">
-          <div class="projet-icon"><i class="fas fa-building"></i></div>
-          <span class="projet-tag">Management de PME</span>
-        </div>
-        <h3>Études de Gestion et Structuration d'Entreprise</h3>
-        
-        <div class="projet-fields">
-          <div class="projet-field">
-            <strong>Situation de départ :</strong> Études de cas en gestion d'entreprise portant sur l'optimisation des méthodes de travail et le développement de PME locales.
-          </div>
-          <div class="projet-field">
-            <strong>Ce que j'ai fait :</strong> Analyse des processus opérationnels, étude des flux internes, structuration des activités et formulation de recommandations managériales concrètes.
-          </div>
-          <div class="projet-field">
-            <strong>Résultat :</strong> Dossiers de gestion finalisés avec recommandations opérationnelles ; <!-- À COMPLÉTER : chiffre (ex. nombre d'entreprises étudiées) -->.
-          </div>
-        </div>
-
-        <div class="skills-tags-group" style="margin-bottom: 16px;">
-          <span class="chip chip-hard">Gestion d'Entreprise</span>
-          <span class="chip chip-hard">Organisation</span>
-          <span class="chip chip-soft">Rigueur</span>
-        </div>
-      </div>
-      <div class="projet-footer">
-        <span><i class="fas fa-check" style="color:var(--teal-primary);"></i> Recommandations</span>
-        <span>ISCAM Business School</span>
       </div>
     </div>
   </div>
@@ -5281,32 +5169,68 @@ function openPortfolioSection(sectionId, updateHash = true) {
   };
 
   const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const activePanel = document.querySelector('.portfolio-panel.is-active');
+
   if (document.body.classList.contains('poster-mode') && !prefersReduced && updateHash) {
     if (isSectionTransitioning) return;
     isSectionTransitioning = true;
     document.body.classList.add('is-leaving');
-    setTimeout(activate, 230);
+    setTimeout(activate, 280);
+  } else if (
+    document.body.classList.contains('section-open') &&
+    activePanel &&
+    activePanel.id !== sectionId &&
+    !prefersReduced &&
+    updateHash &&
+    window.PageTransitions &&
+    typeof window.PageTransitions.swapView === 'function'
+  ) {
+    if (isSectionTransitioning) return;
+    isSectionTransitioning = true;
+    window.PageTransitions.swapView(activePanel, activate, 260);
   } else {
+    isSectionTransitioning = false;
     activate();
   }
 }
 
 function closePortfolioSection(updateHash = true) {
-  document.body.classList.remove('section-open', 'is-leaving');
-  document.body.classList.add('poster-mode');
+  const applyClose = () => {
+    document.body.classList.remove('section-open', 'is-leaving');
+    document.body.classList.add('poster-mode');
 
-  document.querySelectorAll('.portfolio-panel').forEach(panel => {
-    panel.classList.remove('is-active');
-  });
+    document.querySelectorAll('.portfolio-panel').forEach(panel => {
+      panel.classList.remove('is-active', 'pt-section-exiting', 'pt-section-entering');
+    });
 
-  document.querySelectorAll('.section-quick-link').forEach(btn => {
-    btn.classList.remove('active');
-  });
+    document.querySelectorAll('.section-quick-link').forEach(btn => {
+      btn.classList.remove('active');
+    });
 
-  window.scrollTo({ top: 0, behavior: 'auto' });
+    window.scrollTo({ top: 0, behavior: 'auto' });
 
-  if (updateHash && window.location.hash) {
-    history.pushState({ section: null }, '', window.location.pathname + window.location.search);
+    if (updateHash && window.location.hash) {
+      history.pushState({ section: null }, '', window.location.pathname + window.location.search);
+    }
+    isSectionTransitioning = false;
+  };
+
+  const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const activePanel = document.querySelector('.portfolio-panel.is-active');
+  if (
+    document.body.classList.contains('section-open') &&
+    activePanel &&
+    !prefersReduced &&
+    updateHash &&
+    window.PageTransitions &&
+    typeof window.PageTransitions.swapView === 'function'
+  ) {
+    if (isSectionTransitioning) return;
+    isSectionTransitioning = true;
+    window.PageTransitions.swapView(activePanel, applyClose, 260);
+  } else {
+    isSectionTransitioning = false;
+    applyClose();
   }
 }
 
