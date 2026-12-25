@@ -7,11 +7,13 @@
 <meta name="description" content="Consultant junior en entreprise. Digitalisation des processus, analyse et suivi des stocks, gestion opérationnelle. Ouvert à toute collaboration.">
 <meta property="og:title" content="Rolland Randriamanampy, consultant junior en entreprise, Madagascar">
 <meta property="og:description" content="Consultant junior en entreprise. Digitalisation des processus, analyse et suivi des stocks, gestion opérationnelle. Ouvert à toute collaboration.">
-<meta property="og:image" content="Rolland.jpeg">
+<meta property="og:image" content="src/assets/images/rolland_portrait_hd_1798216228174.jpg">
 <meta property="og:url" content="https://rollandrand.github.io/parcours.html">
 
-<!-- Google Font -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <!-- Font Awesome Icons -->
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -21,62 +23,66 @@
    🫧 3D CLAYMORPHIC / GLASSMORPHIC DESIGN SYSTEM (INSPIRED BY GLASS.JFIF)
    ========================================================================== */
 :root {
-  /* Topographic Map Pattern Background */
-  --bg-primary: #ffffff url('topographic_bg.jpg') repeat center center fixed;
-  --bg-secondary: rgba(255, 255, 255, 0.96);
-  --bg-tertiary: rgba(255, 255, 255, 0.98);
+  /* Palette Luigi */
+  --luigi-cream: #FFE3B3;
+  --luigi-lime: #C2DD6C;
+  --luigi-green: #79CE67;
+  --luigi-emerald: #30B155;
+  --luigi-gradient: linear-gradient(90deg, #FFE3B3 0%, #C2DD6C 35%, #79CE67 68%, #30B155 100%);
+
+  /* Fond mat clair (sans image de fond) */
+  --bg-primary: #f2f6ea;
+  --bg-secondary: rgba(255, 255, 255, 0.62);
+  --bg-tertiary: rgba(255, 255, 255, 0.72);
   
-  /* High-Contrast Crisp Typography (Deep Slate & Charcoal) */
-  --text-primary: #0f172a;
-  --text-secondary: #334155;
-  --text-tertiary: #475569;
+  /* Typographie contrastée */
+  --text-primary: #182419;
+  --text-secondary: #374a38;
+  --text-tertiary: #506651;
   
-  /* Tactile 3D Color Palette */
-  --teal-primary: #059669;
-  --teal-light: #10b981;
-  --orange-primary: #ea580c;
-  --orange-light: #f97316;
-  --violet-primary: #7c3aed;
-  --violet-light: #a855f7;
-  --blue-primary: #2563eb;
-  --blue-light: #38bdf8;
+  /* Mapping unifié vers la palette Luigi */
+  --teal-primary: #30B155;
+  --teal-light: #79CE67;
+  --orange-primary: #c9a43d;
+  --orange-light: #FFE3B3;
+  --violet-primary: #30B155;
+  --violet-light: #C2DD6C;
+  --blue-primary: #30B155;
+  --blue-light: #79CE67;
   
-  --accent-primary: #059669;
-  --accent-secondary: #ea580c;
-  --accent-tertiary: #7c3aed;
+  --accent-primary: #30B155;
+  --accent-secondary: #79CE67;
+  --accent-tertiary: #C2DD6C;
   
-  /* High-Opacity Card System for Pristine Readability */
-  --card-bg: rgba(255, 255, 255, 0.98);
-  --card-border: 1.5px solid rgba(226, 232, 240, 0.95);
-  --card-radius: 28px;
+  /* Glassmorphisme clair */
+  --card-bg: rgba(255, 255, 255, 0.58);
+  --card-border: 1px solid rgba(255, 255, 255, 0.85);
+  --card-radius: 26px;
   --card-shadow: 
-    0 20px 45px -12px rgba(15, 23, 42, 0.12),
-    0 8px 20px -6px rgba(15, 23, 42, 0.08),
-    inset 0 1px 2px #ffffff;
+    0 20px 48px -16px rgba(24, 42, 26, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
   --card-shadow-hover: 
-    0 28px 60px -15px rgba(15, 23, 42, 0.18),
-    0 12px 28px -6px rgba(15, 23, 42, 0.1),
-    inset 0 1px 3px #ffffff;
+    0 28px 60px -16px rgba(48, 177, 85, 0.22),
+    inset 0 1px 0 #ffffff;
 }
 
 body.dark-mode {
-  --bg-primary: 
-    linear-gradient(rgba(11, 15, 25, 0.94), rgba(11, 15, 25, 0.94)),
-    url('topographic_bg.jpg') repeat center center fixed;
-  --bg-secondary: rgba(17, 24, 39, 0.92);
-  --bg-tertiary: rgba(30, 41, 59, 0.92);
-  --text-primary: #f8fafc;
-  --text-secondary: #cbd5e1;
-  --text-tertiary: #94a3b8;
-  --card-bg: rgba(30, 41, 59, 0.88);
-  --card-border: 2px solid rgba(255, 255, 255, 0.1);
+  /* Fond mat charbon-forêt Luigi (sans image de fond) */
+  --bg-primary: #161a15;
+  --bg-secondary: rgba(255, 255, 255, 0.06);
+  --bg-tertiary: rgba(255, 255, 255, 0.09);
+  --text-primary: #f3f7ef;
+  --text-secondary: #c9d9c5;
+  --text-tertiary: #9ab096;
+  --card-bg: rgba(255, 255, 255, 0.065);
+  --card-border: 1px solid rgba(255, 255, 255, 0.14);
   --card-shadow: 
-    0 25px 60px -15px rgba(0, 0, 0, 0.5),
-    0 10px 20px -5px rgba(124, 58, 237, 0.2),
-    inset 0 1px 2px rgba(255, 255, 255, 0.12);
+    0 24px 60px -16px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.13);
   --card-shadow-hover: 
-    0 35px 75px -15px rgba(0, 0, 0, 0.65),
-    inset 0 1px 3px rgba(255, 255, 255, 0.2);
+    0 32px 70px -16px rgba(0, 0, 0, 0.65),
+    0 0 0 1px rgba(121, 206, 103, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
 }
 
 html {
@@ -92,14 +98,17 @@ html {
 }
 
 body {
-  background: var(--bg-primary);
-  background-attachment: fixed;
-  background-size: 700px auto;
+  background-color: var(--bg-primary);
+  background-image: radial-gradient(circle at 50% 38%, rgba(48, 177, 85, 0.16) 0%, rgba(121, 206, 103, 0.06) 42%, transparent 72%);
   color: var(--text-primary);
   overflow-x: hidden;
   min-height: 100vh;
   position: relative;
-  transition: background 0.4s ease, color 0.4s ease;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+body:not(.dark-mode) {
+  background-image: radial-gradient(circle at 50% 38%, rgba(194, 221, 108, 0.26) 0%, rgba(121, 206, 103, 0.12) 40%, transparent 72%);
 }
 
 /* Global responsive images */
@@ -115,7 +124,7 @@ img {
   top: 0;
   left: 0;
   height: 4px;
-  background: linear-gradient(90deg, #059669, #ff6b00, #7c3aed);
+  background: var(--luigi-gradient);
   width: 0%;
   z-index: 9999;
   transition: width 0.1s ease-out;
@@ -180,82 +189,7 @@ body.dark-mode .nav-links a.active-nav {
   color: #34d399;
 }
 
-/* ========================================= */
-/* 🫧 3D SUSPENDED GLASS & EMERALD BUBBLES   */
-/* ========================================= */
-.bubble-scene {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 0;
-  overflow: hidden;
-}
-
-.bubble {
-  position: absolute;
-  border-radius: 50%;
-  pointer-events: none;
-  will-change: transform;
-  transform: translateZ(0);
-}
-
-.bubble-emerald-large {
-  width: 80px;
-  height: 80px;
-  top: 15%;
-  right: calc(50% - 620px);
-  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.25) 40%, rgba(16, 185, 129, 0.8) 75%, rgba(6, 95, 70, 0.95) 100%);
-  box-shadow: 
-    0 22px 40px rgba(5, 150, 105, 0.35),
-    inset 0 3px 6px rgba(255, 255, 255, 0.9),
-    inset 0 -6px 12px rgba(6, 78, 59, 0.6);
-  animation: floatSmooth 7s ease-in-out infinite alternate;
-}
-
-.bubble-emerald-medium {
-  width: 48px;
-  height: 48px;
-  top: 48%;
-  left: calc(50% - 640px);
-  background: radial-gradient(circle at 35% 35%, rgba(255, 255, 255, 0.9), rgba(52, 211, 153, 0.7) 60%, rgba(6, 95, 70, 0.9) 100%);
-  box-shadow: 0 14px 28px rgba(5, 150, 105, 0.3), inset 0 2px 4px rgba(255, 255, 255, 0.85);
-  animation: floatSmooth 5.5s ease-in-out infinite alternate-reverse;
-}
-
-.bubble-emerald-small {
-  width: 28px;
-  height: 28px;
-  bottom: 20%;
-  right: calc(50% - 590px);
-  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.9), rgba(16, 185, 129, 0.85) 80%);
-  box-shadow: 0 8px 18px rgba(5, 150, 105, 0.3);
-  animation: floatSmooth 6s ease-in-out infinite alternate;
-}
-
-.bubble-glass-left {
-  width: 62px;
-  height: 62px;
-  top: 75%;
-  left: calc(50% - 610px);
-  background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.3) 40%, rgba(20, 184, 166, 0.5) 80%, rgba(13, 148, 136, 0.8) 100%);
-  box-shadow: 0 16px 32px rgba(13, 148, 136, 0.25), inset 0 2px 5px rgba(255, 255, 255, 0.9);
-  animation: floatSmooth 8s ease-in-out infinite alternate-reverse;
-}
-
-.bubble-pearl-tiny {
-  width: 20px;
-  height: 20px;
-  top: 30%;
-  left: calc(50% - 540px);
-  background: radial-gradient(circle at 30% 30%, #ffffff, #e2e8f0 70%, #cbd5e1 100%);
-  box-shadow: 0 6px 14px rgba(100, 116, 139, 0.25);
-  animation: floatSmooth 4.5s ease-in-out infinite alternate;
-}
-
-@keyframes floatSmooth {
-  0% { transform: translateY(0) rotate(0deg); }
-  100% { transform: translateY(-20px) rotate(8deg); }
-}
+/* Bulles de fond supprimées selon la demande utilisateur */
 
 /* ========================================= */
 /* 🌊 3D METALLIC PEARL SPLASH BACKDROP      */
@@ -1301,6 +1235,164 @@ body.dark-mode .photo-placeholder-box {
   font-style: italic;
 }
 
+/* Galerie photos des projets réalisés */
+.projet-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin: 12px 0 16px;
+}
+
+.projet-gallery.single {
+  grid-template-columns: 1fr;
+}
+
+.projet-gallery.single .projet-photo-btn {
+  aspect-ratio: 16 / 9;
+}
+
+.projet-gallery.single .projet-photo-btn img {
+  object-position: left top;
+}
+
+.projet-photo-btn {
+  position: relative;
+  display: block;
+  padding: 0;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  border-radius: 14px;
+  overflow: hidden;
+  background: rgba(15, 23, 42, 0.05);
+  cursor: zoom-in;
+  aspect-ratio: 4 / 3;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+body.dark-mode .projet-photo-btn {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(15, 23, 42, 0.5);
+}
+
+.projet-photo-btn:hover {
+  transform: translateY(-2px);
+  border-color: var(--teal-primary);
+  box-shadow: 0 10px 22px rgba(15, 23, 42, 0.15);
+}
+
+.projet-photo-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.projet-photo-btn:hover img {
+  transform: scale(1.04);
+}
+
+.projet-photo-zoom {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(15, 23, 42, 0.65);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  backdrop-filter: blur(4px);
+  opacity: 0.9;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.projet-photo-btn:hover .projet-photo-zoom {
+  opacity: 1;
+  transform: scale(1.08);
+}
+
+.projet-gallery-caption {
+  grid-column: 1 / -1;
+  font-size: 11.5px;
+  color: var(--text-tertiary);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: -2px;
+}
+
+/* Lightbox d'agrandissement photo */
+.lightbox-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 3000;
+  background: rgba(15, 23, 42, 0.88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.lightbox-overlay.active {
+  display: flex;
+}
+
+.lightbox-dialog {
+  position: relative;
+  max-width: 960px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.lightbox-dialog img {
+  max-width: 100%;
+  max-height: 78vh;
+  border-radius: 16px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  object-fit: contain;
+  background: #0f172a;
+}
+
+.lightbox-caption {
+  color: #f1f5f9;
+  font-size: 13.5px;
+  text-align: center;
+  max-width: 720px;
+  line-height: 1.5;
+}
+
+.lightbox-close-btn {
+  position: fixed;
+  top: 20px;
+  right: 22px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(15, 23, 42, 0.7);
+  color: #ffffff;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.lightbox-close-btn:hover {
+  background: rgba(5, 150, 105, 0.9);
+  transform: scale(1.06);
+}
+
 .projet-card p {
   font-size: 13.5px;
   line-height: 1.6;
@@ -1646,10 +1738,10 @@ body.dark-mode .lang-tag-pill {
 /* ========================================= */
 .contact-fast-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 18px;
-  max-width: 950px;
-  margin: 0 auto 25px;
+  max-width: 1040px;
+  margin: 0 auto;
 }
 
 .contact-info-card {
@@ -1659,12 +1751,52 @@ body.dark-mode .lang-tag-pill {
   border-radius: 22px;
   border: var(--card-border);
   box-shadow: var(--card-shadow);
-  padding: 22px;
+  padding: 24px 18px;
   text-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: space-between;
+  gap: 10px;
+}
+
+.contact-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.contact-action-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: linear-gradient(135deg, #059669, #10b981);
+  color: #ffffff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(5, 150, 105, 0.25);
+  transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.contact-action-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(5, 150, 105, 0.35);
+}
+
+.contact-action-link.linkedin {
+  background: #0A66C2;
+  box-shadow: 0 4px 12px rgba(10, 102, 194, 0.25);
+}
+
+.contact-action-link.linkedin:hover {
+  box-shadow: 0 6px 16px rgba(10, 102, 194, 0.35);
 }
 
 .card-title {
@@ -1673,18 +1805,18 @@ body.dark-mode .lang-tag-pill {
   text-transform: uppercase;
   letter-spacing: 0.5px;
   color: var(--text-tertiary);
-  margin-bottom: 6px;
+  margin-bottom: 2px;
   display: flex;
   align-items: center;
   gap: 6px;
 }
 
 .card-value {
-  font-size: 15px;
+  font-size: 14.5px;
   font-weight: 800;
   color: var(--text-primary);
-  margin-bottom: 12px;
-  word-break: break-all;
+  margin-bottom: 4px;
+  word-break: break-word;
 }
 
 .copy-btn {
@@ -1879,6 +2011,1102 @@ body.dark-mode footer {
   transform: rotate(90deg);
 }
 
+/* ==========================================================================
+   🎬 KINETIC EDITORIAL POSTER HERO (INSPIRED BY PORTFOLIO SHOWREEL)
+   ========================================================================== */
+.hero {
+  padding: 92px 20px 44px;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-poster {
+  position: relative;
+  max-width: 1120px;
+  margin: 0 auto;
+  border-radius: 34px;
+  background: rgba(235, 239, 243, 0.94);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1.5px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 28px 65px -20px rgba(15, 23, 42, 0.16);
+  overflow: hidden;
+  padding: 36px 40px 44px;
+  transition: background 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+body.dark-mode .hero-poster {
+  background: rgba(15, 23, 42, 0.92);
+  border-color: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 30px 70px -18px rgba(0, 0, 0, 0.6);
+}
+
+/* Registration grid crosshair marks (+) */
+.poster-crosshair {
+  position: absolute;
+  width: 11px;
+  height: 11px;
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0.35;
+}
+
+.poster-crosshair::before,
+.poster-crosshair::after {
+  content: '';
+  position: absolute;
+  background: var(--text-primary);
+}
+
+.poster-crosshair::before {
+  left: 5px;
+  top: 0;
+  width: 1px;
+  height: 11px;
+}
+
+.poster-crosshair::after {
+  left: 0;
+  top: 5px;
+  width: 11px;
+  height: 1px;
+}
+
+.ch-tl { top: 20px; left: 22px; }
+.ch-tr { top: 20px; right: 22px; }
+.ch-ml { top: 44%; left: 22px; }
+.ch-mr { top: 44%; right: 22px; }
+.ch-tc { top: 20px; left: 50%; transform: translateX(-50%); }
+
+/* Top poster row */
+.poster-topbar {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.poster-kicker {
+  font-family: 'Bricolage Grotesque', 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  line-height: 1.25;
+  color: var(--text-primary);
+}
+
+.poster-kicker span {
+  display: block;
+}
+
+.poster-emblem {
+  width: 34px;
+  height: 34px;
+  color: var(--text-primary);
+  opacity: 0.9;
+  animation: slowSpin 18s linear infinite;
+}
+
+@keyframes slowSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Central bold vertical accent band (user's signature emerald-teal) */
+.poster-stage {
+  position: relative;
+  padding: 58px 0 46px;
+  margin: -18px auto 0;
+  max-width: 980px;
+}
+
+.poster-pillar {
+  position: absolute;
+  top: -70px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: clamp(130px, 19vw, 210px);
+  height: 340px;
+  background: linear-gradient(180deg, var(--teal-primary) 0%, var(--teal-light) 100%);
+  z-index: 1;
+  border-radius: 0 0 8px 8px;
+  box-shadow: 0 18px 40px -12px rgba(5, 150, 105, 0.38);
+}
+
+/* Side crop arrows matching the reference frame */
+.poster-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 0;
+  height: 0;
+  border-top: 6px solid transparent;
+  border-bottom: 6px solid transparent;
+  z-index: 4;
+  opacity: 0.85;
+}
+
+.poster-arrow-left {
+  left: -8px;
+  border-left: 8px solid var(--text-primary);
+}
+
+.poster-arrow-right {
+  right: -8px;
+  border-right: 8px solid var(--text-primary);
+}
+
+/* Kinetic Display Typography */
+.kinetic-headline-wrap {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  padding: 8px 0;
+}
+
+.kinetic-word {
+  font-family: 'Bricolage Grotesque', 'Inter', sans-serif;
+  font-size: clamp(3rem, 9.2vw, 7.2rem);
+  font-weight: 800;
+  line-height: 0.82;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  display: block;
+  will-change: transform;
+}
+
+.kinetic-word-solid {
+  color: var(--text-primary);
+  transform: skewX(-14deg) rotate(-1.5deg) translateX(-14px);
+  animation: kineticGlideSolid 7.5s ease-in-out infinite;
+  text-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);
+}
+
+body.dark-mode .kinetic-word-solid {
+  color: #f8fafc;
+  text-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+}
+
+.kinetic-word-outline {
+  color: transparent;
+  -webkit-text-stroke: 2px var(--text-primary);
+  transform: skewX(-14deg) rotate(-1.5deg) translateX(22px) translateY(-10px);
+  animation: kineticGlideOutline 7.5s ease-in-out infinite;
+  opacity: 0.92;
+}
+
+body.dark-mode .kinetic-word-outline {
+  -webkit-text-stroke: 2px rgba(248, 250, 252, 0.9);
+}
+
+@keyframes kineticGlideSolid {
+  0%, 100% { transform: skewX(-14deg) rotate(-1.5deg) translateX(-18px); }
+  50% { transform: skewX(-14deg) rotate(-1.5deg) translateX(18px); }
+}
+
+@keyframes kineticGlideOutline {
+  0%, 100% { transform: skewX(-14deg) rotate(-1.5deg) translateX(24px) translateY(-10px); }
+  50% { transform: skewX(-14deg) rotate(-1.5deg) translateX(-20px) translateY(-10px); }
+}
+
+/* Attribution row directly under kinetic headline */
+.poster-attribution {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 780px;
+  margin: 22px auto 0;
+  padding: 0 12px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  gap: 16px;
+}
+
+.poster-attribution span:last-child {
+  text-align: right;
+}
+
+/* Fanned Interactive Card Deck */
+.fan-deck-stage {
+  position: relative;
+  z-index: 5;
+  height: 365px;
+  margin: 34px auto 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  perspective: 1200px;
+}
+
+.fan-card {
+  position: absolute;
+  bottom: 42px;
+  left: 50%;
+  width: 215px;
+  height: 295px;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 22px 45px -12px rgba(15, 23, 42, 0.32);
+  transform-origin: 50% 118%;
+  cursor: pointer;
+  text-decoration: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, z-index 0s;
+  will-change: transform;
+}
+
+.fan-card:focus-visible {
+  outline: 3px solid var(--teal-primary);
+  outline-offset: 4px;
+}
+
+.fan-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.fan-card-scrim {
+  position: relative;
+  z-index: 2;
+  padding: 36px 14px 14px;
+  background: linear-gradient(to top, rgba(15, 23, 42, 0.88) 0%, rgba(15, 23, 42, 0.42) 55%, transparent 100%);
+  color: #f8fafc;
+  text-align: left;
+}
+
+.fan-card-label {
+  display: block;
+  font-family: 'Bricolage Grotesque', 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #ffffff;
+}
+
+.fan-card-meta {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  color: rgba(241, 245, 249, 0.86);
+  margin-top: 2px;
+}
+
+/* Individual card positions forming the fanned arc */
+.fan-card-1 {
+  background: #0f172a;
+  z-index: 1;
+  transform: translateX(-50%) rotate(-34deg) translateY(38px);
+  animation: fanSway1 9s ease-in-out infinite;
+}
+
+.fan-card-2 {
+  background: linear-gradient(155deg, var(--orange-light) 0%, var(--orange-primary) 100%);
+  z-index: 2;
+  border-color: rgba(255, 255, 255, 0.25);
+  transform: translateX(-50%) rotate(-17deg) translateY(10px);
+  animation: fanSway2 9s ease-in-out infinite;
+}
+
+.fan-card-3 {
+  width: 228px;
+  height: 312px;
+  background: radial-gradient(circle at 50% 30%, #243247 0%, #0f172a 100%);
+  z-index: 5;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  transform: translateX(-50%) rotate(0deg) translateY(-10px);
+  box-shadow: 0 28px 55px -12px rgba(15, 23, 42, 0.4);
+}
+
+.fan-card-3 img {
+  object-fit: contain;
+  object-position: center bottom;
+  padding-top: 22px;
+}
+
+.fan-card-4 {
+  background: #ffffff;
+  border-color: rgba(15, 23, 42, 0.12);
+  z-index: 3;
+  transform: translateX(-50%) rotate(17deg) translateY(10px);
+  animation: fanSway4 9s ease-in-out infinite;
+}
+
+.fan-card-4 img {
+  object-fit: cover;
+  object-position: left top;
+}
+
+.fan-card-5 {
+  background: #0f172a;
+  z-index: 1;
+  transform: translateX(-50%) rotate(34deg) translateY(38px);
+  animation: fanSway5 9s ease-in-out infinite;
+}
+
+/* Graphic emblem card (Orange accent card) */
+.fan-graphic-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 36px;
+}
+
+.fan-graphic-center svg {
+  width: 112px;
+  height: 112px;
+  color: #0f172a;
+}
+
+.fan-card-2 .fan-card-scrim {
+  background: linear-gradient(to top, rgba(15, 23, 42, 0.45) 0%, transparent 100%);
+}
+
+.fan-card-corner-year {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 3;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #ffffff;
+  background: rgba(15, 23, 42, 0.62);
+  backdrop-filter: blur(4px);
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+/* Smooth fan breathing animation */
+@keyframes fanSway1 {
+  0%, 100% { transform: translateX(-50%) rotate(-36deg) translateY(40px); }
+  50% { transform: translateX(-50%) rotate(-31deg) translateY(34px); }
+}
+@keyframes fanSway2 {
+  0%, 100% { transform: translateX(-50%) rotate(-18.5deg) translateY(12px); }
+  50% { transform: translateX(-50%) rotate(-14.5deg) translateY(6px); }
+}
+@keyframes fanSway4 {
+  0%, 100% { transform: translateX(-50%) rotate(18.5deg) translateY(12px); }
+  50% { transform: translateX(-50%) rotate(14.5deg) translateY(6px); }
+}
+@keyframes fanSway5 {
+  0%, 100% { transform: translateX(-50%) rotate(36deg) translateY(40px); }
+  50% { transform: translateX(-50%) rotate(31deg) translateY(34px); }
+}
+
+/* Interactive lift on hover (pauses sway cleanly) */
+.fan-deck-stage:hover .fan-card {
+  animation-play-state: paused;
+}
+
+.fan-card-1:hover { z-index: 12; transform: translateX(-50%) rotate(-24deg) translateY(-18px) scale(1.06); }
+.fan-card-2:hover { z-index: 12; transform: translateX(-50%) rotate(-10deg) translateY(-22px) scale(1.06); }
+.fan-card-3:hover { z-index: 12; transform: translateX(-50%) rotate(0deg) translateY(-24px) scale(1.05); }
+.fan-card-4:hover { z-index: 12; transform: translateX(-50%) rotate(10deg) translateY(-22px) scale(1.06); }
+.fan-card-5:hover { z-index: 12; transform: translateX(-50%) rotate(24deg) translateY(-18px) scale(1.06); }
+
+/* Bottom rotating circular dial wheel inspired by the video */
+.poster-dial-wrap {
+  position: relative;
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: -12px;
+  margin-bottom: 18px;
+}
+
+.poster-dial-pointer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  font-family: 'Bricolage Grotesque', 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: var(--text-primary);
+  margin-bottom: -14px;
+  position: relative;
+  z-index: 2;
+}
+
+.poster-dial-pointer i {
+  font-size: 10px;
+  color: var(--teal-primary);
+}
+
+.poster-dial-ring {
+  width: 148px;
+  height: 76px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.poster-dial-svg {
+  width: 148px;
+  height: 148px;
+  color: var(--text-tertiary);
+  animation: slowSpin 28s linear infinite;
+}
+
+/* Clean Editorial Profile Summary below the fan deck */
+.poster-summary {
+  position: relative;
+  z-index: 6;
+  max-width: 780px;
+  margin: 0 auto;
+  text-align: center;
+  padding-top: 22px;
+  border-top: 1px solid rgba(15, 23, 42, 0.1);
+}
+
+body.dark-mode .poster-summary {
+  border-top-color: rgba(255, 255, 255, 0.12);
+}
+
+.poster-summary h1 {
+  font-family: 'Bricolage Grotesque', 'Inter', sans-serif;
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.poster-summary h2 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--teal-primary);
+  margin-bottom: 14px;
+  text-wrap: balance;
+}
+
+body.dark-mode .poster-summary h2 {
+  color: #34d399;
+}
+
+.poster-summary p {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  max-width: 68ch;
+  margin: 0 auto 20px;
+}
+
+.poster-meta-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-tertiary);
+  margin-bottom: 24px;
+}
+
+.poster-meta-sep {
+  opacity: 0.45;
+}
+
+.poster-summary .hero-buttons {
+  margin-bottom: 20px;
+}
+
+.poster-summary .social-icons {
+  margin-top: 4px;
+}
+
+/* Reduced motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  .kinetic-word-solid,
+  .kinetic-word-outline,
+  .fan-card,
+  .poster-emblem,
+  .poster-dial-svg {
+    animation: none !important;
+  }
+}
+
+/* Tablet & Mobile responsiveness for kinetic hero */
+@media (max-width: 900px) {
+  .hero-poster {
+    padding: 28px 22px 36px;
+  }
+  .fan-deck-stage {
+    height: 310px;
+  }
+  .fan-card {
+    width: 170px;
+    height: 235px;
+  }
+  .fan-card-3 {
+    width: 182px;
+    height: 250px;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding: 80px 12px 30px;
+  }
+  .hero-poster {
+    padding: 24px 16px 30px;
+    border-radius: 26px;
+  }
+  .poster-stage {
+    padding: 40px 0 32px;
+  }
+  .poster-pillar {
+    width: 108px;
+    height: 235px;
+    top: -46px;
+  }
+  .poster-arrow {
+    display: none;
+  }
+  .kinetic-word {
+    font-size: clamp(2.35rem, 12vw, 3.6rem);
+  }
+  .kinetic-word-outline {
+    -webkit-text-stroke: 1.5px var(--text-primary);
+    transform: skewX(-12deg) rotate(-1.5deg) translateX(10px) translateY(-6px);
+  }
+  body.dark-mode .kinetic-word-outline {
+    -webkit-text-stroke: 1.5px rgba(248, 250, 252, 0.9);
+  }
+  .poster-attribution {
+    flex-direction: column;
+    text-align: center;
+    gap: 4px;
+    margin-top: 14px;
+    font-size: 11px;
+  }
+  .poster-attribution span:last-child {
+    text-align: center;
+  }
+  .fan-deck-stage {
+    height: 245px;
+    margin-top: 22px;
+  }
+  .fan-card {
+    width: 132px;
+    height: 185px;
+    bottom: 26px;
+    border-radius: 16px;
+  }
+  .fan-card-3 {
+    width: 148px;
+    height: 205px;
+  }
+  .fan-card-1,
+  .fan-card-5 {
+    display: none;
+  }
+  .fan-card-2 {
+    transform: translateX(-50%) rotate(-18deg) translateY(8px);
+  }
+  .fan-card-4 {
+    transform: translateX(-50%) rotate(18deg) translateY(8px);
+  }
+  .fan-card-scrim {
+    padding: 20px 10px 10px;
+  }
+  .fan-card-label {
+    font-size: 11.5px;
+  }
+  .fan-card-meta {
+    font-size: 9.5px;
+  }
+  .fan-graphic-center svg {
+    width: 72px;
+    height: 72px;
+  }
+  .poster-meta-sep {
+    display: none;
+  }
+  .poster-meta-strip {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
+
+/* ==========================================================================
+   🗂️ SINGLE-VIEW POSTER NAVIGATION (PHOTOS = NAVBAR)
+   ========================================================================== */
+body.poster-mode {
+  overflow: hidden;
+  height: 100dvh;
+}
+
+body.poster-mode .navbar-wrapper,
+body.poster-mode #reading-progress,
+body.poster-mode .scroll-top-btn,
+body.poster-mode footer,
+body.poster-mode .bubble-scene,
+body.poster-mode .portfolio-panel {
+  display: none !important;
+}
+
+/* Hide classic capsule navbar in section view too — replaced by clean bar */
+.navbar-wrapper {
+  display: none !important;
+}
+
+body.poster-mode .hero {
+  padding: 0;
+  height: 100dvh;
+  width: 100%;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+}
+
+body.poster-mode .hero-poster {
+  max-width: none;
+  width: 100%;
+  height: 100dvh;
+  border-radius: 0;
+  border: none;
+  box-shadow: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 24px 36px 0;
+  background: rgba(232, 236, 240, 0.98);
+}
+
+body.dark-mode.poster-mode .hero-poster {
+  background: #0b1120;
+}
+
+/* Top bar controls inside the poster frame */
+.poster-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.poster-home-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+  text-decoration: none;
+  margin-bottom: 6px;
+  transition: color 0.2s ease;
+}
+
+.poster-home-link:hover {
+  color: var(--teal-primary);
+}
+
+.poster-theme-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(15, 23, 42, 0.16);
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 14px;
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.poster-theme-btn:hover {
+  transform: scale(1.06);
+  border-color: var(--teal-primary);
+  color: var(--teal-primary);
+}
+
+body.dark-mode .poster-theme-btn {
+  background: rgba(30, 41, 59, 0.85);
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #f8fafc;
+}
+
+/* Compact vertical spacing so pillar + title + fanned cards + MOI fit in 100dvh */
+body.poster-mode .poster-stage {
+  padding: 28px 0 18px;
+  margin: auto auto 0;
+  width: 100%;
+  max-width: 1040px;
+}
+
+body.poster-mode .poster-pillar {
+  top: -42vh;
+  height: 68vh;
+  width: clamp(140px, 18vw, 215px);
+}
+
+body.poster-mode .kinetic-word {
+  font-size: clamp(3rem, 8.6vw, 7rem);
+}
+
+body.poster-mode .poster-attribution {
+  margin-top: 16px;
+}
+
+body.poster-mode .fan-deck-stage {
+  height: clamp(275px, 38dvh, 360px);
+  margin: auto auto 0;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+body.poster-mode .fan-card {
+  bottom: 26px;
+  width: clamp(160px, 16vw, 220px);
+  height: clamp(220px, 30dvh, 300px);
+}
+
+body.poster-mode .fan-card-3 {
+  width: clamp(174px, 17.5vw, 236px);
+  height: clamp(238px, 32.5dvh, 322px);
+}
+
+body.poster-mode .poster-dial-wrap {
+  margin-top: -16px;
+  margin-bottom: -10px;
+  flex-shrink: 0;
+}
+
+.poster-dial-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: inherit;
+}
+
+.poster-dial-btn:focus-visible {
+  outline: 2px solid var(--teal-primary);
+  outline-offset: 4px;
+  border-radius: 999px;
+}
+
+.fan-card-nav-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 6px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #34d399;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.fan-card-2 .fan-card-nav-hint {
+  color: #fff7ed;
+}
+
+.fan-card:hover .fan-card-nav-hint,
+.fan-card:focus-visible .fan-card-nav-hint {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Section view mode: hide poster, show top bar + active section */
+body.section-open {
+  overflow-y: auto;
+  height: auto;
+}
+
+body.section-open .hero {
+  display: none !important;
+}
+
+body.section-open .portfolio-panel {
+  display: none !important;
+}
+
+body.section-open .portfolio-panel.is-active {
+  display: block !important;
+  animation: panelFadeIn 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  padding-top: 96px;
+  padding-bottom: 56px;
+  min-height: calc(100dvh - 60px);
+}
+
+@keyframes panelFadeIn {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Minimal sticky top bar inside opened section */
+.section-view-topbar {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1500;
+  height: 64px;
+  padding: 0 24px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.09);
+}
+
+body.dark-mode .section-view-topbar {
+  background: rgba(11, 17, 32, 0.9);
+  border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+body.section-open .section-view-topbar {
+  display: flex;
+}
+
+.back-to-poster-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(15, 23, 42, 0.14);
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.back-to-poster-btn:hover {
+  border-color: var(--teal-primary);
+  color: var(--teal-primary);
+}
+
+body.dark-mode .back-to-poster-btn {
+  border-color: rgba(255, 255, 255, 0.18);
+  color: #f8fafc;
+}
+
+.section-quick-nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 4px 0;
+}
+
+.section-quick-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.section-quick-link {
+  background: transparent;
+  border: none;
+  color: var(--text-tertiary);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+.section-quick-link:hover {
+  color: var(--text-primary);
+}
+
+.section-quick-link.active {
+  color: var(--teal-primary);
+  background: rgba(5, 150, 105, 0.1);
+}
+
+body.dark-mode .section-quick-link.active {
+  color: #34d399;
+  background: rgba(52, 211, 153, 0.14);
+}
+
+/* Dedicated Profil (#apropos) view panel */
+.apropos-section {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.apropos-card {
+  background: var(--card-bg);
+  border: var(--card-border);
+  border-radius: 28px;
+  box-shadow: var(--card-shadow);
+  padding: 40px 36px;
+  text-align: center;
+}
+
+.apropos-portrait {
+  width: 132px;
+  height: 132px;
+  border-radius: 26px;
+  overflow: hidden;
+  margin: 0 auto 20px;
+  border: 2px solid var(--teal-primary);
+  background: radial-gradient(circle at 50% 30%, #243247 0%, #0f172a 100%);
+  box-shadow: 0 14px 30px -10px rgba(5, 150, 105, 0.35);
+}
+
+.apropos-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  padding-top: 8px;
+}
+
+.apropos-card h1 {
+  font-family: 'Bricolage Grotesque', 'Inter', sans-serif;
+  font-size: clamp(1.8rem, 3.2vw, 2.4rem);
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.apropos-card h2 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--teal-primary);
+  margin-bottom: 16px;
+}
+
+body.dark-mode .apropos-card h2 {
+  color: #34d399;
+}
+
+.apropos-card p {
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  max-width: 64ch;
+  margin: 0 auto 24px;
+}
+
+/* Keep ALL 5 fanned photo cards accessible on mobile */
+@media (max-width: 640px) {
+  body.poster-mode .hero-poster {
+    padding: 18px 16px 0;
+  }
+  body.poster-mode .poster-stage {
+    padding: 20px 0 10px;
+  }
+  body.poster-mode .poster-pillar {
+    width: 104px;
+    height: 58vh;
+    top: -36vh;
+  }
+  body.poster-mode .kinetic-word {
+    font-size: clamp(2.4rem, 12.2vw, 3.8rem);
+  }
+  body.poster-mode .fan-deck-stage {
+    height: 230px;
+  }
+  body.poster-mode .fan-card {
+    width: 106px;
+    height: 150px;
+    bottom: 24px;
+    border-radius: 14px;
+  }
+  body.poster-mode .fan-card-1,
+  body.poster-mode .fan-card-5 {
+    display: flex;
+  }
+  body.poster-mode .fan-card-1 {
+    transform: translateX(-50%) rotate(-38deg) translateY(34px);
+    animation: none;
+  }
+  body.poster-mode .fan-card-2 {
+    transform: translateX(-50%) rotate(-19deg) translateY(8px);
+    animation: none;
+  }
+  body.poster-mode .fan-card-3 {
+    width: 122px;
+    height: 174px;
+    transform: translateX(-50%) rotate(0deg) translateY(-10px);
+  }
+  body.poster-mode .fan-card-4 {
+    transform: translateX(-50%) rotate(19deg) translateY(8px);
+    animation: none;
+  }
+  body.poster-mode .fan-card-5 {
+    transform: translateX(-50%) rotate(38deg) translateY(34px);
+    animation: none;
+  }
+  body.poster-mode .fan-card-scrim {
+    padding: 16px 7px 7px;
+  }
+  body.poster-mode .fan-card-label {
+    font-size: 10px;
+  }
+  body.poster-mode .fan-card-meta,
+  .fan-card-nav-hint {
+    display: none;
+  }
+  body.poster-mode .fan-graphic-center svg {
+    width: 52px;
+    height: 52px;
+  }
+  .section-view-topbar {
+    padding: 0 12px;
+    gap: 8px;
+  }
+  .back-to-poster-btn span {
+    display: none;
+  }
+  .apropos-card {
+    padding: 28px 20px;
+  }
+}
+
 @media (max-width: 768px) {
   .navbar-wrapper {
     top: 8px;
@@ -1923,19 +3151,966 @@ body.dark-mode footer {
     height: 36px;
   }
 }
+
+/* ==========================================================================
+   🍃 PALETTE LUIGI + GLASSMORPHISME + CHORÉGRAPHIE 3D VIDÉO DE RÉFÉRENCE
+   Palette exacte : #FFE3B3 • #C2DD6C • #79CE67 • #30B155
+   ========================================================================== */
+
+/* Variables de parallaxe temps réel pilotées par JS */
+.hero-poster {
+  --px: 0;
+  --py: 0;
+}
+
+/* Toile de fond propre avec halo Luigi statique pour révéler l'effet glass */
+body.poster-mode .hero-poster {
+  background-color: #ebf2e2;
+  background-image:
+    radial-gradient(circle at 18% 18%, rgba(255, 227, 179, 0.72) 0%, transparent 42%),
+    radial-gradient(circle at 82% 22%, rgba(194, 221, 108, 0.58) 0%, transparent 44%),
+    radial-gradient(circle at 76% 84%, rgba(48, 177, 85, 0.34) 0%, transparent 46%),
+    radial-gradient(circle at 22% 82%, rgba(121, 206, 103, 0.40) 0%, transparent 44%);
+  justify-content: space-between;
+  padding: 24px 36px 0;
+  perspective: 1400px;
+  transform-style: preserve-3d;
+  transition: opacity 0.28s cubic-bezier(0.22, 1, 0.36, 1), transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body.dark-mode.poster-mode .hero-poster {
+  background-color: #101510;
+  background-image:
+    radial-gradient(circle at 18% 16%, rgba(255, 227, 179, 0.18) 0%, transparent 40%),
+    radial-gradient(circle at 82% 22%, rgba(194, 221, 108, 0.22) 0%, transparent 42%),
+    radial-gradient(circle at 74% 84%, rgba(48, 177, 85, 0.38) 0%, transparent 46%),
+    radial-gradient(circle at 22% 80%, rgba(121, 206, 103, 0.24) 0%, transparent 44%);
+}
+
+/* Transition fluide au clic avant l'ouverture du menu sélectionné */
+body.poster-mode.is-leaving .hero-poster {
+  opacity: 0;
+  transform: scale(1.04) translateY(-10px);
+}
+
+/* Emblème discret en rotation continue très lente (écho vidéo) */
+body.poster-mode .poster-emblem {
+  animation: emblemGentleSpin 22s linear infinite !important;
+  will-change: transform;
+}
+
+@keyframes emblemGentleSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Bande centrale vitrée façon Luigi (déployée en entrée + parallaxe inverse) */
+body.poster-mode .poster-pillar {
+  background: linear-gradient(180deg, rgba(48, 177, 85, 0.50) 0%, rgba(121, 206, 103, 0.28) 55%, rgba(194, 221, 108, 0.10) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 22px 54px -16px rgba(48, 177, 85, 0.36);
+  border-radius: 0 0 999px 999px;
+  transform-origin: top center;
+  transform: translate3d(calc(-50% + var(--px) * -18px), calc(var(--py) * -10px), -40px);
+  animation: pillarDropReveal 0.85s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  will-change: transform, opacity;
+}
+
+@keyframes pillarDropReveal {
+  from {
+    opacity: 0;
+    transform: translate3d(-50%, -18px, -40px) scaleY(0.15);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(-50%, 0, -40px) scaleY(1);
+  }
+}
+
+body.poster-mode .poster-stage {
+  margin: auto auto 0;
+  padding: 18px 0 12px;
+  transform-style: preserve-3d;
+}
+
+/* Flèches éditoriales latérales */
+body.poster-mode .poster-arrow {
+  transition: transform 0.25s ease, opacity 0.25s ease;
+  opacity: 0.72;
+}
+
+body.poster-mode .poster-arrow-left {
+  transform: translateY(-50%) translateX(calc(var(--px) * -8px));
+}
+
+body.poster-mode .poster-arrow-right {
+  transform: translateY(-50%) translateX(calc(var(--px) * -8px));
+}
+
+/* Conteneur du titre cinétique avec parallaxe douce */
+body.poster-mode .kinetic-headline-wrap {
+  transform: translate3d(calc(var(--px) * 14px), calc(var(--py) * 8px), 20px);
+  transition: transform 0.12s linear;
+  will-change: transform;
+}
+
+/* Texte plein : révélation progressive puis glissement horizontal fluide */
+body.poster-mode .kinetic-word-solid {
+  transform: skewX(-12deg) rotate(-1.2deg) translateX(-14px);
+  clip-path: inset(0 0 0 0);
+  animation:
+    wordRevealSolid 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both,
+    kineticDriftSolid 8s ease-in-out 0.97s infinite !important;
+  will-change: transform, clip-path, opacity;
+}
+
+/* Texte contour (outline) : révélation décalée puis mouvement horizontal opposé */
+body.poster-mode .kinetic-word-outline {
+  transform: skewX(-12deg) rotate(-1.2deg) translateX(20px) translateY(-8px);
+  -webkit-text-stroke: 2px var(--luigi-lime);
+  clip-path: inset(0 0 0 0);
+  animation:
+    wordRevealOutline 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.28s both,
+    kineticDriftOutline 8s ease-in-out 1.18s infinite !important;
+  will-change: transform, clip-path, opacity;
+}
+
+body:not(.dark-mode).poster-mode .kinetic-word-outline {
+  -webkit-text-stroke: 2px #266b38;
+}
+
+@keyframes wordRevealSolid {
+  from {
+    opacity: 0;
+    clip-path: inset(0 100% 0 0);
+    letter-spacing: 0.08em;
+    transform: skewX(-12deg) rotate(-1.2deg) translateX(-42px);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0 0% 0 0);
+    letter-spacing: -0.04em;
+    transform: skewX(-12deg) rotate(-1.2deg) translateX(-18px);
+  }
+}
+
+@keyframes wordRevealOutline {
+  from {
+    opacity: 0;
+    clip-path: inset(0 0 0 100%);
+    letter-spacing: 0.08em;
+    transform: skewX(-12deg) rotate(-1.2deg) translateX(48px) translateY(-8px);
+  }
+  to {
+    opacity: 0.92;
+    clip-path: inset(0 0 0 0%);
+    letter-spacing: -0.04em;
+    transform: skewX(-12deg) rotate(-1.2deg) translateX(22px) translateY(-8px);
+  }
+}
+
+@keyframes kineticDriftSolid {
+  0%, 100% { transform: skewX(-12deg) rotate(-1.2deg) translateX(-18px); }
+  50% { transform: skewX(-12deg) rotate(-1.2deg) translateX(16px); }
+}
+
+@keyframes kineticDriftOutline {
+  0%, 100% { transform: skewX(-12deg) rotate(-1.2deg) translateX(22px) translateY(-8px); }
+  50% { transform: skewX(-12deg) rotate(-1.2deg) translateX(-18px) translateY(-8px); }
+}
+
+/* Attribution sous le titre avec révélation douce */
+body.poster-mode .poster-attribution {
+  animation: fadeUpSoft 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.45s backwards;
+  transform: translate3d(calc(var(--px) * 6px), calc(var(--py) * 4px), 10px);
+}
+
+body.poster-mode .poster-kicker {
+  animation: fadeUpSoft 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both;
+}
+
+@keyframes fadeUpSoft {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Boutons d'en-tête vitrés */
+.poster-theme-btn,
+.back-to-poster-btn {
+  background: rgba(255, 255, 255, 0.56);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(24, 36, 25, 0.12);
+  color: var(--text-primary);
+}
+
+body.dark-mode .poster-theme-btn,
+body.dark-mode .back-to-poster-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #f3f7ef;
+}
+
+.poster-theme-btn:hover,
+.back-to-poster-btn:hover {
+  border-color: var(--luigi-green);
+  color: var(--luigi-emerald);
+}
+
+body.dark-mode .poster-theme-btn:hover,
+body.dark-mode .back-to-poster-btn:hover {
+  color: var(--luigi-cream);
+}
+
+body.poster-mode .section-view-topbar,
+.section-view-topbar {
+  background: rgba(242, 246, 234, 0.72);
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+  border-bottom: 1px solid rgba(24, 36, 25, 0.08);
+}
+
+body.dark-mode .section-view-topbar {
+  background: rgba(22, 26, 21, 0.72);
+  border-bottom-color: rgba(255, 255, 255, 0.12);
+}
+
+.section-quick-link.active,
+body.dark-mode .section-quick-link.active {
+  color: #0e1e11;
+  background: linear-gradient(135deg, var(--luigi-lime), var(--luigi-green));
+}
+
+/* ================================================================
+   ÉVENTAIL CIRCULAIRE DE 5 CARTES (FIDÈLE À LA PHOTO DE RÉFÉRENCE)
+   ================================================================ */
+body.poster-mode .fan-deck-stage {
+  --card-w: clamp(138px, min(14.6vw, 22vh), 192px);
+  --card-h: calc(var(--card-w) * 1.38);
+  --center-w: calc(var(--card-w) * 1.1);
+  --center-h: calc(var(--center-w) * 1.38);
+  position: relative;
+  z-index: 6;
+  width: 100%;
+  max-width: 1080px;
+  height: clamp(275px, 41dvh, 368px);
+  margin: auto auto -18px;
+  padding: 0;
+  border-radius: 0;
+  display: block;
+  perspective: 1400px;
+  transform-style: preserve-3d;
+  transform:
+    rotateX(calc(var(--py) * -5deg))
+    rotateY(calc(var(--px) * 7deg))
+    translate3d(calc(var(--px) * 8px), calc(var(--py) * 4px), 0);
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: none;
+  box-shadow: none;
+  transition: transform 0.14s linear;
+  will-change: transform;
+}
+
+body.poster-mode .fan-deck-stage::before,
+body.poster-mode .fan-deck-stage::after {
+  display: none;
+}
+
+body.poster-mode .fan-card {
+  --hx: 0;
+  --hy: 0;
+  --fx: 0px;
+  --fy: 0px;
+  --fr: 0deg;
+  --fz: 12px;
+  --cw: var(--card-w);
+  --ch: var(--card-h);
+  position: absolute;
+  left: 50%;
+  top: auto;
+  bottom: 24px;
+  width: var(--cw);
+  height: var(--ch);
+  margin: 0 0 0 calc(var(--cw) / -2);
+  aspect-ratio: auto;
+  border-radius: 20px;
+  overflow: hidden;
+  transform-origin: center center;
+  border: 2px solid rgba(255, 255, 255, 0.72);
+  box-shadow:
+    0 24px 50px -14px rgba(10, 22, 12, 0.42),
+    0 6px 18px -6px rgba(10, 22, 12, 0.24);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  backface-visibility: hidden;
+  transform: translate3d(var(--fx), var(--fy), var(--fz)) rotateZ(var(--fr));
+  transition:
+    transform 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease,
+    border-color 0.25s ease,
+    opacity 0.28s ease,
+    filter 0.28s ease;
+  will-change: transform, opacity;
+}
+
+body.dark-mode.poster-mode .fan-card {
+  border-color: rgba(255, 255, 255, 0.22);
+  box-shadow:
+    0 26px 56px -14px rgba(0, 0, 0, 0.68),
+    0 6px 18px -6px rgba(0, 0, 0, 0.42);
+}
+
+body.poster-mode .fan-card:first-child {
+  margin-left: calc(var(--cw) / -2);
+}
+
+/* Arc en éventail (exactement comme la photo : -42°, -21°, 0°, +21°, +42°) */
+body.poster-mode .fan-card-1 {
+  --fx: calc(var(--card-w) * -1.56);
+  --fy: calc(var(--card-w) * 0.38);
+  --fr: -42deg;
+  --fz: 8px;
+  z-index: 2;
+  border-color: rgba(255, 227, 179, 0.85);
+  animation:
+    fanDeal1 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.16s both,
+    fanBreathe1 6.4s ease-in-out 1.01s infinite;
+}
+
+body.poster-mode .fan-card-2 {
+  --fx: calc(var(--card-w) * -0.8);
+  --fy: calc(var(--card-w) * 0.04);
+  --fr: -21deg;
+  --fz: 22px;
+  z-index: 4;
+  background: linear-gradient(155deg, var(--luigi-cream) 0%, var(--luigi-lime) 100%);
+  border-color: rgba(194, 221, 108, 0.9);
+  animation:
+    fanDeal2 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both,
+    fanBreathe2 6.0s ease-in-out 1.09s infinite;
+}
+
+body.poster-mode .fan-card-3 {
+  --cw: var(--center-w);
+  --ch: var(--center-h);
+  --fx: 0px;
+  --fy: calc(var(--card-w) * -0.1);
+  --fr: 0deg;
+  --fz: 42px;
+  z-index: 6;
+  border-color: var(--luigi-emerald);
+  border-width: 2.5px;
+  background: #141914;
+  box-shadow:
+    0 28px 60px -14px rgba(48, 177, 85, 0.45),
+    0 12px 26px -10px rgba(0, 0, 0, 0.5);
+  animation:
+    fanDeal3 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.06s both,
+    fanBreathe3 5.6s ease-in-out 0.96s infinite;
+}
+
+body.poster-mode .fan-card-4 {
+  --fx: calc(var(--card-w) * 0.8);
+  --fy: calc(var(--card-w) * 0.04);
+  --fr: 21deg;
+  --fz: 22px;
+  z-index: 4;
+  background: #f8faf8;
+  border-color: rgba(121, 206, 103, 0.9);
+  animation:
+    fanDeal4 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both,
+    fanBreathe4 6.2s ease-in-out 1.09s infinite;
+}
+
+body.poster-mode .fan-card-5 {
+  --fx: calc(var(--card-w) * 1.56);
+  --fy: calc(var(--card-w) * 0.38);
+  --fr: 42deg;
+  --fz: 8px;
+  z-index: 2;
+  border-color: rgba(48, 177, 85, 0.85);
+  animation:
+    fanDeal5 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.16s both,
+    fanBreathe5 6.6s ease-in-out 1.01s infinite;
+}
+
+/* Ouverture fluide en éventail depuis le centre */
+@keyframes fanDeal1 {
+  from { opacity: 0; transform: translate3d(0, 38px, -40px) rotateZ(-6deg) scale(0.74); }
+  to   { opacity: 1; transform: translate3d(var(--fx), var(--fy), var(--fz)) rotateZ(var(--fr)) scale(1); }
+}
+
+@keyframes fanDeal2 {
+  from { opacity: 0; transform: translate3d(0, 34px, -24px) rotateZ(-3deg) scale(0.78); }
+  to   { opacity: 1; transform: translate3d(var(--fx), var(--fy), var(--fz)) rotateZ(var(--fr)) scale(1); }
+}
+
+@keyframes fanDeal3 {
+  from { opacity: 0; transform: translate3d(0, 42px, -60px) rotateX(12deg) scale(0.72); }
+  to   { opacity: 1; transform: translate3d(var(--fx), var(--fy), var(--fz)) rotateZ(var(--fr)) scale(1); }
+}
+
+@keyframes fanDeal4 {
+  from { opacity: 0; transform: translate3d(0, 34px, -24px) rotateZ(3deg) scale(0.78); }
+  to   { opacity: 1; transform: translate3d(var(--fx), var(--fy), var(--fz)) rotateZ(var(--fr)) scale(1); }
+}
+
+@keyframes fanDeal5 {
+  from { opacity: 0; transform: translate3d(0, 38px, -40px) rotateZ(6deg) scale(0.74); }
+  to   { opacity: 1; transform: translate3d(var(--fx), var(--fy), var(--fz)) rotateZ(var(--fr)) scale(1); }
+}
+
+/* Respiration douce continue dans l'arc */
+@keyframes fanBreathe1 {
+  0%, 100% { transform: translate3d(var(--fx), var(--fy), var(--fz)) rotateZ(var(--fr)); }
+  50%      { transform: translate3d(calc(var(--fx) - 3px), calc(var(--fy) - 8px), calc(var(--fz) + 6px)) rotateZ(calc(var(--fr) - 1.4deg)); }
+}
+
+@keyframes fanBreathe2 {
+  0%, 100% { transform: translate3d(var(--fx), var(--fy), var(--fz)) rotateZ(var(--fr)); }
+  50%      { transform: translate3d(calc(var(--fx) - 2px), calc(var(--fy) - 9px), calc(var(--fz) + 6px)) rotateZ(calc(var(--fr) - 0.9deg)); }
+}
+
+@keyframes fanBreathe3 {
+  0%, 100% { transform: translate3d(var(--fx), var(--fy), var(--fz)) rotateZ(0deg); }
+  50%      { transform: translate3d(var(--fx), calc(var(--fy) - 10px), calc(var(--fz) + 8px)) rotateZ(0deg); }
+}
+
+@keyframes fanBreathe4 {
+  0%, 100% { transform: translate3d(var(--fx), var(--fy), var(--fz)) rotateZ(var(--fr)); }
+  50%      { transform: translate3d(calc(var(--fx) + 2px), calc(var(--fy) - 9px), calc(var(--fz) + 6px)) rotateZ(calc(var(--fr) + 0.9deg)); }
+}
+
+@keyframes fanBreathe5 {
+  0%, 100% { transform: translate3d(var(--fx), var(--fy), var(--fz)) rotateZ(var(--fr)); }
+  50%      { transform: translate3d(calc(var(--fx) + 3px), calc(var(--fy) - 8px), calc(var(--fz) + 6px)) rotateZ(calc(var(--fr) + 1.4deg)); }
+}
+
+body.poster-mode .fan-card-3 img {
+  object-fit: cover;
+  object-position: center 20%;
+  padding-top: 0;
+}
+
+body.poster-mode .fan-card-4 img {
+  object-fit: cover;
+  object-position: left top;
+}
+
+/* Pastille d'année en haut à droite (comme DVS X2X4 sur la photo) */
+body.poster-mode .fan-card-corner-year {
+  top: 12px;
+  right: 12px;
+  transform: none;
+  border-radius: 999px;
+  background: rgba(16, 22, 16, 0.72);
+  color: var(--luigi-cream);
+  padding: 3px 9px;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+}
+
+/* Icône graphique centrée dans la carte Parcours (comme la carte rouge) */
+body.poster-mode .fan-graphic-center {
+  padding-bottom: 30px;
+}
+
+body.poster-mode .fan-graphic-center svg {
+  width: 60%;
+  height: 60%;
+  color: #162216;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body.poster-mode .fan-card-2:hover .fan-graphic-center svg {
+  transform: rotate(10deg) scale(1.07);
+}
+
+/* Scrim éditorial bas de carte pour lisibilité parfaite */
+body.poster-mode .fan-card-scrim,
+body.poster-mode .fan-card-2 .fan-card-scrim {
+  width: 100%;
+  padding: 34px 14px 14px;
+  text-align: left;
+  background: linear-gradient(to top, rgba(14, 20, 14, 0.90) 0%, rgba(14, 20, 14, 0.56) 56%, transparent 100%);
+}
+
+body.poster-mode .fan-card-label {
+  font-size: 15px;
+  color: #f8fbf6;
+}
+
+body.poster-mode .fan-card-meta {
+  font-size: 11.5px;
+  color: rgba(243, 247, 239, 0.85);
+}
+
+body.poster-mode .fan-card-nav-hint {
+  justify-content: flex-start;
+  color: var(--luigi-lime);
+}
+
+/* Survol : la carte se redresse légèrement, monte, pivote en 3D et passe devant */
+body.poster-mode .fan-deck-stage:hover .fan-card {
+  opacity: 0.86;
+  filter: saturate(0.92);
+}
+
+body.poster-mode .fan-card:hover,
+body.poster-mode .fan-card:focus-visible {
+  z-index: 30 !important;
+  opacity: 1 !important;
+  filter: saturate(1.06) !important;
+  transform:
+    translate3d(var(--fx), calc(var(--fy) - 24px), 90px)
+    rotateX(calc(var(--hy) * -10deg))
+    rotateY(calc(var(--hx) * 12deg))
+    rotateZ(calc(var(--fr) * 0.25 + var(--hx) * 3deg))
+    scale(1.08) !important;
+  box-shadow:
+    0 34px 68px -14px rgba(48, 177, 85, 0.52),
+    0 0 0 2px rgba(194, 221, 108, 0.5);
+}
+
+body.poster-mode .fan-card:active {
+  transform: translate3d(var(--fx), calc(var(--fy) - 10px), 60px) rotateZ(calc(var(--fr) * 0.25)) scale(1.04) !important;
+}
+
+/* Transition d'ouverture fluide du panneau de section sélectionné */
+body.section-open .portfolio-panel.is-active {
+  animation: panelReveal3D 0.46s cubic-bezier(0.22, 1, 0.36, 1) both !important;
+}
+
+@keyframes panelReveal3D {
+  from {
+    opacity: 0;
+    transform: perspective(1200px) translateY(24px) rotateX(3deg) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: perspective(1200px) translateY(0) rotateX(0deg) scale(1);
+  }
+}
+
+/* Barre dégradée signature Luigi discrète sous le titre */
+.luigi-palette-pill {
+  height: 6px;
+  width: min(210px, 52vw);
+  border-radius: 999px;
+  margin: 0 auto 4px;
+  background: var(--luigi-gradient);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 6px 18px -6px rgba(48, 177, 85, 0.45);
+  flex-shrink: 0;
+  animation: fadeUpSoft 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.5s backwards;
+}
+
+/* Roue circulaire pointillée « PORTFOLIO • PORTFOLIO » + ▲ MOI (comme la photo) */
+body.poster-mode .poster-dial-wrap {
+  position: relative;
+  z-index: 8;
+  margin: 0 auto;
+  padding: 0;
+  flex-shrink: 0;
+  height: 78px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+body.poster-mode .poster-dial-btn {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+body.poster-mode .poster-dial-pointer {
+  margin-bottom: -18px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: transparent;
+  border: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  flex-direction: column;
+  gap: 0;
+  color: var(--text-primary);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+body.poster-mode .poster-dial-btn:hover .poster-dial-pointer {
+  transform: translateY(-2px);
+  color: var(--luigi-emerald);
+}
+
+body.dark-mode.poster-mode .poster-dial-btn:hover .poster-dial-pointer {
+  color: var(--luigi-lime);
+}
+
+body.poster-mode .poster-dial-pointer i {
+  font-size: 11px;
+  color: var(--luigi-emerald);
+}
+
+body.dark-mode.poster-mode .poster-dial-pointer i {
+  color: var(--luigi-lime);
+}
+
+body.poster-mode .poster-dial-ring {
+  display: flex !important;
+  align-items: flex-start;
+  justify-content: center;
+  width: 220px;
+  height: 110px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+body.poster-mode .poster-dial-svg {
+  width: 220px;
+  height: 220px;
+  color: var(--text-secondary);
+  opacity: 0.62;
+  animation: slowSpin 34s linear infinite;
+}
+
+/* Portrait rond parfait dans la section Profil */
+.apropos-portrait {
+  border-radius: 50%;
+  aspect-ratio: 1 / 1;
+  width: 152px;
+  height: 152px;
+  border: 3.5px solid var(--luigi-emerald);
+  background: #141914;
+  box-shadow: 0 18px 40px -12px rgba(48, 177, 85, 0.45);
+}
+
+.apropos-portrait img {
+  object-fit: cover;
+  object-position: center 22%;
+  padding-top: 0;
+}
+
+/* Effet glass authentique sur toute la page et les panneaux internes */
+body.section-open {
+  background-color: #ebf2e2;
+  background-image:
+    radial-gradient(circle at 14% 12%, rgba(255, 227, 179, 0.72) 0%, transparent 42%),
+    radial-gradient(circle at 86% 18%, rgba(194, 221, 108, 0.56) 0%, transparent 44%),
+    radial-gradient(circle at 78% 82%, rgba(48, 177, 85, 0.34) 0%, transparent 46%),
+    radial-gradient(circle at 18% 84%, rgba(121, 206, 103, 0.38) 0%, transparent 44%);
+  background-attachment: fixed;
+}
+
+body.dark-mode.section-open {
+  background-color: #101510;
+  background-image:
+    radial-gradient(circle at 14% 12%, rgba(255, 227, 179, 0.16) 0%, transparent 40%),
+    radial-gradient(circle at 86% 18%, rgba(194, 221, 108, 0.20) 0%, transparent 42%),
+    radial-gradient(circle at 78% 82%, rgba(48, 177, 85, 0.34) 0%, transparent 46%),
+    radial-gradient(circle at 18% 84%, rgba(121, 206, 103, 0.22) 0%, transparent 44%);
+  background-attachment: fixed;
+}
+
+.apropos-card,
+.timeline-item,
+.projet-card,
+.competence-card,
+.interet-card,
+.contact-info-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.54) 0%, rgba(255, 255, 255, 0.26) 55%, rgba(255, 255, 255, 0.42) 100%) !important;
+  backdrop-filter: blur(28px) saturate(165%) !important;
+  -webkit-backdrop-filter: blur(28px) saturate(165%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.78) !important;
+  border-top-color: rgba(255, 255, 255, 0.94) !important;
+  border-left-color: rgba(255, 255, 255, 0.94) !important;
+  box-shadow:
+    0 24px 58px -18px rgba(20, 44, 24, 0.18),
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.88),
+    inset 0 -1px 1px rgba(255, 255, 255, 0.35) !important;
+}
+
+body.dark-mode .apropos-card,
+body.dark-mode .timeline-item,
+body.dark-mode .projet-card,
+body.dark-mode .competence-card,
+body.dark-mode .interet-card,
+body.dark-mode .contact-info-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.04) 55%, rgba(255, 255, 255, 0.08) 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.20) !important;
+  border-top-color: rgba(255, 255, 255, 0.34) !important;
+  border-left-color: rgba(255, 255, 255, 0.34) !important;
+  box-shadow:
+    0 28px 66px -18px rgba(0, 0, 0, 0.62),
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.24),
+    inset 0 -1px 1px rgba(255, 255, 255, 0.06) !important;
+}
+
+.achievement-box,
+.skill-block-item,
+.tool-pill,
+.soft-skill-badge {
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+body.dark-mode .achievement-box,
+body.dark-mode .skill-block-item,
+body.dark-mode .tool-pill,
+body.dark-mode .soft-skill-badge {
+  background: rgba(255, 255, 255, 0.07) !important;
+  border-color: rgba(255, 255, 255, 0.16) !important;
+}
+
+body:not(.dark-mode) .achievement-box,
+body:not(.dark-mode) .skill-block-item,
+body:not(.dark-mode) .tool-pill,
+body:not(.dark-mode) .soft-skill-badge {
+  background: rgba(255, 255, 255, 0.48) !important;
+  border-color: rgba(255, 255, 255, 0.72) !important;
+}
+
+.btn-primary,
+.contact-action-link,
+.contact-btn {
+  background: linear-gradient(135deg, var(--luigi-emerald), var(--luigi-green)) !important;
+  color: #0e1e11 !important;
+  box-shadow: 0 10px 24px -8px rgba(48, 177, 85, 0.42) !important;
+}
+
+.btn-primary:hover,
+.contact-action-link:hover,
+.contact-btn:hover {
+  background: linear-gradient(135deg, var(--luigi-green), var(--luigi-lime)) !important;
+  color: #0e1e11 !important;
+}
+
+.contact-action-link.linkedin {
+  background: #0A66C2 !important;
+  color: #ffffff !important;
+  box-shadow: 0 8px 20px -6px rgba(10, 102, 194, 0.45) !important;
+}
+
+.btn-secondary,
+.copy-btn {
+  background: rgba(255, 255, 255, 0.58) !important;
+  border: 1px solid rgba(24, 36, 25, 0.14) !important;
+  color: var(--text-primary) !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+body.dark-mode .btn-secondary,
+body.dark-mode .copy-btn {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-color: rgba(255, 255, 255, 0.18) !important;
+  color: #f3f7ef !important;
+}
+
+.btn-secondary:hover,
+.copy-btn:hover {
+  background: var(--luigi-emerald) !important;
+  border-color: var(--luigi-lime) !important;
+  color: #0e1e11 !important;
+}
+
+.timeline::before {
+  background: linear-gradient(180deg, var(--luigi-emerald), var(--luigi-green), var(--luigi-lime), var(--luigi-cream)) !important;
+}
+
+.timeline-dot {
+  background: linear-gradient(135deg, var(--luigi-emerald), var(--luigi-lime)) !important;
+}
+
+.tab-btn.active,
+.comp-filter-btn.active {
+  background: linear-gradient(135deg, var(--luigi-emerald), var(--luigi-green)) !important;
+  color: #0e1e11 !important;
+}
+
+.interet-icon {
+  background: linear-gradient(135deg, rgba(255, 227, 179, 0.25), rgba(121, 206, 103, 0.28)) !important;
+  color: var(--luigi-emerald) !important;
+  border-radius: 50% !important;
+}
+
+body.dark-mode .interet-icon {
+  color: var(--luigi-cream) !important;
+}
+
+.apropos-card h2,
+.poster-summary h2,
+.tools-subgroup-title,
+body.dark-mode .apropos-card h2,
+body.dark-mode .poster-summary h2,
+body.dark-mode .tools-subgroup-title,
+body.dark-mode .tool-pill i,
+body.dark-mode .soft-skill-badge i {
+  color: var(--luigi-green) !important;
+}
+
+body:not(.dark-mode) .apropos-card h2,
+body:not(.dark-mode) .poster-summary h2,
+body:not(.dark-mode) .tools-subgroup-title {
+  color: #21803c !important;
+}
+
+.social-icons a {
+  background: rgba(255, 255, 255, 0.56);
+  border: 1px solid rgba(24, 36, 25, 0.12);
+  border-radius: 50%;
+}
+
+body.dark-mode .social-icons a {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #f3f7ef;
+}
+
+.social-icons a:hover {
+  background: var(--luigi-emerald);
+  color: #0e1e11;
+  border-color: var(--luigi-lime);
+}
+
+/* Mobile : éventail de 5 cartes fidèle à la photo, compact et tactile */
+@media (max-width: 640px) {
+  body.poster-mode .hero-poster {
+    padding: 16px 10px 0;
+  }
+  body.poster-mode .fan-deck-stage {
+    --card-w: clamp(78px, 21.5vw, 98px);
+    --card-h: calc(var(--card-w) * 1.38);
+    --center-w: calc(var(--card-w) * 1.12);
+    --center-h: calc(var(--center-w) * 1.38);
+    width: 100%;
+    height: 228px;
+    padding: 0;
+    margin: auto auto -10px;
+    perspective: 900px;
+  }
+  body.poster-mode .fan-card {
+    bottom: 22px;
+    border-radius: 14px;
+    border-width: 2px;
+    animation: none !important;
+  }
+  body.poster-mode .fan-card-1 {
+    left: 50%;
+    --fx: calc(var(--card-w) * -1.42);
+    --fy: calc(var(--card-w) * 0.36);
+    --fr: -38deg;
+  }
+  body.poster-mode .fan-card-2 {
+    left: 50%;
+    --fx: calc(var(--card-w) * -0.74);
+    --fy: calc(var(--card-w) * 0.05);
+    --fr: -19deg;
+  }
+  body.poster-mode .fan-card-3 {
+    left: 50%;
+    --fx: 0px;
+    --fy: calc(var(--card-w) * -0.08);
+    --fr: 0deg;
+    border-width: 2.5px;
+  }
+  body.poster-mode .fan-card-4 {
+    left: 50%;
+    --fx: calc(var(--card-w) * 0.74);
+    --fy: calc(var(--card-w) * 0.05);
+    --fr: 19deg;
+  }
+  body.poster-mode .fan-card-5 {
+    left: 50%;
+    --fx: calc(var(--card-w) * 1.42);
+    --fy: calc(var(--card-w) * 0.36);
+    --fr: 38deg;
+  }
+  body.poster-mode .fan-card-corner-year,
+  body.poster-mode .fan-card-meta,
+  body.poster-mode .fan-card-nav-hint {
+    display: none !important;
+  }
+  body.poster-mode .fan-card-scrim {
+    padding: 18px 8px 8px;
+  }
+  body.poster-mode .fan-card-label {
+    font-size: 9.5px;
+  }
+  body.poster-mode .fan-graphic-center {
+    padding-bottom: 18px;
+  }
+  body.poster-mode .fan-graphic-center svg {
+    width: 52%;
+    height: 52%;
+  }
+  body.poster-mode .fan-card:active {
+    transform: translate3d(var(--fx), calc(var(--fy) - 10px), 40px) rotateZ(calc(var(--fr) * 0.25)) scale(1.06) !important;
+    z-index: 30 !important;
+  }
+  body.poster-mode .poster-dial-wrap {
+    height: 64px;
+  }
+  body.poster-mode .poster-dial-ring {
+    width: 176px;
+    height: 88px;
+  }
+  body.poster-mode .poster-dial-svg {
+    width: 176px;
+    height: 176px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.poster-mode .poster-emblem,
+  body.poster-mode .poster-pillar,
+  body.poster-mode .kinetic-word-solid,
+  body.poster-mode .kinetic-word-outline,
+  body.poster-mode .poster-attribution,
+  body.poster-mode .poster-kicker,
+  body.poster-mode .luigi-palette-pill,
+  body.poster-mode .poster-dial-svg,
+  body.poster-mode .fan-card,
+  body.section-open .portfolio-panel.is-active {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    clip-path: none !important;
+  }
+  body.poster-mode .poster-emblem,
+  body.poster-mode .kinetic-word-solid,
+  body.poster-mode .kinetic-word-outline,
+  body.poster-mode .poster-attribution,
+  body.poster-mode .poster-kicker,
+  body.poster-mode .luigi-palette-pill,
+  body.poster-mode .poster-dial-svg,
+  body.section-open .portfolio-panel.is-active {
+    transform: none !important;
+  }
+  body.poster-mode .fan-card {
+    transform: translate3d(var(--fx), var(--fy), 0) rotateZ(var(--fr)) !important;
+  }
+  body.poster-mode .poster-pillar {
+    transform: translateX(-50%) !important;
+  }
+}
 </style>
 </head>
 
-<body>
-
-<!-- 🫧 Suspended Glass & Emerald Bubbles (Glass.jfif style) -->
-<div class="bubble-scene">
-  <div class="bubble bubble-emerald-large"></div>
-  <div class="bubble bubble-emerald-medium"></div>
-  <div class="bubble bubble-emerald-small"></div>
-  <div class="bubble bubble-glass-left"></div>
-  <div class="bubble bubble-pearl-tiny"></div>
-</div>
+<body class="poster-mode dark-mode">
 
 <!-- Reading Progress Bar -->
 <div id="reading-progress"></div>
@@ -1971,85 +4146,207 @@ body.dark-mode footer {
   </nav>
 </div>
 
-<!-- ================= HERO ================= -->
+<!-- ================= BARRE SUPÉRIEURE (VUE SECTION OUVERTE) ================= -->
+<div class="section-view-topbar" id="sectionViewTopbar">
+  <button type="button" class="back-to-poster-btn" onclick="closePortfolioSection()" aria-label="Retour au poster">
+    <i class="fas fa-arrow-left"></i>
+    <span>Retour</span>
+  </button>
+
+  <nav class="section-quick-nav" aria-label="Navigation des sections">
+    <button type="button" class="section-quick-link" data-section="apropos" onclick="openPortfolioSection('apropos')">Profil</button>
+    <button type="button" class="section-quick-link" data-section="parcours" onclick="openPortfolioSection('parcours')">Parcours</button>
+    <button type="button" class="section-quick-link" data-section="projets" onclick="openPortfolioSection('projets')">Projets</button>
+    <button type="button" class="section-quick-link" data-section="competences" onclick="openPortfolioSection('competences')">Compétences</button>
+    <button type="button" class="section-quick-link" data-section="interets" onclick="openPortfolioSection('interets')">Intérêts</button>
+    <button type="button" class="section-quick-link" data-section="contact" onclick="openPortfolioSection('contact')">Contact</button>
+  </nav>
+
+  <button type="button" class="poster-theme-btn" onclick="toggleTheme()" title="Basculer le mode nuit et jour" aria-label="Mode nuit et jour">
+    <i class="fas fa-moon"></i>
+  </button>
+</div>
+
+<!-- ================= HERO (ÉCRAN UNIQUE — LES PHOTOS SONT LA NAVBAR) ================= -->
 <section class="hero" id="hero">
-  <div class="pearl-splash-wrapper">
-    <div class="pearl-splash-backdrop"></div>
+  <div class="hero-poster">
+    <!-- Subtle editorial crosshair registration marks -->
+    <span class="poster-crosshair ch-tl" aria-hidden="true"></span>
+    <span class="poster-crosshair ch-tc" aria-hidden="true"></span>
+    <span class="poster-crosshair ch-tr" aria-hidden="true"></span>
+    <span class="poster-crosshair ch-ml" aria-hidden="true"></span>
+    <span class="poster-crosshair ch-mr" aria-hidden="true"></span>
 
-    <div class="hero-slate">
-      <div class="hero-badge">
-        <i class="fas fa-handshake"></i> Ouvert à toute collaboration
-      </div>
-
-      <div class="avatar-wrapper">
-        <div class="avatar-circle">
-          <img src="Rolland.jpeg" alt="Rolland RANDRIAMANAMPY">
+    <!-- Top poster header -->
+    <div class="poster-topbar">
+      <div>
+        <a href="index.html" class="poster-home-link"><i class="fas fa-arrow-left"></i> Accueil</a>
+        <div class="poster-kicker">
+          <span>Bienvenue sur</span>
+          <span>mon parcours</span>
         </div>
       </div>
 
-      <h1>Rolland RANDRIAMANAMPY</h1>
-      <h2>Consultant junior en entreprise</h2>
-
-      <div class="sub-info">
-        🎓 3ème année de Licence • ISCAM BUSINESS SCHOOL MADAGASCAR
-      </div>
-
-      <p>
-        Etudiant en 3ème année de Licence en Management et Développement d'Entreprise à l'ISCAM Business Shool. J'interviens dans la digitalisation, l'analyse et diagnostic, gestion et coordination de projet, projet culturelle. Je suis ouvert à toute collaboration.
-      </p>
-
-      <!-- 🎨 3 Key Metrics styled as tactile 3D elements -->
-      <div class="hero-metrics-grid">
-        <div class="metric-card metric-teal">
-          <div class="metric-icon"><i class="fas fa-graduation-cap"></i></div>
-          <div class="metric-content">
-            <h4>Formation</h4>
-            <p>3ème année de Licence (ISCAM)</p>
-          </div>
-        </div>
-
-        <div class="metric-card metric-orange">
-          <div class="metric-icon"><i class="fas fa-briefcase"></i></div>
-          <div class="metric-content">
-            <h4>Expérience terrain</h4>
-            <p>Digitalisation, Gestion & Vente</p>
-          </div>
-        </div>
-
-        <div class="metric-card metric-blue">
-          <div class="metric-icon"><i class="fas fa-map-marker-alt"></i></div>
-          <div class="metric-content">
-            <h4>Localisation</h4>
-            <p>Antananarivo / Antsirabe</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="hero-buttons">
-        <a href="#parcours" class="btn-primary">
-          <i class="fas fa-compass"></i> Découvrir mon parcours
-        </a>
-        <button onclick="openCvModal()" class="btn-secondary" style="cursor: pointer; border: none; font-size: inherit; font-family: inherit;">
-          <i class="fas fa-file-alt"></i> Synthèse CV
+      <div class="poster-topbar-right">
+        <button type="button" class="poster-theme-btn" onclick="toggleTheme()" title="Basculer le mode nuit et jour" aria-label="Mode nuit et jour">
+          <i class="fas fa-moon"></i>
         </button>
-        <a href="#contact" class="btn-secondary">
-          <i class="fas fa-envelope"></i> Me contacter
-        </a>
+        <svg class="poster-emblem" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="20" cy="20" r="14"/>
+          <circle cx="20" cy="20" r="4"/>
+          <line x1="20" y1="2" x2="20" y2="12"/>
+          <line x1="20" y1="28" x2="20" y2="38"/>
+          <line x1="2" y1="20" x2="12" y2="20"/>
+          <line x1="28" y1="20" x2="38" y2="20"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Kinetic centerpiece over vertical emerald-teal band -->
+    <div class="poster-stage">
+      <div class="poster-pillar" aria-hidden="true"></div>
+      <span class="poster-arrow poster-arrow-left" aria-hidden="true"></span>
+      <span class="poster-arrow poster-arrow-right" aria-hidden="true"></span>
+
+      <div class="kinetic-headline-wrap" aria-hidden="true">
+        <span class="kinetic-word kinetic-word-solid">PORTFOLIO</span>
+        <span class="kinetic-word kinetic-word-outline">PORTFOLIO</span>
       </div>
 
-      <div class="social-icons">
-        <a href="mailto:rollandrandria102@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
-        <a href="https://www.linkedin.com/in/rolland-randriamanampy-6a6606247" target="_blank" rel="noopener noreferrer" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-        <a href="https://www.facebook.com/share/1JQ3F6FyAy/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" title="Facebook"><i class="fab fa-facebook-f"></i></a>
-        <a href="https://www.tiktok.com/@rothehitch" target="_blank" rel="noopener noreferrer" title="TikTok"><i class="fab fa-tiktok"></i></a>
-        <a href="https://strava.app.link/f7v9Wbh9E0b" target="_blank" rel="noopener noreferrer" title="Strava"><i class="fab fa-strava"></i></a>
+      <div class="poster-attribution">
+        <span>Rolland RANDRIAMANAMPY</span>
+        <span>Consultant junior PME</span>
+      </div>
+    </div>
+
+    <!-- Interactive 5-card fanned arc deck = THE NAVBAR -->
+    <nav class="fan-deck-stage" aria-label="Navigation principale par cartes">
+      <!-- Card 1 (Far left): Projets -->
+      <button type="button" class="fan-card fan-card-1" onclick="openPortfolioSection('projets')" aria-label="Ouvrir la section Projets réalisés">
+        <img src="salle-expo-1.jpg" alt="Projets réalisés — Salle des essences de bois">
+        <div class="fan-card-scrim">
+          <span class="fan-card-label">Projets</span>
+          <span class="fan-card-meta">Musée & ERP</span>
+          <span class="fan-card-nav-hint">Ouvrir <i class="fas fa-arrow-right"></i></span>
+        </div>
+      </button>
+
+      <!-- Card 2 (Inner left): Parcours -->
+      <button type="button" class="fan-card fan-card-2" onclick="openPortfolioSection('parcours')" aria-label="Ouvrir la section Mon Parcours">
+        <div class="fan-graphic-center" aria-hidden="true">
+          <svg viewBox="0 0 120 120" fill="currentColor">
+            <path d="M60 12C43 12 29 22 23 36C14 41 8 50 8 60C8 70 14 79 23 84C29 98 43 108 60 108C77 108 91 98 97 84C106 79 112 70 112 60C112 50 106 41 97 36C91 22 77 12 60 12ZM60 30C76 30 90 42 96 60C90 78 76 90 60 90C44 90 30 78 24 60C30 42 44 30 60 30Z"/>
+            <circle cx="60" cy="60" r="15"/>
+            <path d="M60 40C72 40 82 48 86 60C82 72 72 80 60 80C48 80 38 72 34 60C38 48 48 40 60 40ZM60 47C51 47 44 52 41 60C44 68 51 73 60 73C69 73 76 68 79 60C76 52 69 47 60 47Z"/>
+          </svg>
+        </div>
+        <div class="fan-card-scrim">
+          <span class="fan-card-label">Parcours</span>
+          <span class="fan-card-meta">Formations & Expériences</span>
+          <span class="fan-card-nav-hint">Ouvrir <i class="fas fa-arrow-right"></i></span>
+        </div>
+      </button>
+
+      <!-- Card 3 (Center focal): Profil -->
+      <button type="button" class="fan-card fan-card-3" onclick="openPortfolioSection('apropos')" aria-label="Ouvrir le profil">
+        <span class="fan-card-corner-year">2026</span>
+        <img src="src/assets/images/rolland_portrait_hd_1798216228174.jpg" alt="Profil de Rolland RANDRIAMANAMPY">
+        <div class="fan-card-scrim">
+          <span class="fan-card-label">Profil</span>
+          <span class="fan-card-meta">Rolland R.</span>
+          <span class="fan-card-nav-hint">Ouvrir <i class="fas fa-arrow-right"></i></span>
+        </div>
+      </button>
+
+      <!-- Card 4 (Inner right): Compétences -->
+      <button type="button" class="fan-card fan-card-4" onclick="openPortfolioSection('competences')" aria-label="Ouvrir la section Compétences et Outils">
+        <img src="public/assets/aistudio/image_7ecf49ff.png" alt="Compétences et outils numériques — Progiciel SariHazo">
+        <div class="fan-card-scrim">
+          <span class="fan-card-label">Compétences</span>
+          <span class="fan-card-meta">Outils & Langues</span>
+          <span class="fan-card-nav-hint">Ouvrir <i class="fas fa-arrow-right"></i></span>
+        </div>
+      </button>
+
+      <!-- Card 5 (Far right): Contact & Intérêts -->
+      <button type="button" class="fan-card fan-card-5" onclick="openPortfolioSection('contact')" aria-label="Ouvrir la section Contact">
+        <img src="salle-expo-2.jpg" alt="Contact et échanges professionnels">
+        <div class="fan-card-scrim">
+          <span class="fan-card-label">Contact</span>
+          <span class="fan-card-meta">Échanges & Réseaux</span>
+          <span class="fan-card-nav-hint">Ouvrir <i class="fas fa-arrow-right"></i></span>
+        </div>
+      </button>
+    </nav>
+
+    <!-- Barre dégradée signature Luigi -->
+    <div class="luigi-palette-pill" aria-hidden="true"></div>
+
+    <!-- Roue circulaire pointillée + bouton ▲ MOI (comme sur la photo) -->
+    <div class="poster-dial-wrap">
+      <button type="button" class="poster-dial-btn" onclick="openPortfolioSection('apropos')" aria-label="Ouvrir ma présentation">
+        <div class="poster-dial-pointer">
+          <i class="fas fa-caret-up"></i>
+          <span>MOI</span>
+        </div>
+      </button>
+      <div class="poster-dial-ring" aria-hidden="true">
+        <svg class="poster-dial-svg" viewBox="0 0 220 220">
+          <defs>
+            <path id="portfolioDialPath" d="M 110, 110 m -84, 0 a 84,84 0 1,1 168,0 a 84,84 0 1,1 -168,0"/>
+          </defs>
+          <circle cx="110" cy="110" r="98" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 6" opacity="0.55"/>
+          <text fill="currentColor" font-size="9.5" font-weight="700" letter-spacing="3.2">
+            <textPath href="#portfolioDialPath" startOffset="0%">PORTFOLIO • PORTFOLIO • PORTFOLIO • PORTFOLIO • </textPath>
+          </text>
+        </svg>
       </div>
     </div>
   </div>
 </section>
 
+<!-- ================= PROFIL SECTION (OUVERTE VIA CARTE CENTRALE) ================= -->
+<section class="apropos-section portfolio-panel" id="apropos">
+  <div class="apropos-card">
+    <div class="apropos-portrait">
+      <img src="src/assets/images/rolland_portrait_hd_1798216228174.jpg" alt="Rolland RANDRIAMANAMPY">
+    </div>
+    <h1>Rolland RANDRIAMANAMPY</h1>
+    <h2>Consultant junior en structuration, analyse et diagnostic & digitalisation des PME</h2>
+
+    <p>
+      Etudiant en 3ème année de Licence en Management et Développement d'Entreprise à l'ISCAM Business Shool. J'interviens dans la digitalisation, l'analyse et diagnostic, gestion et coordination de projet, projet culturelle. Je suis ouvert à toute collaboration.
+    </p>
+
+    <div class="poster-meta-strip">
+      <span>3ème année de Licence · ISCAM Business School</span>
+      <span class="poster-meta-sep" aria-hidden="true">•</span>
+      <span>Antananarivo / Antsirabe</span>
+      <span class="poster-meta-sep" aria-hidden="true">•</span>
+      <span>Ouvert à toute collaboration</span>
+    </div>
+
+    <div class="hero-buttons">
+      <button type="button" onclick="openPortfolioSection('parcours')" class="btn-primary" style="cursor:pointer; border:none; font-size:inherit; font-family:inherit;">
+        <i class="fas fa-compass"></i> Voir mon parcours
+      </button>
+      <button type="button" onclick="openPortfolioSection('interets')" class="btn-secondary" style="cursor:pointer; border:none; font-size:inherit; font-family:inherit;">
+        <i class="fas fa-heart"></i> Centres d'intérêt
+      </button>
+    </div>
+
+    <div class="social-icons">
+      <a href="mailto:rollandrandria102@gmail.com" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      <a href="https://www.linkedin.com/in/rolland-randriamanampy-6a6606247" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://www.facebook.com/share/1JQ3F6FyAy/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" title="Facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://www.tiktok.com/@rothehitch" target="_blank" rel="noopener noreferrer" title="TikTok" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+      <a href="https://strava.app.link/f7v9Wbh9E0b" target="_blank" rel="noopener noreferrer" title="Strava" aria-label="Strava"><i class="fab fa-strava"></i></a>
+    </div>
+  </div>
+</section>
+
 <!-- ================= PARCOURS SECTION ================= -->
-<section class="parcours-section" id="parcours">
+<section class="parcours-section portfolio-panel" id="parcours">
   <h2 class="section-title">Mon Parcours</h2>
   <p class="section-subtitle">Formation en management et expériences concrètes en entreprise</p>
 
@@ -2114,6 +4411,9 @@ body.dark-mode footer {
       <div class="timeline-item timeline-experience">
         <div class="timeline-dot"></div>
         <div class="timeline-content">
+          <div class="timeline-school-frame">
+            <img src="public/assets/aistudio/Logo_-_SariHazo_00c54b3f.png" alt="SariHazo — Marqueterie d'Art" class="timeline-school-image">
+          </div>
           <div class="timeline-icon" style="background: linear-gradient(135deg, rgba(5, 150, 105, 0.15), rgba(16, 185, 129, 0.15)); color: var(--teal-primary);">
             <i class="fas fa-laptop-code"></i>
           </div>
@@ -2122,11 +4422,11 @@ body.dark-mode footer {
           <span class="year">23/03/26 - 29/08/26</span>
 
           <ul>
-            <li><strong>Digitalisation & Progiciel :</strong> Participation à la mise en place du logiciel de gestion Appihazo.</li>
-            <li><strong>Analyse organisationnelle :</strong> Analyse des méthodes de travail existantes et de la gestion des stocks.</li>
-            <li><strong>Tests & Recette :</strong> Test fonctionnel des outils de gestion avant déploiement.</li>
-            <li><strong>Documentation :</strong> Rédaction d'un guide d'utilisation et de fiches de procédures opérationnelles.</li>
-            <li><strong>Pilotage :</strong> Suivi des budgets et des indicateurs de performance du projet.</li>
+            <li><strong>Digitalisation & Progiciel :</strong> Participer à la mise en place du logiciel de gestion Appihazo.</li>
+            <li><strong>Analyse organisationnelle :</strong> Analyser les méthodes de travail et la gestion des stocks.</li>
+            <li><strong>Tests & Recette :</strong> Tester les outils de gestion des stocks, de production et de restauration.</li>
+            <li><strong>Documentation :</strong> Rédiger un guide d'utilisation et des fiches de procédures.</li>
+            <li><strong>Pilotage :</strong> Participer au suivi des budgets et des indicateurs de performance.</li>
           </ul>
 
           <div class="achievement-box">
@@ -2163,7 +4463,7 @@ body.dark-mode footer {
           </div>
           <h3>Stage Professionnel — Marketing Culturel & Gestion de Projet</h3>
           <div class="school">ISCAM BUSINESS SCHOOL & ID'OM ART CONCEPT SARL</div>
-          <span class="year"><!-- À COMPLÉTER : DATES EXACTES --> [DATES EXACTES]</span>
+          <span class="year">04/10/25 - 30/10/25</span>
 
           <ul>
             <li><strong>Assistance opérationnelle :</strong> Coordination des activités opérationnelles internes et transmission des informations.</li>
@@ -2207,7 +4507,7 @@ body.dark-mode footer {
           </div>
           <h3>Responsable de Point de Vente & Médiation Culturelle</h3>
           <div class="school">ID'OM ART CONCEPT SARL — Petit Musée de la Marqueterie</div>
-          <span class="year"><!-- À COMPLÉTER : DATES EXACTES --> [DATES EXACTES]</span>
+          <span class="year">01/01/24 - 31/08/24 (Janv. 2024 - Août 2024)</span>
 
           <ul>
             <li><strong>Accueil & Relation Clientèle :</strong> Prise en charge des visiteurs locaux et internationaux, présentation des pièces de marqueterie.</li>
@@ -2285,7 +4585,7 @@ body.dark-mode footer {
 </section>
 
 <!-- ================= PROJETS & RÉALISATIONS ================= -->
-<section class="projets-section" id="projets">
+<section class="projets-section portfolio-panel" id="projets">
   <h2 class="section-title">Projets & Réalisations Clés</h2>
   <p class="section-subtitle">Cas concrets où j'ai mobilisé méthodologie managériale, rigueur et compétences opérationnelles</p>
 
@@ -2299,21 +4599,27 @@ body.dark-mode footer {
         </div>
         <h3>Aménagement d'une Salle Muséale d'Art</h3>
         
-        <div class="photo-placeholder-box">
-          <i class="fas fa-camera"></i>
-          <span>Emplacement photo : Salle d'exposition de marqueterie d'art</span>
-          <small><!-- À COMPLÉTER : Insérer ici la photo de la salle d'exposition [NOM DU FICHIER PHOTO] --></small>
+        <div class="projet-gallery">
+          <button type="button" class="projet-photo-btn" onclick="openLightbox('salle-expo-1.jpg', 'Salle des essences de bois — planchettes rabotées, descriptifs botaniques et fiches techniques mises sous verre (Petit Musée de la Marqueterie, Ambositra).')" aria-label="Agrandir la photo de la salle des essences de bois">
+            <img src="salle-expo-1.jpg" alt="Salle d'exposition des essences de bois avec planchettes rabotées et fiches techniques sous verre" loading="lazy">
+            <span class="projet-photo-zoom" aria-hidden="true"><i class="fas fa-expand"></i></span>
+          </button>
+          <button type="button" class="projet-photo-btn" onclick="openLightbox('salle-expo-2.jpg', 'Espace d\'exposition du Petit Musée de la Marqueterie — visite guidée devant les tableaux exposés.')" aria-label="Agrandir la photo des visiteurs dans la salle d'exposition">
+            <img src="salle-expo-2.jpg" alt="Visiteurs découvrant les œuvres exposées au Petit Musée de la Marqueterie" loading="lazy">
+            <span class="projet-photo-zoom" aria-hidden="true"><i class="fas fa-expand"></i></span>
+          </button>
+          <span class="projet-gallery-caption"><i class="fas fa-search-plus"></i> Cliquez sur une photo pour l'agrandir</span>
         </div>
 
         <div class="projet-fields">
           <div class="projet-field">
-            <strong>Situation de départ :</strong> Besoin de concevoir un espace d'exposition valorisant les œuvres de marqueterie fine malgache pour les visiteurs et délégations.
+            <strong>Situation de départ :</strong> Création d'une nouvelle salle d'exposition au Petit Musée de la Marqueterie d'Ambositra pour présenter les essences de bois de couleur de la région Amoron'i Mania.
           </div>
           <div class="projet-field">
-            <strong>Ce que j'ai fait :</strong> Définition du circuit de visite, aménagement spatial des présentoirs, harmonisation de l'éclairage et rédaction des cartels explicatifs bilingues.
+            <strong>Ce que j'ai fait :</strong> Recherches documentaires et entretiens (avec le Pr Tahiana Ramananantoandro et les artisans), réalisation de 22 fiches techniques mises sous verre et présentation de chaque essence (planchette rabotée, descriptif botanique et fiche technique).
           </div>
           <div class="projet-field">
-            <strong>Résultat :</strong> Salle muséale mise en service et ouverte au public ; <!-- À COMPLÉTER : chiffre (ex. nombre d'œuvres exposées, surface en m²) -->.
+            <strong>Résultat :</strong> 22 essences de bois locales exposées dans une salle dédiée du musée avec leurs fiches pédagogiques sous verre.
           </div>
         </div>
 
@@ -2338,6 +4644,14 @@ body.dark-mode footer {
         </div>
         <h3>Déploiement du Progiciel de gestion</h3>
         
+        <div class="projet-gallery single">
+          <button type="button" class="projet-photo-btn" onclick="openLightbox('public/assets/aistudio/image_7ecf49ff.png', 'Interface du progiciel SariHazo — tableau de bord et modules de gestion (commandes, catalogue, clients, caisse, expéditions, ateliers, produits finis, comptabilité).')" aria-label="Agrandir la capture d'écran du progiciel SariHazo">
+            <img src="public/assets/aistudio/image_7ecf49ff.png" alt="Interface du progiciel de gestion SariHazo avec tableau de bord et modules" loading="lazy">
+            <span class="projet-photo-zoom" aria-hidden="true"><i class="fas fa-expand"></i></span>
+          </button>
+          <span class="projet-gallery-caption"><i class="fas fa-search-plus"></i> Cliquez sur la capture pour l'agrandir</span>
+        </div>
+
         <div class="projet-fields">
           <div class="projet-field">
             <strong>Situation de départ :</strong> Processus internes et gestion des stocks gérés de manière non centralisée, nécessitant un outil informatique dédié.
@@ -2464,7 +4778,7 @@ body.dark-mode footer {
 </section>
 
 <!-- ================= COMPETENCES SECTION ================= -->
-<section class="competences-section" id="competences">
+<section class="competences-section portfolio-panel" id="competences">
   <h2 class="section-title">Mes Compétences</h2>
   <p class="section-subtitle">Hard skills opérationnelles, maîtrise des outils numériques, soft skills et langues</p>
 
@@ -2479,24 +4793,36 @@ body.dark-mode footer {
       </h3>
       <div class="skills-block-list">
         <div class="skill-block-item">
-          <i class="fas fa-user-check"></i>
-          <span>Accueil</span>
-        </div>
-        <div class="skill-block-item">
-          <i class="fas fa-shopping-cart"></i>
-          <span>Vente</span>
-        </div>
-        <div class="skill-block-item">
-          <i class="fas fa-cash-register"></i>
-          <span>Tenue de caisse & Comptabilité</span>
-        </div>
-        <div class="skill-block-item">
-          <i class="fas fa-tasks"></i>
-          <span>Gestion de projet & Coordination</span>
+          <i class="fas fa-people-arrows"></i>
+          <span>Coordination</span>
         </div>
         <div class="skill-block-item">
           <i class="fas fa-boxes-stacked"></i>
-          <span>Stock</span>
+          <span>Gestion de stock</span>
+        </div>
+        <div class="skill-block-item">
+          <i class="fas fa-magnifying-glass-chart"></i>
+          <span>Analyse & diagnostic</span>
+        </div>
+        <div class="skill-block-item">
+          <i class="fas fa-chart-pie"></i>
+          <span>Étude de marché</span>
+        </div>
+        <div class="skill-block-item">
+          <i class="fas fa-shopping-cart"></i>
+          <span>Vente & commercialisation</span>
+        </div>
+        <div class="skill-block-item">
+          <i class="fas fa-gauge-high"></i>
+          <span>KPI et tableau de bord</span>
+        </div>
+        <div class="skill-block-item">
+          <i class="fas fa-tasks"></i>
+          <span>Gestion de projet junior</span>
+        </div>
+        <div class="skill-block-item">
+          <i class="fas fa-user-check"></i>
+          <span>Accueil et orientation</span>
         </div>
       </div>
     </div>
@@ -2551,6 +4877,7 @@ body.dark-mode footer {
         <div class="tools-badge-list">
           <span class="tool-pill"><i class="fas fa-video"></i> CapCut</span>
           <span class="tool-pill"><i class="fas fa-pen-nib"></i> Canva</span>
+          <span class="tool-pill"><i class="fas fa-calendar-alt"></i> Google Agenda</span>
           <span class="tool-pill"><i class="fab fa-google"></i> Google Studio</span>
           <span class="tool-pill"><i class="fas fa-cloud"></i> Google Workspace</span>
         </div>
@@ -2593,11 +4920,11 @@ body.dark-mode footer {
       <div style="display: flex; flex-direction: column; gap: 12px;">
         <div class="lang-tag-pill">
           <span>Français</span>
-          <span class="lang-level-badge">Professionnel</span>
+          <span class="lang-level-badge">C1 Professionnel</span>
         </div>
         <div class="lang-tag-pill">
           <span>Anglais</span>
-          <span class="lang-level-badge">Niveau intermédiaire</span>
+          <span class="lang-level-badge">Niveau B1</span>
         </div>
         <div class="lang-tag-pill">
           <span>Malagasy</span>
@@ -2609,88 +4936,83 @@ body.dark-mode footer {
 </section>
 
 <!-- ================= CENTRES D'INTERET ================= -->
-<section class="interets-section" id="interets">
+<section class="interets-section portfolio-panel" id="interets">
   <h2 class="section-title">Centres d'intérêt</h2>
-  <p class="section-subtitle">Activités personnelles forgeant régularité, endurance et équilibre</p>
+  <p class="section-subtitle">Passions et activités personnelles au quotidien</p>
 
   <div class="interets-grid">
     <div class="interet-card">
-      <div class="interet-icon"><i class="fas fa-chart-line"></i></div>
-      <h3>Entrepreneuriat</h3>
-      <p>Veille active sur les modèles économiques locaux, les PME malgaches et les démarches de structuration d'activités.</p>
-    </div>
-
-    <div class="interet-card">
       <div class="interet-icon"><i class="fas fa-handshake"></i></div>
-      <h3>Networking</h3>
-      <p>Participation à des échanges professionnels, salons et ateliers de partage d'expériences en gestion d'entreprise.</p>
+      <h3>Entrepreneuriat &amp; Networking</h3>
+      <p>Veille sur les PME locales, structuration d'activités et participation à des échanges professionnels.</p>
     </div>
 
     <div class="interet-card">
-      <div class="interet-icon"><i class="fas fa-person-running"></i></div>
-      <h3>Sport & Trail</h3>
-      <p>Course à pied et randonnées en nature : maintien de la discipline personnelle, de l'endurance et de la régularité.</p>
-    </div>
-
-    <div class="interet-card">
-      <div class="interet-icon"><i class="fas fa-plane"></i></div>
-      <h3>Voyage & Découverte</h3>
-      <p>Découverte des réalités régionales à Madagascar, curiosité pour le patrimoine artisanal et les échanges interculturels.</p>
+      <div class="interet-icon"><i class="fas fa-dumbbell"></i></div>
+      <h3>Sport</h3>
+      <p>Pratique sportive régulière pour entretenir l'énergie, la discipline et la persévérance.</p>
     </div>
 
     <div class="interet-card">
       <div class="interet-icon"><i class="fas fa-spa"></i></div>
-      <h3>Bien-être et gestion du stress</h3>
-      <p>Pratique d'exercices de respiration et de relaxation favorisant la concentration, le calme et la gestion du stress au quotidien.</p>
+      <h3>Bien-être</h3>
+      <p>Pratique du massage et passion pour l'aromathérapie.</p>
+    </div>
+
+    <div class="interet-card">
+      <div class="interet-icon"><i class="fas fa-palette"></i></div>
+      <h3>Art &amp; design</h3>
+      <p>Marqueterie, poterie et illustration numérique.</p>
     </div>
   </div>
 </section>
 
 <!-- ================= CONTACT SECTION ================= -->
-<section class="contact-section" id="contact">
+<section class="contact-section portfolio-panel" id="contact">
   <h2 class="section-title">Prenons Contact</h2>
-  <p class="section-subtitle">Disponible pour échanger sur toute opportunité de collaboration en gestion et digitalisation</p>
+  <p class="section-subtitle">Disponible pour toute opportunité de collaboration.</p>
 
-  <!-- Cartes de contact rapide -->
   <div class="contact-fast-grid">
     <div class="contact-info-card">
-      <div class="card-title"><i class="fas fa-envelope" style="color:#60a5fa;"></i> Email</div>
+      <div class="card-title"><i class="fas fa-envelope" style="color:var(--luigi-cream);"></i> Email</div>
       <div class="card-value">rollandrandria102@gmail.com</div>
-      <button class="copy-btn" onclick="copyContact('rollandrandria102@gmail.com', this, 'Email')">
-        <i class="fas fa-copy"></i> Copier l'adresse
-      </button>
+      <div class="contact-card-actions">
+        <button class="contact-action-link" onclick="scriptEmail()">
+          <i class="fas fa-paper-plane"></i> Envoyer
+        </button>
+        <button class="copy-btn" onclick="copyContact('rollandrandria102@gmail.com', this, 'Email')">
+          <i class="fas fa-copy"></i> Copier
+        </button>
+      </div>
     </div>
 
     <div class="contact-info-card">
-      <div class="card-title"><i class="fas fa-phone" style="color:#34d399;"></i> Téléphone</div>
+      <div class="card-title"><i class="fas fa-phone" style="color:var(--luigi-green);"></i> Téléphone</div>
       <div class="card-value">+261 34 92 895 56</div>
-      <button class="copy-btn" onclick="copyContact('+261349289556', this, 'Numéro')">
-        <i class="fas fa-copy"></i> Copier le numéro
-      </button>
+      <div class="contact-card-actions">
+        <a href="tel:+261349289556" class="contact-action-link">
+          <i class="fas fa-phone-alt"></i> Appeler
+        </a>
+        <button class="copy-btn" onclick="copyContact('+261349289556', this, 'Numéro')">
+          <i class="fas fa-copy"></i> Copier
+        </button>
+      </div>
+    </div>
+
+    <div class="contact-info-card">
+      <div class="card-title"><i class="fab fa-linkedin" style="color:#0A66C2;"></i> LinkedIn</div>
+      <div class="card-value">Rolland Randriamanampy</div>
+      <div class="contact-card-actions">
+        <a href="https://www.linkedin.com/in/rolland-randriamanampy-6a6606247" target="_blank" rel="noopener noreferrer" class="contact-action-link linkedin">
+          <i class="fas fa-external-link-alt"></i> Ouvrir le profil
+        </a>
+      </div>
     </div>
 
     <div class="contact-info-card">
       <div class="card-title"><i class="fas fa-map-marker-alt" style="color:#f87171;"></i> Localisation</div>
       <div class="card-value">Antananarivo / Antsirabe</div>
-      <div style="font-size: 13px; color: var(--text-secondary); margin-top: 4px;">Disponible pour missions sur place ou à distance</div>
-    </div>
-  </div>
-
-  <div class="contact-card">
-    <p>Vous souhaitez échanger sur une mission ou une opportunité professionnelle ?</p>
-    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:15px; margin-top:15px;">
-      <a href="tel:+261349289556" class="contact-btn" style="text-decoration:none;">
-        <i class="fas fa-phone-alt"></i> Appeler (+261 34 92 895 56)
-      </a>
-      <button class="contact-btn" onclick="scriptEmail()" style="cursor: pointer;">
-        <i class="fas fa-paper-plane"></i> Envoyer un email direct
-      </button>
-      <a href="https://www.linkedin.com/in/rolland-randriamanampy-6a6606247" target="_blank" rel="noopener noreferrer" class="contact-btn" style="background:#0A66C2; color:white; box-shadow:none;">
-        <i class="fab fa-linkedin"></i> Profil LinkedIn
-      </a>
-      <a href="index.html" class="contact-btn" style="background:rgba(255,255,255,0.7); color:var(--text-primary); border:1px solid rgba(226,232,240,0.9); box-shadow:none;">
-        <i class="fas fa-home"></i> Accueil
-      </a>
+      <div style="font-size: 13px; color: var(--text-secondary);">Sur place ou à distance</div>
     </div>
   </div>
 </section>
@@ -2707,132 +5029,13 @@ body.dark-mode footer {
   <i class="fas fa-arrow-up"></i>
 </button>
 
-<!-- ================= CV MODAL ================= -->
-<div class="modal-overlay" id="cvModal" onclick="closeCvModalOnBackdrop(event)">
-  <div class="modal-window">
-    <button class="modal-close-btn" onclick="closeCvModal()" title="Fermer">&times;</button>
-    <div style="border-bottom: 2px solid rgba(226, 232, 240, 0.8); padding-bottom: 15px; margin-bottom: 20px;">
-      <h2 style="font-size: 22px; margin-bottom: 5px; color: var(--text-primary);">Rolland RANDRIAMANAMPY</h2>
-      <p style="color: var(--text-secondary); font-size: 14px;">Étudiant en 3ème année de Licence en Management et Développement d'Entreprise (MDE) • ISCAM Business School</p>
-      <p style="font-size: 13px; color: var(--text-tertiary); margin-top: 4px;">
-        <i class="fas fa-map-marker-alt"></i> Antananarivo / Antsirabe • <i class="fas fa-envelope"></i> rollandrandria102@gmail.com • <i class="fas fa-phone"></i> +261 34 92 895 56
-      </p>
-    </div>
-
-    <div style="margin-bottom: 20px;">
-      <h3 style="font-size: 15px; color: var(--teal-primary); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px;">Profil & Synthèse</h3>
-      <p style="font-size: 13.5px; line-height: 1.6; color: var(--text-secondary);">
-        Consultant junior en entreprise. Etudiant en 3ème année de Licence en Management et Développement d'Entreprise à l'ISCAM Business Shool. J'interviens dans la digitalisation, l'analyse et diagnostic, gestion et coordination de projet, projet culturelle. Je suis ouvert à toute collaboration.
-      </p>
-    </div>
-
-    <div style="margin-bottom: 20px;">
-      <h3 style="font-size: 15px; color: var(--teal-primary); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px;">Expériences Professionnelles</h3>
-      
-      <!-- Expérience 1 : SARIHAZO -->
-      <div style="margin-bottom: 14px;">
-        <div style="display:flex; justify-content:space-between; font-weight:700; font-size:14px;">
-          <span>Stagiaire en gestion de projet et digitalisation</span>
-          <span style="font-size:12px; color:var(--text-tertiary);">23/03/26 - 29/08/26</span>
-        </div>
-        <div style="font-size:13px; color:var(--text-secondary); margin-bottom: 4px;">SARIHAZO SARL</div>
-        <p style="font-size:12.5px; color:var(--text-secondary); line-height:1.4;">Participation à la mise en place du logiciel de gestion Appihazo, analyse des méthodes de travail et de la gestion des stocks, test des outils de gestion, suivi des budgets et indicateurs.</p>
-      </div>
-
-      <!-- Expérience 2 : ID'OM ART CONCEPT -->
-      <div style="margin-bottom: 14px;">
-        <div style="display:flex; justify-content:space-between; font-weight:700; font-size:14px;">
-          <span>Stage Marketing Culturel & Gestion de Projet</span>
-          <span style="font-size:12px; color:var(--text-tertiary);"><!-- À COMPLÉTER : DATES EXACTES --> [DATES EXACTES]</span>
-        </div>
-        <div style="font-size:13px; color:var(--text-secondary); margin-bottom: 4px;">ISCAM BUSINESS SCHOOL & ID'OM ART CONCEPT SARL</div>
-        <p style="font-size:12.5px; color:var(--text-secondary); line-height:1.4;">Coordination opérationnelle, prospection de partenaires, accueil de délégations, participation à l'aménagement spatial de la salle d'exposition et application de la méthode MBO.</p>
-      </div>
-
-      <!-- Expérience 3 : Petit Musée -->
-      <div style="margin-bottom: 14px;">
-        <div style="display:flex; justify-content:space-between; font-weight:700; font-size:14px;">
-          <span>Responsable de Point de Vente & Médiation Culturelle</span>
-          <span style="font-size:12px; color:var(--text-tertiary);"><!-- À COMPLÉTER : DATES EXACTES --> [DATES EXACTES]</span>
-        </div>
-        <div style="font-size:13px; color:var(--text-secondary); margin-bottom: 4px;">ID'OM ART CONCEPT SARL — Petit Musée de la Marqueterie</div>
-        <p style="font-size:12.5px; color:var(--text-secondary); line-height:1.4;">Accueil des visiteurs, merchandising visuel, conseil et vente d'œuvres d'art, tenue quotidienne du journal de caisse et inventaire des stocks.</p>
-      </div>
-
-      <!-- Expérience 4 : Alliance Française -->
-      <div>
-        <div style="display:flex; justify-content:space-between; font-weight:700; font-size:14px;">
-          <span>Agent d'accueil</span>
-          <span style="font-size:12px; color:var(--text-tertiary);">01/07/23 - 31/12/23</span>
-        </div>
-        <div style="font-size:13px; color:var(--text-secondary); margin-bottom: 4px;">Alliance Française d'Ambositra</div>
-        <p style="font-size:12.5px; color:var(--text-secondary); line-height:1.4;">Accueil et orientation des visiteurs, suivi des inscriptions, tenue du journal de caisse, aide au bibliothécaire.</p>
-      </div>
-    </div>
-
-    <div style="margin-bottom: 20px;">
-      <h3 style="font-size: 15px; color: var(--teal-primary); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px;">Formations</h3>
-      <div style="margin-bottom: 10px;">
-        <div style="display:flex; justify-content:space-between; font-weight:700; font-size:14px;">
-          <span>3ème année de Licence en Management et Développement d'Entreprise</span>
-          <span style="font-size:12px; color:var(--text-tertiary);">2023 - Présent</span>
-        </div>
-        <div style="font-size:13px; color:var(--text-secondary);">ISCAM Business School Madagascar</div>
-      </div>
-      <div>
-        <div style="display:flex; justify-content:space-between; font-weight:700; font-size:14px;">
-          <span>Baccalauréat Scientifique (Série D)</span>
-          <span style="font-size:12px; color:var(--text-tertiary);">2020</span>
-        </div>
-        <div style="font-size:13px; color:var(--text-secondary);">Lycée RAKOTOARISOA Ambositra (Programme international PASCH)</div>
-      </div>
-    </div>
-
-    <div style="margin-bottom: 20px;">
-      <h3 style="font-size: 15px; color: var(--teal-primary); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px;">Compétences</h3>
-      <div style="font-size: 13px; line-height: 1.6; color: var(--text-secondary);">
-        <div style="margin-bottom: 6px;">
-          <strong style="color:var(--text-primary);">Hard skills :</strong> Accueil, Vente, Tenue de caisse & Comptabilité, Gestion de projet & Coordination, Stock.
-        </div>
-        <div style="margin-bottom: 6px;">
-          <strong style="color:var(--text-primary);">Outils numériques :</strong>
-          <ul style="margin: 3px 0 0 18px; padding: 0;">
-            <li><em>Microsoft Windows :</em> Word, Excel, PowerPoint</li>
-            <li><em>IA :</em> Google Studio, Figma, ChatGPT, Claude, Gemini</li>
-            <li><em>Design & montage :</em> CapCut, Canva, Google Studio & Workspace</li>
-          </ul>
-        </div>
-        <div>
-          <strong style="color:var(--text-primary);">Soft skills :</strong> Organisation, Esprit d’équipe, Adaptabilité, Autonome, Écoute active, Curieux, Communication, Esprit d’initiative, Apprentissage continu.
-        </div>
-      </div>
-    </div>
-
-    <div style="margin-bottom: 25px;">
-      <h3 style="font-size: 15px; color: var(--teal-primary); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px;">Langues</h3>
-      <div style="font-size: 13px; color: var(--text-secondary);">
-        Français : Professionnel • Anglais : Niveau intermédiaire • Malagasy : Langue maternelle
-      </div>
-    </div>
-
-    <div style="display:flex; gap:12px; justify-content:flex-end;">
-      <button onclick="window.print()" class="contact-btn" style="cursor:pointer; display:inline-flex; align-items:center; gap:8px;">
-        <i class="fas fa-print"></i> Imprimer / Enregistrer en PDF
-      </button>
-      <button onclick="closeCvModal()" class="contact-btn" style="background:rgba(226,232,240,0.8); color:var(--text-primary); cursor:pointer;">
-        Fermer
-      </button>
-    </div>
-  </div>
-</div>
-
 <!-- ================= JAVASCRIPT ================= -->
 <script>
 // ============ TOGGLE THEME ============
 function toggleTheme() {
   const body = document.body;
   const isDarkMode = body.classList.contains('dark-mode');
-  const themeIcons = document.querySelectorAll('.theme-icon-disc i, .theme-toggle i');
+  const themeIcons = document.querySelectorAll('.theme-icon-disc i, .theme-toggle i, .poster-theme-btn i');
   
   if (isDarkMode) {
     body.classList.remove('dark-mode');
@@ -2852,15 +5055,14 @@ function toggleTheme() {
 }
 
 window.addEventListener('DOMContentLoaded', () => {
-  const savedTheme = localStorage.getItem('theme');
-  const themeIcons = document.querySelectorAll('.theme-icon-disc i, .theme-toggle i');
-  if (savedTheme === 'dark') {
-    document.body.classList.add('dark-mode');
-    themeIcons.forEach(icon => {
-      icon.classList.remove('fa-moon');
-      icon.classList.add('fa-sun');
-    });
-  }
+  const savedTheme = localStorage.getItem('theme') || 'dark';
+  const themeIcons = document.querySelectorAll('.theme-icon-disc i, .theme-toggle i, .poster-theme-btn i');
+  const isDark = savedTheme !== 'light';
+  document.body.classList.toggle('dark-mode', isDark);
+  themeIcons.forEach(icon => {
+    icon.classList.toggle('fa-sun', isDark);
+    icon.classList.toggle('fa-moon', !isDark);
+  });
 });
 
 // ============ READING PROGRESS & SCROLL ============
@@ -3009,8 +5211,8 @@ function filterCompetences(category, btnEl) {
 function copyContact(text, buttonEl, label) {
   navigator.clipboard.writeText(text).then(() => {
     const originalHTML = buttonEl.innerHTML;
-    buttonEl.innerHTML = '<i class="fas fa-check" style="color:#059669;"></i> ' + label + ' copié !';
-    buttonEl.style.borderColor = '#059669';
+    buttonEl.innerHTML = '<i class="fas fa-check" style="color:#30B155;"></i> ' + label + ' copié !';
+    buttonEl.style.borderColor = '#30B155';
     setTimeout(() => {
       buttonEl.innerHTML = originalHTML;
       buttonEl.style.borderColor = '';
@@ -3020,28 +5222,198 @@ function copyContact(text, buttonEl, label) {
   });
 }
 
-// ============ CV MODAL ============
-function openCvModal() {
-  const modal = document.getElementById('cvModal');
-  if (modal) {
-    modal.classList.add('active');
+// ============ LIGHTBOX PHOTOS PROJETS ============
+function openLightbox(src, caption) {
+  const overlay = document.getElementById('photoLightbox');
+  const img = document.getElementById('lightboxImg');
+  const cap = document.getElementById('lightboxCaption');
+  if (overlay && img && cap) {
+    img.src = src;
+    img.alt = caption || '';
+    cap.textContent = caption || '';
+    overlay.classList.add('active');
     document.body.style.overflow = 'hidden';
   }
 }
 
-function closeCvModal() {
-  const modal = document.getElementById('cvModal');
-  if (modal) {
-    modal.classList.remove('active');
+function closeLightbox() {
+  const overlay = document.getElementById('photoLightbox');
+  if (overlay) {
+    overlay.classList.remove('active');
     document.body.style.overflow = '';
   }
 }
 
-function closeCvModalOnBackdrop(e) {
-  if (e.target && e.target.id === 'cvModal') {
-    closeCvModal();
+function closeLightboxOnBackdrop(e) {
+  if (e.target && e.target.id === 'photoLightbox') {
+    closeLightbox();
   }
 }
+
+// ============ NAVIGATION PAR CARTES (VUE UNIQUE POSTER) ============
+const VALID_SECTIONS = ['apropos', 'parcours', 'projets', 'competences', 'interets', 'contact'];
+
+let isSectionTransitioning = false;
+
+function openPortfolioSection(sectionId, updateHash = true) {
+  if (!VALID_SECTIONS.includes(sectionId)) return;
+  const target = document.getElementById(sectionId);
+  if (!target) return;
+
+  const activate = () => {
+    document.body.classList.remove('poster-mode', 'is-leaving');
+    document.body.classList.add('section-open');
+
+    document.querySelectorAll('.portfolio-panel').forEach(panel => {
+      panel.classList.toggle('is-active', panel.id === sectionId);
+    });
+
+    document.querySelectorAll('.section-quick-link').forEach(btn => {
+      btn.classList.toggle('active', btn.getAttribute('data-section') === sectionId);
+    });
+
+    window.scrollTo({ top: 0, behavior: 'auto' });
+
+    if (updateHash) {
+      history.pushState({ section: sectionId }, '', '#' + sectionId);
+    }
+    isSectionTransitioning = false;
+  };
+
+  const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (document.body.classList.contains('poster-mode') && !prefersReduced && updateHash) {
+    if (isSectionTransitioning) return;
+    isSectionTransitioning = true;
+    document.body.classList.add('is-leaving');
+    setTimeout(activate, 230);
+  } else {
+    activate();
+  }
+}
+
+function closePortfolioSection(updateHash = true) {
+  document.body.classList.remove('section-open', 'is-leaving');
+  document.body.classList.add('poster-mode');
+
+  document.querySelectorAll('.portfolio-panel').forEach(panel => {
+    panel.classList.remove('is-active');
+  });
+
+  document.querySelectorAll('.section-quick-link').forEach(btn => {
+    btn.classList.remove('active');
+  });
+
+  window.scrollTo({ top: 0, behavior: 'auto' });
+
+  if (updateHash && window.location.hash) {
+    history.pushState({ section: null }, '', window.location.pathname + window.location.search);
+  }
+}
+
+// ============ PARALLAXE 3D FLUIDE (SOURIS & TACTILE) ============
+(function initPosterParallax() {
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const poster = document.querySelector('.hero-poster');
+  const cards = document.querySelectorAll('.fan-deck-stage .fan-card');
+  if (!poster) return;
+
+  let targetX = 0, targetY = 0;
+  let currentX = 0, currentY = 0;
+  let rafId = null;
+
+  function renderParallax() {
+    currentX += (targetX - currentX) * 0.085;
+    currentY += (targetY - currentY) * 0.085;
+    poster.style.setProperty('--px', currentX.toFixed(4));
+    poster.style.setProperty('--py', currentY.toFixed(4));
+
+    if (Math.abs(targetX - currentX) > 0.0008 || Math.abs(targetY - currentY) > 0.0008) {
+      rafId = requestAnimationFrame(renderParallax);
+    } else {
+      rafId = null;
+    }
+  }
+
+  function scheduleParallax(x, y) {
+    targetX = Math.max(-1, Math.min(1, x));
+    targetY = Math.max(-1, Math.min(1, y));
+    if (!rafId) rafId = requestAnimationFrame(renderParallax);
+  }
+
+  poster.addEventListener('pointermove', (e) => {
+    if (!document.body.classList.contains('poster-mode')) return;
+    if (e.pointerType === 'touch') return;
+    const rect = poster.getBoundingClientRect();
+    const nx = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+    const ny = ((e.clientY - rect.top) / rect.height) * 2 - 1;
+    scheduleParallax(nx, ny);
+  });
+
+  poster.addEventListener('pointerleave', () => {
+    scheduleParallax(0, 0);
+  });
+
+  // Parallaxe tactile légère sur mobile (sans bloquer le scroll)
+  poster.addEventListener('touchmove', (e) => {
+    if (!document.body.classList.contains('poster-mode') || !e.touches.length) return;
+    const t = e.touches[0];
+    const rect = poster.getBoundingClientRect();
+    const nx = (((t.clientX - rect.left) / rect.width) * 2 - 1) * 0.65;
+    const ny = (((t.clientY - rect.top) / rect.height) * 2 - 1) * 0.65;
+    scheduleParallax(nx, ny);
+  }, { passive: true });
+
+  poster.addEventListener('touchend', () => {
+    scheduleParallax(0, 0);
+  }, { passive: true });
+
+  // Inclinaison 3D dynamique individuelle au survol de chaque carte
+  cards.forEach(card => {
+    card.addEventListener('pointermove', (e) => {
+      if (e.pointerType === 'touch') return;
+      const r = card.getBoundingClientRect();
+      const hx = ((e.clientX - r.left) / r.width) * 2 - 1;
+      const hy = ((e.clientY - r.top) / r.height) * 2 - 1;
+      card.style.setProperty('--hx', hx.toFixed(3));
+      card.style.setProperty('--hy', hy.toFixed(3));
+    });
+
+    card.addEventListener('pointerleave', () => {
+      card.style.setProperty('--hx', '0');
+      card.style.setProperty('--hy', '0');
+    });
+  });
+})();
+
+window.addEventListener('popstate', () => {
+  const hash = (window.location.hash || '').replace('#', '');
+  if (VALID_SECTIONS.includes(hash)) {
+    openPortfolioSection(hash, false);
+  } else {
+    closePortfolioSection(false);
+  }
+});
+
+window.addEventListener('DOMContentLoaded', () => {
+  const hash = (window.location.hash || '').replace('#', '');
+  if (VALID_SECTIONS.includes(hash)) {
+    openPortfolioSection(hash, false);
+  } else {
+    closePortfolioSection(false);
+  }
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    const lb = document.getElementById('photoLightbox');
+    if (lb && lb.classList.contains('active')) {
+      closeLightbox();
+    } else if (document.body.classList.contains('section-open')) {
+      closePortfolioSection();
+    }
+  }
+});
 
 // ============ SCRIPT EMAIL ============
 function scriptEmail() {
@@ -3050,6 +5422,15 @@ function scriptEmail() {
   window.location.href = 'mailto:' + email + '?subject=' + encodeURIComponent(subject);
 }
 </script>
+
+<!-- Lightbox agrandissement photo -->
+<div class="lightbox-overlay" id="photoLightbox" onclick="closeLightboxOnBackdrop(event)" role="dialog" aria-modal="true" aria-label="Aperçu de la photo">
+  <button type="button" class="lightbox-close-btn" onclick="closeLightbox()" aria-label="Fermer l'aperçu">&times;</button>
+  <div class="lightbox-dialog">
+    <img id="lightboxImg" src="" alt="">
+    <p id="lightboxCaption" class="lightbox-caption"></p>
+  </div>
+</div>
 
 </body>
 </html>
